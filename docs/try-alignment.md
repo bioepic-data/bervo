@@ -354,7 +354,7 @@ species attributes.
 | 570 | Leaf carbon (C) content per leaf area | `BERVO:0002186` Leaf carbon content per unit area |  |
 | 583 | Leaf porosity | `BERVO:0002602` Leaf porosity |  |
 | 665 | Leaf respiration rate in the dark minus respiration in light, mass based | `BERVO:0002728` Leaf dark minus light respiration rate per unit dry mass |  |
-| 666 | Photosynthesis oxygenation capacity (Farquhar model) | `BERVO:0002735` Leaf maximum oxygenation rate |  |
+| 666 | Photosynthesis oxygenation capacity (Farquhar model) | `BERVO:0002735` Leaf maximum oxygenation rate per unit area |  |
 | 668 | Plant nitrogen (N) content per plant dry mass | `BERVO:0002340` Plant tissue nitrogen content | Whole plant; the term covers whole plant material. |
 | 675 | Root total non-structural carbon (TNC) content per root dry mass | `BERVO:0002448` Root non-structural carbohydrate content per unit dry mass |  |
 | 709 | Leaf cuticular conductance | `BERVO:0002408` Leaf cuticular conductance |  |
@@ -454,7 +454,7 @@ species attributes.
 | 2700 | Belowground plant organ growth: belowground plant organ dry mass production per ground area per year | `BERVO:0002342` Belowground net primary production |  |
 | 2814 | Plant biomass and allometry: Crown (canopy) volume per plant | `BERVO:0002696` Crown volume |  |
 | 2815 | Leaf volatile organic carbon (VOC): other than monoterpenes emission | `BERVO:0002734` Leaf non-monoterpene volatile organic compound emission rate |  |
-| 2943 | Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax) | `BERVO:0002730` Leaf dark respiration to maximum carboxylation capacity ratio |  |
+| 2943 | Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax) | `BERVO:0002730` Leaf dark respiration to maximum carboxylation rate ratio |  |
 | 2947 | Inflorescence: number of flowers per inflorescence | `BERVO:0002580` Flower number per inflorescence |  |
 | 2948 | Paleo trait: leaf petiole width | `BERVO:0002628` Petiole diameter | Measured on fossil leaves; the quantity is the same. |
 | 2949 | Paleo trait: leaf area | `BERVO:0002368` Individual leaf area | Reconstructed from fossil leaves; the quantity is the same. |
@@ -589,7 +589,7 @@ species attributes.
 | 4025 | Plot canopy height | `BERVO:0001967` Canopy height |  |
 | 4029 | Leaf vein length per leaf area | `BERVO:0002480` Leaf vein density |  |
 | 4038 | Stomata conductance per leaf area: predawn to midday ratio | `BERVO:0002725` Predawn to midday leaf stomatal conductance ratio |  |
-| 4041 | Stomata size: area per stomata | `BERVO:0002715` Stomatal area |  |
+| 4041 | Stomata size: area per stomata | `BERVO:0002715` Stomatal area per stoma |  |
 | 4076 | Fruit fresh mass | `BERVO:0002435` Fruit fresh mass |  |
 | 4079 | Bark volume relative to wood volume | `BERVO:0002655` Bark to wood volume ratio |  |
 

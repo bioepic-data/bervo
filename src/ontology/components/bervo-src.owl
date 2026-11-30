@@ -47010,7 +47010,7 @@
         <oboInOwl:hasRelatedSynonym>Stomata size: area per stomata</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 4041. Distinct from Stomatal cross-sectional area (BERVO:0002710) and Stomatal surface area (BERVO:0002714).</rdfs:comment>
-        <rdfs:label>Stomatal area</rdfs:label>
+        <rdfs:label>Stomatal area per stoma</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>um2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -47281,12 +47281,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002730">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Ratio of leaf dark respiration rate to maximum Rubisco carboxylation capacity (Rd/Vcmax).</obo:IAO_0000115>
+        <obo:IAO_0000115>Ratio of leaf dark respiration rate to maximum Rubisco carboxylation rate (Rd/Vcmax).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>Rd/Vcmax</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 2943. Ratio of Leaf dark respiration rate per unit area (BERVO:0002386) to Leaf maximum carboxylation rate per unit area (BERVO:0002388).</rdfs:comment>
-        <rdfs:label>Leaf dark respiration to maximum carboxylation capacity ratio</rdfs:label>
+        <rdfs:label>Leaf dark respiration to maximum carboxylation rate ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
@@ -47356,7 +47356,7 @@
         <obo:IAO_0000115>Emission rate of volatile organic compounds other than monoterpenes from a leaf per unit leaf area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Leaf volatile organic carbon (VOC): other than monoterpenes emission</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 2815.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 2815. Area basis (nmol.m-2.s-1) is assumed because TRY 2815 does not specify a basis, matching Leaf isoprene emission rate (BERVO:0002514) and Leaf monoterpene emission rate (BERVO:0002515).</rdfs:comment>
         <rdfs:label>Leaf non-monoterpene volatile organic compound emission rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
@@ -47376,7 +47376,7 @@
         <oboInOwl:hasRelatedSynonym>Photosynthesis oxygenation capacity (Farquhar model)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 666.</rdfs:comment>
-        <rdfs:label>Leaf maximum oxygenation rate</rdfs:label>
+        <rdfs:label>Leaf maximum oxygenation rate per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>umol{O2}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -47715,13 +47715,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002754">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Categorical indicator of whether a twig has green photosynthetic bark.</obo:IAO_0000115>
+        <obo:IAO_0000115>Whether a twig has green photosynthetic bark.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis: twig photosynthetic bark</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 3727.</rdfs:comment>
         <rdfs:label>Twig photosynthetic bark presence</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000357"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001300"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001301"/>
     </Class>
@@ -47732,13 +47733,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002755">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Categorical indicator of whether a stem has green photosynthetic bark.</obo:IAO_0000115>
+        <obo:IAO_0000115>Whether a stem has green photosynthetic bark.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis: stem photosynthetic bark</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 3755.</rdfs:comment>
         <rdfs:label>Stem photosynthetic bark presence</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000357"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001301"/>
     </Class>
