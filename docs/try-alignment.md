@@ -565,7 +565,7 @@ species attributes.
 | 3829 | Leaf lamina dry mass to petiole dry mass ratio | `BERVO:0002629` Leaf lamina to petiole dry mass ratio |  |
 | 3841 | Plant respiration (whole plant) | `BERVO:0002731` Whole-plant respiration rate |  |
 | 3870 | Leaf number of teeth | `BERVO:0002637` Leaf tooth number |  |
-| 3878 | Photosynthesis performance index | `BERVO:0002745` Photosynthetic performance index |  |
+| 3878 | Photosynthesis performance index | `BERVO:0002745` Leaf photosynthetic performance index |  |
 | 3881 | Inflorescence: number of fruits per inflorescence | `BERVO:0002581` Fruit number per infructescence |  |
 | 3882 | Stomata conductance: potential stomatal conductance index (PCI) | `BERVO:0002723` Potential stomatal conductance index |  |
 | 3887 | Leaf complexity (leaf perimeter per square root of area) | `BERVO:0002636` Leaf dissection index |  |

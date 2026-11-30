@@ -46916,7 +46916,7 @@
         <obo:IAO_0000115>Cross-sectional area of a stoma or stomatal complex in a leaf.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata cross-sectional area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 68. Distinct from Stomatal surface area (BERVO:0002714) and Stomatal area (BERVO:0002715).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 68. Distinct from Stomatal surface area (BERVO:0002714) and Stomatal area per stoma (BERVO:0002715).</rdfs:comment>
         <rdfs:label>Stomatal cross-sectional area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>um2</bervo:BERVO_has_unit>
@@ -46990,7 +46990,7 @@
         <obo:IAO_0000115>Surface area of an individual stoma on a leaf epidermis.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata surface area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1191. Distinct from Stomatal cross-sectional area (BERVO:0002710) and Stomatal area (BERVO:0002715).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1191. Distinct from Stomatal cross-sectional area (BERVO:0002710) and Stomatal area per stoma (BERVO:0002715).</rdfs:comment>
         <rdfs:label>Stomatal surface area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>um2</bervo:BERVO_has_unit>
@@ -47509,7 +47509,7 @@
         <oboInOwl:hasExactSynonym>Ci - Cc</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis drawdown of CO2 concentration from intercellular airspace to chloroplast</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3380.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3380. Leaf mesophyll conductance (BERVO:0002560) is defined over this drawdown (gm = A / (Ci - Cc)).</rdfs:comment>
         <rdfs:label>Intercellular to chloroplast carbon dioxide drawdown</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
@@ -47565,8 +47565,8 @@
         <oboInOwl:hasExactSynonym>PIabs</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis performance index</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3878.</rdfs:comment>
-        <rdfs:label>Photosynthetic performance index</rdfs:label>
+        <rdfs:comment>TRY trait ID: 3878. Its measurement_ofs, Chlorophyll, stands in for photosystem II, for which BERVO has no concept.</rdfs:comment>
+        <rdfs:label>Leaf photosynthetic performance index</rdfs:label>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
@@ -47582,7 +47582,7 @@
         <obo:IAO_0000115>Categorical identification of the primary plant organ performing photosynthesis, such as leaf, phyllode, cladode, or stem.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis organ</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3687.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3687. Identifies which plant organ performs photosynthesis, whereas Photosynthetic apparatus type (BERVO:0002748) classifies the morphological form of that apparatus.</rdfs:comment>
         <rdfs:label>Photosynthetic organ type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -47613,10 +47613,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002748">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Categorical morphological type of the primary photosynthetic apparatus.</obo:IAO_0000115>
+        <obo:IAO_0000115>Categorical structural form or developmental specialization of the primary photosynthetic structure, such as laminar leaf, needle, scale, phyllode, cladode, or succulent stem.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis: primary photosynthetic apparatus type</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3689.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3689. Classifies the morphological form of the primary photosynthetic structure, whereas Photosynthetic organ type (BERVO:0002746) identifies the organ itself.</rdfs:comment>
         <rdfs:label>Photosynthetic apparatus type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
