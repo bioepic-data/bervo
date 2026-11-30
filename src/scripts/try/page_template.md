@@ -105,10 +105,11 @@ membrane and torus concepts. The twenty-second added the crown and canopy traits
 individual-crown traits under `Plant trait variable` and stand-level canopy traits under
 `Canopy variable`): projected crown area, volume, length, width, depth, base height,
 density, exposure index, form, structure, canopy rainfall interception, canopy
-conductance, canopy dry mass, water content and chlorophyll content per ground area, and
-heartwood area, mapped crown cover to `Fractional vegetation cover`, and noted a related
-existing term for canopy transpiration as well as stem, sapwood and heartwood areas at
-the base of the crown. The trace element and contaminant contents wait on the decisions in
+conductance, canopy water content and chlorophyll content per ground area, and heartwood
+area; mapped crown cover to `Fractional vegetation cover`, canopy dry mass per ground area
+to `Vegetation biomass`, and stem, sapwood and heartwood cross-sectional areas at multiple
+heights; and noted a related existing term for canopy transpiration. The trace element and
+contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.

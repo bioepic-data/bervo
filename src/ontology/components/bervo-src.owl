@@ -32123,6 +32123,8 @@
         <obo:IAO_0000115>Fraction of a horizontal ground area covered by the vertical projection of vegetation, without regard to the taxa that compose it.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>FVC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>vegetation cover fraction</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>canopy cover</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>crown cover</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fractional cover</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 18 2026), CHESS gap analysis for issue #29</rdfs:comment>
         <rdfs:comment>TRY trait ID: 480. CHESS: Vegetation_Cover, Cover_Percent, FractionalCover. Percent area covered by specified plant (BERVO:0001834) is the per-taxon form. Unvegetated cover (BERVO:0001975) is its complement: the two sum to 1.</rdfs:comment>
@@ -33653,7 +33655,7 @@
         <obo:IAO_0000115>Dry mass of plant material per unit ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/biomassVegetation"/>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 3</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Biomass, vegetation&quot;: Total dry mass of plant material per unit area or volume. AmeriFlux BADM variable name: BIOMASS. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: ROOT_BIOMASS_TOT, ROOT_BIOMASS_FINE, ROOT_BIOMASS_CRS, SNAG_MASS. The current BADM standard reports one BIOMASS value with BIOMASS_ORGAN, BIOMASS_STATUS and BIOMASS_VEGTYPE, which map to the plant organ, vegetation status and plant functional type concepts. Snags, dead trees still standing, are biomass with BIOMASS_STATUS Dead Standing, so SNAG_MASS maps here; stumps go to Litter and debris mass (BERVO:0002338). TRY traits mapped here, with what narrows each one in contexts: 457, 798, 1110, 1501, 1762, 1795, 2018, 2051, 2307, 2563, 2786.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Biomass, vegetation&quot;: Total dry mass of plant material per unit area or volume. AmeriFlux BADM variable name: BIOMASS. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: ROOT_BIOMASS_TOT, ROOT_BIOMASS_FINE, ROOT_BIOMASS_CRS, SNAG_MASS. The current BADM standard reports one BIOMASS value with BIOMASS_ORGAN, BIOMASS_STATUS and BIOMASS_VEGTYPE, which map to the plant organ, vegetation status and plant functional type concepts. Snags, dead trees still standing, are biomass with BIOMASS_STATUS Dead Standing, so SNAG_MASS maps here; stumps go to Litter and debris mass (BERVO:0002338). TRY traits mapped here, with what narrows each one in contexts: 457, 798, 1110, 1501, 1762, 1795, 2018, 2051, 2307, 2563, 2786, 807, 3395.</rdfs:comment>
         <rdfs:label>Vegetation biomass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g.m-2</bervo:BERVO_has_unit>
@@ -42111,7 +42113,7 @@
         <oboInOwl:hasExactSynonym>sapwood cross-sectional area</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Wood (sapwood) cross-sectional area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 29 2026), from the TRY trait of the same name, TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1095. Usually measured at breast height on trees. Huber value (BERVO:0002407) is the ratio of sapwood area to the leaf area it supplies. TRY traits mapped here, with what narrows each one in contexts: 3430. TRY 3430 is the same area taken at the base of the crown, with the height of measurement reported alongside the value.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1095. Usually measured at breast height on trees. Huber value (BERVO:0002407) is the ratio of sapwood area to the leaf area it supplies. TRY traits mapped here, with what narrows each one in contexts: 3428, 3429, 3430. TRY 3428, 3429, and 3430 are the same area taken at the base of the plant, breast height, and base of the crown, with the height of measurement reported alongside the value.</rdfs:comment>
         <rdfs:label>Sapwood area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -45787,7 +45789,7 @@
         <obo:IAO_0000115>Area of a section through a single plant organ or part of one, taken at right angles to its long axis.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ cross-sectional area</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Code (Nov 13 2026), after Leaf midvein cross-sectional area (BERVO:0002644), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3663, 3439. Organ goes in contexts. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3663, 3437, 3438, 3439. Organ goes in contexts. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
         <rdfs:label>Plant organ cross-sectional area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -46709,7 +46711,7 @@
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 773. Vertical crown extent (often called crown length in forestry); distinct from horizontal Crown length (BERVO:0002697) and ground-to-base Crown base height (BERVO:0002700).</rdfs:comment>
         <rdfs:label>Crown depth</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -46855,25 +46857,6 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002707">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>Dry mass of a vegetation canopy per unit horizontal ground area.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Crown (canopy) mass per ground area</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 807. TRY traits mapped here, with what narrows each one in contexts: 3395. Distinct from EcoSIM&apos;s Canopy biomass (BERVO:0000669, in g{C}/{grid}).</rdfs:comment>
-        <rdfs:label>Canopy dry mass per ground area</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
-        <bervo:BERVO_has_unit>g.m-2</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000296"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0002708 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002708">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Mass of liquid water contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) water content per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
@@ -46889,9 +46872,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002709 -->
+    <!-- https://w3id.org/bervo/BERVO_0002708 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002709">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002708">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Mass of chlorophyll contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) chlorophyll content per ground area</oboInOwl:hasRelatedSynonym>
@@ -46908,15 +46891,15 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002710 -->
+    <!-- https://w3id.org/bervo/BERVO_0002709 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002710">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002709">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Cross-sectional area of the heartwood of a stem at the height of measurement.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>heartwood cross-sectional area</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Wood (heartwood) cross-sectional area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 3433. TRY 3433 is the same area taken at the base of the crown, with the height of measurement reported alongside the value.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 3431, 3432, 3433. TRY 3431, 3432, and 3433 are the same area taken at the base of the plant, breast height, and base of the crown, with the height of measurement reported alongside the value.</rdfs:comment>
         <rdfs:label>Heartwood area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>

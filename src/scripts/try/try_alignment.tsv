@@ -653,7 +653,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 804	Leaf mesophyll palisade parenchym thickness	Leaf	match	BERVO:0002552		
 805	Leaf mesophyll spongiophyll thickness	Leaf	match	BERVO:0002553		
 806	Leaf hypodermis thickness	Leaf	gap			
-807	Crown (canopy) mass per ground area	Crown and canopy	match	BERVO:0002707		
+807	Crown (canopy) mass per ground area	Crown and canopy	broader	BERVO:0001970		Canopy goes in contexts.
 809	Leaf carotenoid content per leaf dry mass	Leaf	match	BERVO:0002546		
 810	Leaf anthocyanin content per leaf area	Leaf	match	BERVO:0002547		
 813	Plant morphological adaptations: seed or dispersal unit metamorphoses	Whole plant	gap			
@@ -2015,9 +2015,9 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3392	Branch hydraulic conductance	Twig, branch, shoot and bud	gap			
 3393	Photosynthesis: quantum efficiency of photosystem II (maximum potential; FvFm)	Photosynthesis and gas exchange	match	BERVO:0002559		
 3394	Photosynthesis quantum yield (QY; corresponding to photosynthetic efficiency)	Photosynthesis and gas exchange	match	BERVO:0002597		
-3395	Crown (canopy) dry mass per ground area (leaf mass per area * LAI)	Crown and canopy	broader	BERVO:0002707		Leaf goes in contexts.
-3396	Crown (canopy) water content per ground area (leaf water content * LAI)	Crown and canopy	match	BERVO:0002708		
-3397	Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area * LAI)	Crown and canopy	match	BERVO:0002709		
+3395	Crown (canopy) dry mass per ground area (leaf mass per area * LAI)	Crown and canopy	broader	BERVO:0001970		Canopy and Leaf go in contexts.
+3396	Crown (canopy) water content per ground area (leaf water content * LAI)	Crown and canopy	match	BERVO:0002707		
+3397	Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area * LAI)	Crown and canopy	match	BERVO:0002708		
 3398	Crown (canopy) carotenoid content per ground area (carotenoid mass per leaf area * LAI)	Crown and canopy	related	BERVO:0002545		Per unit ground area for a canopy, leaf content times leaf area index.
 3399	Crown (canopy) anthocyanin content per ground area (anthocyanin mass per leaf area * LAI)	Crown and canopy	related	BERVO:0002547		Per unit ground area for a canopy, leaf content times leaf area index.
 3400	Plant growth form simple consolidated	Whole plant	match	BERVO:0002378	growth_form	TRY variants differ in their value lists.
@@ -2048,15 +2048,15 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3425	Moss: fruiting frequency	Moss and fern	gap			
 3426	Moss: fruiting season	Moss and fern	gap			
 3427	Moss: vegetative regeneration	Moss and fern	gap			
-3428	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base	Whole plant	gap			
-3429	Plant biomass and allometry: Wood (sapwood) cross-sectional area at breast height	Whole plant	gap			
+3428	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base	Whole plant	broader	BERVO:0002447		Height of measurement (base of plant or breast height) is reported alongside the value.
+3429	Plant biomass and allometry: Wood (sapwood) cross-sectional area at breast height	Whole plant	broader	BERVO:0002447		Height of measurement (base of plant or breast height) is reported alongside the value.
 3430	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base of crown	Whole plant	broader	BERVO:0002447		Height of measurement (base of crown) is reported alongside the value.
-3431	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base	Whole plant	gap			
-3432	Plant biomass and allometry: Wood (heartwood) cross-sectional area at breast height	Whole plant	gap			
-3433	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base of crown	Whole plant	broader	BERVO:0002710		Height of measurement (base of crown) is reported alongside the value.
+3431	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base	Whole plant	broader	BERVO:0002709		Height of measurement (base of plant or breast height) is reported alongside the value.
+3432	Plant biomass and allometry: Wood (heartwood) cross-sectional area at breast height	Whole plant	broader	BERVO:0002709		Height of measurement (base of plant or breast height) is reported alongside the value.
+3433	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base of crown	Whole plant	broader	BERVO:0002709		Height of measurement (base of crown) is reported alongside the value.
 3435	Plant biomass and allometry: Bark cross-sectional area at breast height	Whole plant	gap			
-3437	Plant biomass and allometry: Stem cross-sectional area at base of the plant	Whole plant	gap			
-3438	Plant biomass and allometry: Stem cross-sectional area at breast height	Whole plant	gap			
+3437	Plant biomass and allometry: Stem cross-sectional area at base of the plant	Whole plant	broader	BERVO:0002648		Stem goes in contexts.
+3438	Plant biomass and allometry: Stem cross-sectional area at breast height	Whole plant	broader	BERVO:0002648		Stem goes in contexts.
 3439	Plant biomass and allometry: Stem cross-sectional area at base of the crown	Whole plant	broader	BERVO:0002648		Stem goes in contexts.
 3440	Plant biomass and allometry: Crown (canopy) area: projected as seen from above	Whole plant	match	BERVO:0002695		
 3441	Plant biomass and allometry: Leaf dry mass per plant	Whole plant	gap			
