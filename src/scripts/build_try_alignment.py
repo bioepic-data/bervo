@@ -1102,9 +1102,9 @@ MAPPED = [
     ("match", "BERVO:0002709", "3397", ""),
     ("related", "BERVO:0001968", "480", "Canopy closure is hemispherical sky obscuration from below, whereas TRY 480 is the ground area fraction covered by projected canopy."),
     ("related", "BERVO:0000591", "749", "EcoSIM grid-cell canopy transpiration rate, whereas TRY 749 is crown transpiration per plant or stand."),
-    ("broader", "BERVO:0002447", "3430", "Canopy goes in contexts."),
-    ("broader", "BERVO:0002710", "3433", "Canopy goes in contexts."),
-    ("broader", "BERVO:0002648", "3439", "Stem and Canopy go in contexts."),
+    ("broader", "BERVO:0002447", "3430", "Height of measurement (base of crown) is reported alongside the value."),
+    ("broader", "BERVO:0002710", "3433", "Height of measurement (base of crown) is reported alongside the value."),
+    ("broader", "BERVO:0002648", "3439", "Stem goes in contexts."),
 ]
 
 # The plant-functional-traits schema slot each TRY trait feeds

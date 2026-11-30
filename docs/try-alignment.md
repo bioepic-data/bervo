@@ -101,12 +101,14 @@ and areas of wood fibres; vessel element length, vessel wall thickness and the
 interconduit wall; the pit membrane, torus, aperture and pit area traits; ray density and
 height; and the torsional, impact and splitting strength, hardness and volumetric
 shrinkage of wood, with pith, collenchyma, stolon, tiller, spine, interconduit pit, pit
-membrane and torus concepts. The twenty-second added the crown and canopy traits:
-projected crown area, volume, length, width, depth, base height, density, exposure
-index, form, structure, canopy rainfall interception, canopy conductance, canopy dry
-mass, water content and chlorophyll content per ground area, and heartwood area, and
-mapped crown cover, crown transpiration, and stem, sapwood and heartwood areas at the
-base of the crown. The trace element and contaminant contents wait on the decisions in
+membrane and torus concepts. The twenty-second added the crown and canopy traits (with
+individual-crown traits under `Plant trait variable` and stand-level canopy traits under
+`Canopy variable`): projected crown area, volume, length, width, depth, base height,
+density, exposure index, form, structure, canopy rainfall interception, canopy
+conductance, canopy dry mass, water content and chlorophyll content per ground area, and
+heartwood area, and noted related existing terms for crown cover and canopy
+transpiration as well as stem, sapwood and heartwood areas at the base of the crown. The
+trace element and contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
