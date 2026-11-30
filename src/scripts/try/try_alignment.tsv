@@ -16,7 +16,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 17	Leaf compoundness	Leaf	gap			
 18	Plant height	Whole plant	match	BERVO:0002365	plant_height	
 19	Leaf mesophyll cell volume	Leaf	gap			
-20	Plant biomass and allometry: Crown (canopy) area per plant	Whole plant	gap			
+20	Plant biomass and allometry: Crown (canopy) area per plant	Whole plant	match	BERVO:0002695		
 21	Stem diameter	Stem, wood and bark	match	BERVO:0001884		
 22	Photosynthesis pathway	Photosynthesis and gas exchange	related	BERVO:0000835		The BERVO term distinguishes only C3 and C4; TRY includes CAM and intermediates.
 24	Bark thickness	Stem, wood and bark	match	BERVO:0002438		
@@ -29,7 +29,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 33	Seed (seedbank) longevity	Seed, fruit and dispersal	gap			
 34	Seed germination stimulation	Seed, fruit and dispersal	gap			
 35	Species tolerance to windthrow	Whole plant	gap			
-36	Crown (canopy) structure	Crown and canopy	gap			
+36	Crown (canopy) structure	Crown and canopy	match	BERVO:0002704		
 37	Leaf phenology type	Leaf	match	BERVO:0002397		
 38	Plant woodiness	Whole plant	match	BERVO:0002377	woodiness	
 39	Litter decomposition rate	Litter and woody debris	related	BERVO:0002491		TRY does not say whether this is a rate constant or a mass loss per unit time.
@@ -271,8 +271,8 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 316	Wood burning splinter test	Stem, wood and bark	gap			
 318	Species tolerance to fire	Whole plant	gap			
 320	Plant vital attributes of persistence and establishment	Whole plant	gap			
-324	Crown (canopy) length: diameter along the longest axis	Crown and canopy	gap			
-325	Crown (canopy) width	Crown and canopy	gap			
+324	Crown (canopy) length: diameter along the longest axis	Crown and canopy	match	BERVO:0002697		
+325	Crown (canopy) width	Crown and canopy	match	BERVO:0002698		
 326	Stem length	Stem, wood and bark	broader	BERVO:0002646		Stem goes in contexts.
 328	Plant vegetative reproduction: number of ramets	Whole plant	gap			
 329	Plant vegetative reproduction: clonality of ramets	Whole plant	gap			
@@ -356,7 +356,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 431	Litter labile compound content per litter dry mass	Litter and woody debris	gap			
 432	Coarse woody debris (CWD): carbon/nitrogen (C/N) ratio	Litter and woody debris	broader	BERVO:0002055		Coarse woody debris goes in contexts.
 435	Plant carbon (C) allocation to root, stem, leaves	Whole plant	gap			
-436	Crown (canopy) rainfall (water) interception	Crown and canopy	gap			
+436	Crown (canopy) rainfall (water) interception	Crown and canopy	match	BERVO:0002705		
 437	Plant number of leaves	Whole plant	related	BERVO:0000773		The BERVO term comes from a per-branch EcoSIM variable.
 439	Plant respiration rate per plant nitrogen (N) content	Photosynthesis and gas exchange	match	BERVO:0002592		Whole plant; the term covers a whole plant.
 442	Branch respiration rate per branch dry mass	Twig, branch, shoot and bud	broader	BERVO:0002519		Branch goes in contexts.
@@ -391,7 +391,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 476	Stem sapwood volume per stem volume	Stem, wood and bark	match	BERVO:0002654		
 478	Plant biomass and allometry: Wood dry mass per plant dry mass	Whole plant	broader	BERVO:0002582		Wood goes in contexts.
 479	Photosynthesis CO2 compensation point	Photosynthesis and gas exchange	related	BERVO:0000542		EcoSIM resolves it by node, not by leaf or plant.
-480	Crown (canopy) ground area fraction covered by projected canopy	Crown and canopy	gap			
+480	Crown (canopy) ground area fraction covered by projected canopy	Crown and canopy	match	BERVO:0001883		
 481	Stomata conductance model parameter (Ball-Berry, Jarvis, Leuning)	Photosynthesis and gas exchange	gap			
 486	Photosynthesis electron transport capacity (Jmax) per leaf nitrogen (N) content (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002588		
 487	Photosynthesis carboxylation capacity (Vcmax) per leaf nitrogen (N) content (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002587		
@@ -589,7 +589,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 719	Xylem hydraulic vulnerability, xylem cavitation vulnerability, embolism vulnerability, (P20, P50, P8	Stem, wood and bark	match	BERVO:0002398		
 720	Photosynthesis irradiance at saturation	Photosynthesis and gas exchange	match	BERVO:0002555		
 721	Photosynthesis light compensation point	Photosynthesis and gas exchange	match	BERVO:0002554		
-722	Crown (canopy) density	Crown and canopy	gap			
+722	Crown (canopy) density	Crown and canopy	match	BERVO:0002701		
 723	Leaf mid vein length	Leaf	match	BERVO:0002643		
 724	Leaf mid vein cross-sectional area	Leaf	match	BERVO:0002644		
 725	Leaf cell lumen area per leaf area	Leaf	gap			
@@ -611,7 +611,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 744	Leaf mid vein vessel diameter	Leaf	gap			
 745	Leaf mid vein conductivity	Leaf	gap			
 748	Leaf hydraulic conductance	Leaf	match	BERVO:0002404		
-749	Crown (canopy) transpiration	Crown and canopy	gap			
+749	Crown (canopy) transpiration	Crown and canopy	related	BERVO:0000591		EcoSIM grid-cell canopy transpiration rate, whereas TRY 749 is crown transpiration per plant or stand.
 751	Leaf epidermis conductance	Leaf	related	BERVO:0002408		Epidermal conductance, which may include leakage through incompletely closed stomata as well as through the cuticle.
 752	Plant hydraulic conductance	Whole plant	match	BERVO:0002614		
 753	Leaf chlorophyll fluorescence	Leaf	gap			
@@ -626,7 +626,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 767	Moss and fern spore mass	Moss and fern	gap			
 768	Litterfall per ground area	Litter and woody debris	gap			
 770	Plant mortality rate	Whole plant	match	BERVO:0002586		
-773	Crown (canopy) height (base to top)	Crown and canopy	gap			
+773	Crown (canopy) height (base to top)	Crown and canopy	match	BERVO:0002699		
 775	Shoot carbon (C) content per shoot dry mass	Twig, branch, shoot and bud	broader	BERVO:0002339		Shoot goes in contexts.
 776	Plant biomass and allometry: Plant surface area per plant dry mass of all green parts	Whole plant	gap			
 777	Leaf petiole fresh mass	Leaf	broader	BERVO:0002625		Petiole goes in contexts.
@@ -653,7 +653,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 804	Leaf mesophyll palisade parenchym thickness	Leaf	match	BERVO:0002552		
 805	Leaf mesophyll spongiophyll thickness	Leaf	match	BERVO:0002553		
 806	Leaf hypodermis thickness	Leaf	gap			
-807	Crown (canopy) mass per ground area	Crown and canopy	gap			
+807	Crown (canopy) mass per ground area	Crown and canopy	broader	BERVO:0001970		Canopy goes in contexts.
 809	Leaf carotenoid content per leaf dry mass	Leaf	match	BERVO:0002546		
 810	Leaf anthocyanin content per leaf area	Leaf	match	BERVO:0002547		
 813	Plant morphological adaptations: seed or dispersal unit metamorphoses	Whole plant	gap			
@@ -720,7 +720,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 886	Cone (strobilus) length	Flower and reproduction	gap			
 887	Litter (cone, strobilus) nitrogen (N) content per dry mass	Litter and woody debris	broader	BERVO:0002340		Cone and Dead vegetation go in contexts.
 888	Cone (strobilus) dry mass	Flower and reproduction	gap			
-889	Crown (canopy) base height (ground to base)	Crown and canopy	gap			
+889	Crown (canopy) base height (ground to base)	Crown and canopy	match	BERVO:0002700		
 890	Dispersal frequency	Seed, fruit and dispersal	gap			
 891	Dispersal probability	Seed, fruit and dispersal	gap			
 892	Dispersal unit appendages	Seed, fruit and dispersal	gap			
@@ -1688,7 +1688,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 2809	Seedbank duration	Seed, fruit and dispersal	gap			
 2810	Seed number per unknown unit	Seed, fruit and dispersal	gap			
 2813	Leaf venation type	Leaf	gap			
-2814	Plant biomass and allometry: Crown (canopy) volume per plant	Whole plant	gap			
+2814	Plant biomass and allometry: Crown (canopy) volume per plant	Whole plant	match	BERVO:0002696		
 2815	Leaf volatile organic carbon (VOC): other than monoterpenes emission	Photosynthesis and gas exchange	gap			
 2816	Species range: Highland or lowland vicariant of a genus	Species ecology and distribution	species_attribute			
 2817	Inflorescence length (height)	Flower and reproduction	gap			
@@ -1829,7 +1829,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3044	Seed width to length ratio	Seed, fruit and dispersal	gap			
 3045	Seed projected perimeter	Seed, fruit and dispersal	gap			
 3046	Leaf nitrogen (N) uptake rate	Leaf	gap			
-3047	Crown (canopy) exposure index	Crown and canopy	gap			
+3047	Crown (canopy) exposure index	Crown and canopy	match	BERVO:0002702		
 3048	Fruit palatability	Seed, fruit and dispersal	gap			
 3050	Leaf dry mass (cotyledons)	Leaf	broader	BERVO:0002396		Cotyledon goes in contexts.
 3051	Plant biomass and allometry: Leaf dry mass (cotyledons) per plant	Whole plant	gap			
@@ -2015,9 +2015,9 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3392	Branch hydraulic conductance	Twig, branch, shoot and bud	gap			
 3393	Photosynthesis: quantum efficiency of photosystem II (maximum potential; FvFm)	Photosynthesis and gas exchange	match	BERVO:0002559		
 3394	Photosynthesis quantum yield (QY; corresponding to photosynthetic efficiency)	Photosynthesis and gas exchange	match	BERVO:0002597		
-3395	Crown (canopy) dry mass per ground area (leaf mass per area * LAI)	Crown and canopy	gap			
-3396	Crown (canopy) water content per ground area (leaf water content * LAI)	Crown and canopy	gap			
-3397	Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area * LAI)	Crown and canopy	gap			
+3395	Crown (canopy) dry mass per ground area (leaf mass per area * LAI)	Crown and canopy	broader	BERVO:0001970		Canopy and Leaf go in contexts.
+3396	Crown (canopy) water content per ground area (leaf water content * LAI)	Crown and canopy	match	BERVO:0002707		
+3397	Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area * LAI)	Crown and canopy	match	BERVO:0002708		
 3398	Crown (canopy) carotenoid content per ground area (carotenoid mass per leaf area * LAI)	Crown and canopy	related	BERVO:0002545		Per unit ground area for a canopy, leaf content times leaf area index.
 3399	Crown (canopy) anthocyanin content per ground area (anthocyanin mass per leaf area * LAI)	Crown and canopy	related	BERVO:0002547		Per unit ground area for a canopy, leaf content times leaf area index.
 3400	Plant growth form simple consolidated	Whole plant	match	BERVO:0002378	growth_form	TRY variants differ in their value lists.
@@ -2048,17 +2048,17 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3425	Moss: fruiting frequency	Moss and fern	gap			
 3426	Moss: fruiting season	Moss and fern	gap			
 3427	Moss: vegetative regeneration	Moss and fern	gap			
-3428	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base	Whole plant	gap			
-3429	Plant biomass and allometry: Wood (sapwood) cross-sectional area at breast height	Whole plant	gap			
-3430	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base of crown	Whole plant	gap			
-3431	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base	Whole plant	gap			
-3432	Plant biomass and allometry: Wood (heartwood) cross-sectional area at breast height	Whole plant	gap			
-3433	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base of crown	Whole plant	gap			
+3428	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base	Whole plant	broader	BERVO:0002447		Height of measurement (base of plant or breast height) is reported alongside the value.
+3429	Plant biomass and allometry: Wood (sapwood) cross-sectional area at breast height	Whole plant	broader	BERVO:0002447		Height of measurement (base of plant or breast height) is reported alongside the value.
+3430	Plant biomass and allometry: Wood (sapwood) cross-sectional area at base of crown	Whole plant	broader	BERVO:0002447		Height of measurement (base of crown) is reported alongside the value.
+3431	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base	Whole plant	broader	BERVO:0002709		Height of measurement (base of plant or breast height) is reported alongside the value.
+3432	Plant biomass and allometry: Wood (heartwood) cross-sectional area at breast height	Whole plant	broader	BERVO:0002709		Height of measurement (base of plant or breast height) is reported alongside the value.
+3433	Plant biomass and allometry: Wood (heartwood) cross-sectional area at base of crown	Whole plant	broader	BERVO:0002709		Height of measurement (base of crown) is reported alongside the value.
 3435	Plant biomass and allometry: Bark cross-sectional area at breast height	Whole plant	gap			
-3437	Plant biomass and allometry: Stem cross-sectional area at base of the plant	Whole plant	gap			
-3438	Plant biomass and allometry: Stem cross-sectional area at breast height	Whole plant	gap			
-3439	Plant biomass and allometry: Stem cross-sectional area at base of the crown	Whole plant	gap			
-3440	Plant biomass and allometry: Crown (canopy) area: projected as seen from above	Whole plant	gap			
+3437	Plant biomass and allometry: Stem cross-sectional area at base of the plant	Whole plant	broader	BERVO:0002648		Stem goes in contexts; height of measurement (base of plant or breast height) is reported alongside the value.
+3438	Plant biomass and allometry: Stem cross-sectional area at breast height	Whole plant	broader	BERVO:0002648		Stem goes in contexts; height of measurement (base of plant or breast height) is reported alongside the value.
+3439	Plant biomass and allometry: Stem cross-sectional area at base of the crown	Whole plant	broader	BERVO:0002648		Stem goes in contexts; height of measurement (base of crown) is reported alongside the value.
+3440	Plant biomass and allometry: Crown (canopy) area: projected as seen from above	Whole plant	match	BERVO:0002695		
 3441	Plant biomass and allometry: Leaf dry mass per plant	Whole plant	gap			
 3442	Plant biomass and allometry: Wood (sapwood) dry mass per plant	Whole plant	gap			
 3443	Plant biomass and allometry: Wood (heartwood) dry mass per plant	Whole plant	gap			
@@ -2084,7 +2084,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3466	Leaf sheath dry mass	Leaf	broader	BERVO:0002624		Leaf sheath goes in contexts.
 3467	Leaf sheath area per sheath dry mass (sheath SLA)	Leaf	broader	BERVO:0002627		Leaf sheath goes in contexts.
 3468	Leaf water & osmotic potential: leaf water potential at turgor loss point	Leaf	match	BERVO:0002400		
-3471	Crown (canopy) form	Crown and canopy	gap			
+3471	Crown (canopy) form	Crown and canopy	match	BERVO:0002703		
 3472	Stem specific density (SSD, stem dry mass per stem fresh volume) or wood density: sapwood	Stem, wood and bark	broader	BERVO:0002371		Sapwood goes in contexts.
 3473	Stem specific density (SSD, stem dry mass per stem fresh volume) or wood density: branch	Stem, wood and bark	broader	BERVO:0002371		Branch goes in contexts.
 3474	Leaf chlorophyll content per leaf dry mass (Chl a)	Leaf	related	BERVO:0002475		Chlorophyll a only.
@@ -2286,7 +2286,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3681	Twig mucilage canals fraction	Twig, branch, shoot and bud	gap			
 3682	Twig axial+ray parenchyma fraction	Twig, branch, shoot and bud	broader	BERVO:0002527		Twig goes in contexts.
 3683	Twig fibre fraction	Twig, branch, shoot and bud	broader	BERVO:0002524		Twig goes in contexts.
-3684	Crown (canopy) elevation (bottom height)	Crown and canopy	gap			
+3684	Crown (canopy) elevation (bottom height)	Crown and canopy	match	BERVO:0002700		
 3685	Plant multi-stemness	Whole plant	gap			
 3686	Shoot erectness	Twig, branch, shoot and bud	gap			
 3687	Photosynthesis organ	Photosynthesis and gas exchange	gap			
@@ -2527,7 +2527,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3942	Plant height versus stem diameter ratio	Whole plant	gap			
 3943	Plant growth form factor (according to FIA)	Whole plant	gap			
 3945	Plant lifespan: age trees reach in forested stands	Whole plant	related	BERVO:0002613		The age trees reach in forested stands, rather than the lifespan of the species.
-3946	Crown (canopy) conductance for water	Crown and canopy	gap			
+3946	Crown (canopy) conductance for water	Crown and canopy	match	BERVO:0002706		
 3947	Seed year interval	Seed, fruit and dispersal	gap			
 3948	Seedling temperature tolerance	Seed, fruit and dispersal	gap			
 3949	Plant secondary compounds: antifungal chemicals	Whole plant	gap			
