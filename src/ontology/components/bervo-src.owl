@@ -26570,15 +26570,17 @@
     <!-- https://w3id.org/bervo/BERVO_0001559 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001559">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
-        <obo:IAO_0000115>The volume of liquid water that would result from melting the solid ice component within a snowpack layer. This parameter represents the water storage potential of dry snow, essential for hydrological modeling and water resource assessment in snow-dominated watersheds.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001873"/>
+        <obo:IAO_0000115>Volume of liquid water that would result from melting the dry snow component within a snowpack layer.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VLDrySnoWE_snvr</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), aligned with BERVO:0001573, issue #67</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
         <rdfs:label>Water equivalent dry snow in snowpack layer</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
 
@@ -26902,9 +26904,12 @@
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
         <rdfs:label>Water equivalent snowpack</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
 
@@ -31921,11 +31926,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001873">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
-        <obo:IAO_0000115>Depth of liquid water that would result from melting the entire snowpack over a unit area, combining its ice and liquid water content.</obo:IAO_0000115>
+        <obo:IAO_0000115>Depth or volume of liquid water that would result from melting the snowpack or a snowpack component over a unit area or grid cell.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/snowWaterEquivalent"/>
         <oboInOwl:hasRelatedSynonym>snow-water_equivalent</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: snow-water_equivalent [m]. Generic depth form; Water equivalent snowpack is the EcoSIM volume per grid cell and is a child of this term. ODM2 variable name concept &quot;Snow water equivalent&quot;: The depth of water if a snow cover is completely melted, expressed in units of depth, on a corresponding horizontal surface area.</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
+        <rdfs:comment>ATS: snow-water_equivalent [m]. Generic depth form; whole-snowpack and component water equivalents (including EcoSIM volume-per-grid-cell forms) sit under this term. ODM2 variable name concept &quot;Snow water equivalent&quot;: The depth of water if a snow cover is completely melted, expressed in units of depth, on a corresponding horizontal surface area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), broadened for component water equivalents, issue #67</rdfs:comment>
         <rdfs:label>Snow water equivalent</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
