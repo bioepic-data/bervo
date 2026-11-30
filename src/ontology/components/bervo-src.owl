@@ -32127,7 +32127,7 @@
         <oboInOwl:hasRelatedSynonym>crown cover</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fractional cover</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 18 2026), CHESS gap analysis for issue #29</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 480. CHESS: Vegetation_Cover, Cover_Percent, FractionalCover. Percent area covered by specified plant (BERVO:0001834) is the per-taxon form. Unvegetated cover (BERVO:0001975) is its complement: the two sum to 1.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 480. CHESS: Vegetation_Cover, Cover_Percent, FractionalCover. Percent area covered by specified plant (BERVO:0001834) is the per-taxon form. Unvegetated cover (BERVO:0001975) is its complement: the two sum to 1. Distinct from Canopy closure (BERVO:0001968), which measures hemispherical sky obscuration from below.</rdfs:comment>
         <rdfs:label>Fractional vegetation cover</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
@@ -46860,7 +46860,7 @@
         <obo:IAO_0000115>Mass of liquid water contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) water content per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; kept as a canopy-specific term because BERVO has no vegetation-level water content per ground area term; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602).</rdfs:comment>
         <rdfs:label>Canopy water content per ground area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{H2O}.m-2</bervo:BERVO_has_unit>
@@ -46879,7 +46879,7 @@
         <obo:IAO_0000115>Mass of chlorophyll contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) chlorophyll content per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3397. Computed in TRY as chlorophyll mass per leaf area * LAI; canopy-area counterpart to Leaf chlorophyll content per unit area (BERVO:0002474).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3397. Computed in TRY as chlorophyll mass per leaf area * LAI; kept as a canopy-specific term because BERVO has no vegetation-level chlorophyll content per ground area term; canopy-area counterpart to Leaf chlorophyll content per unit area (BERVO:0002474).</rdfs:comment>
         <rdfs:label>Canopy chlorophyll content per ground area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{chlorophyll}.m-2</bervo:BERVO_has_unit>
