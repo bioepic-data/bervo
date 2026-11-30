@@ -1106,7 +1106,8 @@ MAPPED = [
     ("broader", "BERVO:0002447", "3430", "Height of measurement (base of crown) is reported alongside the value."),
     ("broader", "BERVO:0002709", "3431 3432", "Height of measurement (base of plant or breast height) is reported alongside the value."),
     ("broader", "BERVO:0002709", "3433", "Height of measurement (base of crown) is reported alongside the value."),
-    ("broader", "BERVO:0002648", "3437 3438 3439", "Stem goes in contexts."),
+    ("broader", "BERVO:0002648", "3437 3438", "Stem goes in contexts; height of measurement (base of plant or breast height) is reported alongside the value."),
+    ("broader", "BERVO:0002648", "3439", "Stem goes in contexts; height of measurement (base of crown) is reported alongside the value."),
 ]
 
 # The plant-functional-traits schema slot each TRY trait feeds

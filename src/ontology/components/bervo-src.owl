@@ -33655,7 +33655,7 @@
         <obo:IAO_0000115>Dry mass of plant material per unit ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/biomassVegetation"/>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 3</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Biomass, vegetation&quot;: Total dry mass of plant material per unit area or volume. AmeriFlux BADM variable name: BIOMASS. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: ROOT_BIOMASS_TOT, ROOT_BIOMASS_FINE, ROOT_BIOMASS_CRS, SNAG_MASS. The current BADM standard reports one BIOMASS value with BIOMASS_ORGAN, BIOMASS_STATUS and BIOMASS_VEGTYPE, which map to the plant organ, vegetation status and plant functional type concepts. Snags, dead trees still standing, are biomass with BIOMASS_STATUS Dead Standing, so SNAG_MASS maps here; stumps go to Litter and debris mass (BERVO:0002338). TRY traits mapped here, with what narrows each one in contexts: 457, 798, 1110, 1501, 1762, 1795, 2018, 2051, 2307, 2563, 2786, 807, 3395.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Biomass, vegetation&quot;: Total dry mass of plant material per unit area or volume. AmeriFlux BADM variable name: BIOMASS. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: ROOT_BIOMASS_TOT, ROOT_BIOMASS_FINE, ROOT_BIOMASS_CRS, SNAG_MASS. The current BADM standard reports one BIOMASS value with BIOMASS_ORGAN, BIOMASS_STATUS and BIOMASS_VEGTYPE, which map to the plant organ, vegetation status and plant functional type concepts. Snags, dead trees still standing, are biomass with BIOMASS_STATUS Dead Standing, so SNAG_MASS maps here; stumps go to Litter and debris mass (BERVO:0002338). TRY traits mapped here, with what narrows each one in contexts: 457, 798, 807, 1110, 1501, 1762, 1795, 2018, 2051, 2307, 2563, 2786, 3395.</rdfs:comment>
         <rdfs:label>Vegetation biomass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g.m-2</bervo:BERVO_has_unit>
@@ -45789,7 +45789,7 @@
         <obo:IAO_0000115>Area of a section through a single plant organ or part of one, taken at right angles to its long axis.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ cross-sectional area</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Code (Nov 13 2026), after Leaf midvein cross-sectional area (BERVO:0002644), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3663, 3437, 3438, 3439. Organ goes in contexts. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3437, 3438, 3439, 3663. Organ goes in contexts; for TRY 3437, 3438, and 3439, the height of measurement (base of plant, breast height, or base of crown) is reported alongside the value. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
         <rdfs:label>Plant organ cross-sectional area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -46841,10 +46841,9 @@
         <oboInOwl:hasExactSynonym>canopy conductance for water</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) conductance for water</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3946. Water vapor conductance; canopy conductance to CO2 would be a separate term.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3946. Water vapor conductance; velocity-basis conductance (m.s-1) converts through the molar density of air and would be a separate term, and canopy conductance to CO2 would be a separate term.</rdfs:comment>
         <rdfs:label>Canopy conductance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001299"/>
-        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mmol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
@@ -46860,7 +46859,7 @@
         <obo:IAO_0000115>Mass of liquid water contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) water content per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; kept as a canopy-specific term because BERVO has no vegetation-level water content per ground area term; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; the quantity is foliage water only, excluding woody parts (branches and stems); kept as a canopy-specific term because BERVO has no vegetation-level water content per ground area term; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602).</rdfs:comment>
         <rdfs:label>Canopy water content per ground area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{H2O}.m-2</bervo:BERVO_has_unit>
