@@ -108,8 +108,20 @@ density, exposure index, form, structure, canopy rainfall interception, canopy
 conductance, canopy water content and chlorophyll content per ground area, and heartwood
 area; mapped crown cover to `Fractional vegetation cover`, canopy dry mass per ground area
 to `Vegetation biomass`, and stem, sapwood and heartwood cross-sectional areas at multiple
-heights; and noted a related existing term for canopy transpiration. The trace element and
-contaminant contents wait on the decisions in
+heights; and noted a related existing term for canopy transpiration. The twenty-third
+added the remaining photosynthesis and gas exchange traits: stomatal cross-sectional,
+surface and pore areas, guard cell size, mass-based stomatal conductance, water potential
+and VPD thresholds for stomatal closure, stomatal conductance model parameters, potential
+stomatal conductance index, stomatal closure strategy and predawn-to-midday conductance
+ratio; leaf growth and maintenance respiration coefficients, dark-minus-light respiration,
+nighttime intercellular CO2, Rd/Vcmax and whole-plant respiration; isoprene and
+monoterpene emission capacities and non-monoterpene VOC emission rate; Rubisco oxygenation
+capacity, net assimilation rate, photoperiodism daylength and type, chloroplast CO2 and
+CO2 drawdowns, photosynthesis-to-respiration and construction-cost ratios, photosynthetic
+performance index, photosynthetic apparatus morphology, and twig and stem photosynthetic
+bark, with a `Volatile organic compound` concept; and mapped A/Ci curve gas-exchange
+traits to the existing leaf terms. The trace element and contaminant contents wait on the
+decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
@@ -193,7 +205,7 @@ disagree. `tests/test_try_alignment.py` runs it.
 
 ## Summary
 
-1311 TRY traits map to a BERVO term. 1298 are gaps and 52 are
+1360 TRY traits map to a BERVO term. 1249 are gaps and 52 are
 species attributes.
 
 | Group | `match` | `broader` | `related` | `gap` | `species_attribute` | Total |
@@ -204,7 +216,7 @@ species attributes.
 | Leaf | 94 | 73 | 40 | 210 | 1 | 418 |
 | Litter and woody debris | 5 | 146 | 15 | 33 |  | 199 |
 | Moss and fern |  |  |  | 21 |  | 21 |
-| Photosynthesis and gas exchange | 40 | 7 | 17 | 49 |  | 113 |
+| Photosynthesis and gas exchange | 86 | 10 | 17 |  |  | 113 |
 | Plot and stand | 2 |  |  | 7 | 1 | 10 |
 | Root | 31 | 135 | 17 | 225 |  | 408 |
 | Seed, fruit and dispersal | 33 | 7 | 9 | 64 |  | 113 |
@@ -213,7 +225,7 @@ species attributes.
 | Stem, wood and bark | 60 | 127 | 17 | 119 |  | 323 |
 | Twig, branch, shoot and bud | 2 | 107 | 13 | 49 |  | 171 |
 | Whole plant | 25 | 29 | 8 | 207 |  | 269 |
-| **Total** | **315** | **832** | **164** | **1298** | **52** | **2661** |
+| **Total** | **361** | **835** | **164** | **1249** | **52** | **2661** |
 
 ## Matches
 
@@ -252,6 +264,7 @@ species attributes.
 | 59 | Plant lifespan (longevity) | `BERVO:0002613` Plant lifespan |  |
 | 63 | Stomata density | `BERVO:0002469` Stomatal density |  |
 | 66 | Seed terminal velocity | `BERVO:0002427` Diaspore terminal velocity | TRY names it for the seed; what falls is the diaspore. |
+| 68 | Stomata cross-sectional area | `BERVO:0002710` Stomatal cross-sectional area |  |
 | 77 | Plant growth rate relative (plant relative growth rate, RGR) | `BERVO:0002612` Plant relative growth rate |  |
 | 82 | Root tissue density (root dry mass per root volume) | `BERVO:0002376` Root tissue density |  |
 | 83 | Root diameter | `BERVO:0002375` Root diameter |  |
@@ -264,6 +277,7 @@ species attributes.
 | 101 | Leaf epidermis thickness | `BERVO:0002549` Leaf epidermis thickness |  |
 | 103 | Leaf mesophyll thickness | `BERVO:0002551` Leaf mesophyll thickness |  |
 | 104 | Leaf mid vein thickness | `BERVO:0002642` Leaf midvein thickness |  |
+| 106 | Stomata conductance per leaf dry mass | `BERVO:0002716` Leaf stomatal conductance per unit dry mass |  |
 | 109 | Leaf area per plant dry mass (leaf area ratio; LAR) | `BERVO:0002484` Leaf area ratio |  |
 | 111 | Leaf transpiration rate per leaf area | `BERVO:0002483` Leaf transpiration rate per unit area |  |
 | 112 | Seed germination lag time | `BERVO:0002571` Seed germination lag time |  |
@@ -310,15 +324,22 @@ species attributes.
 | 325 | Crown (canopy) width | `BERVO:0002698` Crown width |  |
 | 413 | Leaf chlorophyll content per leaf area | `BERVO:0002474` Leaf chlorophyll content per unit area |  |
 | 417 | Leaf xanthophyll plus carotene content per leaf area | `BERVO:0002545` Leaf carotenoid content per unit area |  |
+| 427 | Stomata conductance: leaf water potential at initial reduction | `BERVO:0002717` Leaf water potential at initial stomatal closure |  |
+| 428 | Stomata conductance: leaf water potential at final reduction | `BERVO:0002718` Leaf water potential at complete stomatal closure |  |
+| 429 | Stomata conductance: vapor pressure deficit at initial reduction | `BERVO:0002719` Vapor pressure deficit at initial stomatal closure |  |
+| 430 | Stomata conductance: vapor pressure deficit at final reduction | `BERVO:0002720` Vapor pressure deficit at complete stomatal closure |  |
 | 436 | Crown (canopy) rainfall (water) interception | `BERVO:0002705` Canopy rainfall interception |  |
 | 439 | Plant respiration rate per plant nitrogen (N) content | `BERVO:0002592` Plant tissue respiration rate per unit nitrogen | Whole plant; the term covers a whole plant. |
 | 476 | Stem sapwood volume per stem volume | `BERVO:0002654` Stem sapwood volume fraction |  |
 | 480 | Crown (canopy) ground area fraction covered by projected canopy | `BERVO:0001883` Fractional vegetation cover |  |
+| 481 | Stomata conductance model parameter (Ball-Berry, Jarvis, Leuning) | `BERVO:0002721` Stomatal conductance model parameter |  |
 | 486 | Photosynthesis electron transport capacity (Jmax) per leaf nitrogen (N) content (Farquhar model) | `BERVO:0002588` Leaf maximum electron transport rate per unit nitrogen |  |
 | 487 | Photosynthesis carboxylation capacity (Vcmax) per leaf nitrogen (N) content (Farquhar model) | `BERVO:0002587` Leaf maximum carboxylation rate per unit nitrogen |  |
 | 488 | Photosynthesis electron transport capacity (Jmax) temperature dependence (Farquhar model) | `BERVO:0002591` Leaf maximum electron transport rate temperature sensitivity |  |
 | 489 | Crown (canopy) radiation extinction coefficient | `BERVO:0002611` Canopy radiation extinction coefficient |  |
 | 491 | Leaf carotenoid content per leaf area | `BERVO:0002545` Leaf carotenoid content per unit area |  |
+| 496 | Leaf respiration coefficient: growth | `BERVO:0002726` Leaf growth respiration coefficient |  |
+| 499 | Leaf respiration coefficient: maintenance | `BERVO:0002727` Leaf maintenance respiration coefficient |  |
 | 505 | Leaf starch content per leaf dry mass | `BERVO:0002479` Leaf starch content per unit dry mass |  |
 | 507 | Leaf non-structural carbon (TNC) content per leaf dry mass | `BERVO:0002478` Leaf non-structural carbohydrate content per unit dry mass |  |
 | 510 | Leaf nitrogen (N) retranslocation prior to leaf senescence | `BERVO:0002557` Leaf nitrogen resorption efficiency |  |
@@ -332,6 +353,8 @@ species attributes.
 | 537 | Photosynthesis carboxylation capacity (Vcmax) temperature dependence (Farquhar model) | `BERVO:0002590` Leaf maximum carboxylation rate temperature sensitivity |  |
 | 570 | Leaf carbon (C) content per leaf area | `BERVO:0002186` Leaf carbon content per unit area |  |
 | 583 | Leaf porosity | `BERVO:0002602` Leaf porosity |  |
+| 665 | Leaf respiration rate in the dark minus respiration in light, mass based | `BERVO:0002728` Leaf dark minus light respiration rate per unit dry mass |  |
+| 666 | Photosynthesis oxygenation capacity (Farquhar model) | `BERVO:0002735` Leaf maximum oxygenation rate |  |
 | 668 | Plant nitrogen (N) content per plant dry mass | `BERVO:0002340` Plant tissue nitrogen content | Whole plant; the term covers whole plant material. |
 | 675 | Root total non-structural carbon (TNC) content per root dry mass | `BERVO:0002448` Root non-structural carbohydrate content per unit dry mass |  |
 | 709 | Leaf cuticular conductance | `BERVO:0002408` Leaf cuticular conductance |  |
@@ -343,7 +366,9 @@ species attributes.
 | 723 | Leaf mid vein length | `BERVO:0002643` Leaf midvein length |  |
 | 724 | Leaf mid vein cross-sectional area | `BERVO:0002644` Leaf midvein cross-sectional area |  |
 | 731 | Leaf anthocyanin content per leaf dry mass | `BERVO:0002548` Leaf anthocyanin content per unit dry mass |  |
+| 733 | Stomata guard cell size | `BERVO:0002711` Stomatal guard cell size |  |
 | 734 | Stomata pore length | `BERVO:0002518` Stomatal pore length |  |
+| 735 | Stomata pore area per leaf surface area (abaxial, adaxial, total) | `BERVO:0002712` Stomatal pore area per leaf area |  |
 | 740 | Leaf vein density | `BERVO:0002480` Leaf vein density |  |
 | 748 | Leaf hydraulic conductance | `BERVO:0002404` Leaf hydraulic conductance |  |
 | 752 | Plant hydraulic conductance | `BERVO:0002614` Plant hydraulic conductance |  |
@@ -351,6 +376,8 @@ species attributes.
 | 770 | Plant mortality rate | `BERVO:0002586` Plant mortality rate |  |
 | 773 | Crown (canopy) height (base to top) | `BERVO:0002699` Crown depth |  |
 | 779 | Leaf petiole diameter (width) | `BERVO:0002628` Petiole diameter |  |
+| 780 | Stomata area per leaf area | `BERVO:0002713` Stomatal area per leaf area |  |
+| 784 | Photosynthesis net assimilation rate per leaf area (NAR) | `BERVO:0002736` Net assimilation rate |  |
 | 785 | Root dry mass per root fresh mass (root dry matter content; RDMC) | `BERVO:0002411` Root dry matter content |  |
 | 804 | Leaf mesophyll palisade parenchym thickness | `BERVO:0002552` Leaf palisade mesophyll thickness |  |
 | 805 | Leaf mesophyll spongiophyll thickness | `BERVO:0002553` Leaf spongy mesophyll thickness |  |
@@ -361,8 +388,10 @@ species attributes.
 | 918 | Fruit length | `BERVO:0002432` Fruit length |  |
 | 919 | Fruit dry mass | `BERVO:0002434` Fruit dry mass |  |
 | 928 | Leaf area-specific conductivity (leaf specific conductivity) | `BERVO:0002405` Leaf-specific hydraulic conductivity |  |
+| 937 | Leaf isoprene emission category | `BERVO:0002732` Leaf isoprene emission capacity |  |
 | 938 | Leaf isoprene emission rate per leaf area | `BERVO:0002514` Leaf isoprene emission rate |  |
 | 964 | Leaf mesophyll conductance | `BERVO:0002560` Leaf mesophyll conductance |  |
+| 965 | Leaf volatile organic carbon (VOC): monoterpene emission category | `BERVO:0002733` Leaf monoterpene emission capacity |  |
 | 966 | Leaf volatile organic carbon (VOC): monoterpene emission rate per leaf area | `BERVO:0002515` Leaf monoterpene emission rate |  |
 | 977 | Leaf sheath length | `BERVO:0002631` Leaf sheath length |  |
 | 982 | Leaf relative water content (leaf water content fresh / leaf water content saturated; RWC) | `BERVO:0002403` Leaf relative water content |  |
@@ -370,6 +399,8 @@ species attributes.
 | 985 | Leaflet length | `BERVO:0002632` Leaflet length |  |
 | 986 | Leaflet width | `BERVO:0002633` Leaflet width |  |
 | 994 | Litter decomposition rate constant | `BERVO:0002491` Decomposition rate constant |  |
+| 1012 | Photosynthesis photoperiodism: threshold value | `BERVO:0002737` Photoperiodism critical daylength |  |
+| 1013 | Photosynthesis photoperiodism: type | `BERVO:0002738` Photoperiodism response type |  |
 | 1021 | Plant carbon/nitrogen (C/N) ratio | `BERVO:0002055` Plant tissue carbon to nitrogen mass ratio | Whole plant; the term covers a whole plant. |
 | 1031 | Plant biomass and allometry: number of inflorescences per plant | `BERVO:0002620` Inflorescence number per plant |  |
 | 1042 | Pollen diameter | `BERVO:0002575` Pollen grain diameter |  |
@@ -388,6 +419,7 @@ species attributes.
 | 1181 | Stem dry mass per stem fresh mass (stem dry matter content, StDMC) | `BERVO:0002440` Stem dry matter content |  |
 | 1187 | Stem longevity | `BERVO:0002656` Stem lifespan |  |
 | 1190 | Stomata length | `BERVO:0002516` Stomatal length |  |
+| 1191 | Stomata surface area | `BERVO:0002714` Stomatal surface area |  |
 | 1192 | Stomata width | `BERVO:0002517` Stomatal width |  |
 | 1195 | Wood xylem torus diameter | `BERVO:0002680` Wood pit torus diameter |  |
 | 1196 | Wood xylem torus diameter per outer pit apertuer diameter | `BERVO:0002682` Wood pit torus to aperture diameter ratio |  |
@@ -404,6 +436,7 @@ species attributes.
 | 1236 | Wood vessel cell-wall thickness | `BERVO:0002676` Wood vessel wall thickness |  |
 | 1253 | Leaf magnesium (Mg) content per leaf area | `BERVO:0002568` Leaf magnesium content per unit area |  |
 | 1261 | Stem circumference | `BERVO:0002650` Stem circumference |  |
+| 1266 | Leaf respiration intercellular CO2 concentration at nighttime | `BERVO:0002729` Nighttime leaf intercellular carbon dioxide concentration |  |
 | 1278 | Root stele fraction: stele diameter divided by root diameter | `BERVO:0002540` Root stele diameter fraction |  |
 | 1279 | Root stele diameter | `BERVO:0002450` Root stele diameter |  |
 | 1280 | Root cross-sectional fraction of stele area to root area | `BERVO:0002541` Root stele area fraction |  |
@@ -420,6 +453,8 @@ species attributes.
 | 1508 | Root length per soil volume | `BERVO:0002544` Root length per soil volume |  |
 | 2700 | Belowground plant organ growth: belowground plant organ dry mass production per ground area per year | `BERVO:0002342` Belowground net primary production |  |
 | 2814 | Plant biomass and allometry: Crown (canopy) volume per plant | `BERVO:0002696` Crown volume |  |
+| 2815 | Leaf volatile organic carbon (VOC): other than monoterpenes emission | `BERVO:0002734` Leaf non-monoterpene volatile organic compound emission rate |  |
+| 2943 | Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax) | `BERVO:0002730` Leaf dark respiration to maximum carboxylation capacity ratio |  |
 | 2947 | Inflorescence: number of flowers per inflorescence | `BERVO:0002580` Flower number per inflorescence |  |
 | 2948 | Paleo trait: leaf petiole width | `BERVO:0002628` Petiole diameter | Measured on fossil leaves; the quantity is the same. |
 | 2949 | Paleo trait: leaf area | `BERVO:0002368` Individual leaf area | Reconstructed from fossil leaves; the quantity is the same. |
@@ -427,6 +462,7 @@ species attributes.
 | 2999 | Flower number per plant | `BERVO:0002579` Flower number per plant |  |
 | 3002 | Leaf mesophyll surface area exposed to internal airspace | `BERVO:0002600` Leaf mesophyll surface area exposed to intercellular space per unit leaf area |  |
 | 3003 | Leaf chloroplast surface area exposed to internal airspace | `BERVO:0002601` Leaf chloroplast surface area exposed to intercellular space per unit leaf area |  |
+| 3007 | Photosynthesis CO2 concentration at chloroplast | `BERVO:0002739` Chloroplast carbon dioxide concentration |  |
 | 3018 | Wood cross-sectional fraction of Vessel (conduit) area | `BERVO:0002523` Wood vessel area fraction |  |
 | 3019 | Wood cross-sectional fraction of fibre area | `BERVO:0002524` Wood fibre area fraction |  |
 | 3020 | Wood cross-sectional fraction of wod ray area | `BERVO:0002525` Wood ray parenchyma area fraction |  |
@@ -444,6 +480,7 @@ species attributes.
 | 3070 | Plant nitrogen (N) uptake efficiency (plant nitrogen acquired per nitrogen available) | `BERVO:0002615` Plant nitrogen uptake efficiency |  |
 | 3071 | Leaf rhachis length | `BERVO:0002630` Leaf rachis length |  |
 | 3086 | Leaf area per leaf dry mass (specific leaf area, SLA or 1/LMA) petiole, rhachis and midrib excluded | `BERVO:0002369` Specific leaf area | TRY variants differ in whether the petiole, rhachis and midrib are included. |
+| 3087 | Stomata conductance per leaf area at turgor loss point | `BERVO:0002722` Leaf stomatal conductance at turgor loss point |  |
 | 3106 | Plant height vegetative | `BERVO:0002366` Vegetative plant height |  |
 | 3107 | Plant height generative | `BERVO:0002367` Generative plant height |  |
 | 3108 | Leaf area (in case of compound leaves: leaf, petiole excluded) | `BERVO:0002368` Individual leaf area | TRY variants differ in whether the petiole is included. |
@@ -453,14 +490,17 @@ species attributes.
 | 3115 | Leaf area per leaf dry mass (specific leaf area, SLA or 1/LMA): petiole excluded | `BERVO:0002369` Specific leaf area | TRY variants differ in whether the petiole, rhachis and midrib are included. |
 | 3116 | Leaf area per leaf dry mass (specific leaf area, SLA or 1/LMA): petiole included | `BERVO:0002369` Specific leaf area | TRY variants differ in whether the petiole, rhachis and midrib are included. |
 | 3117 | Leaf area per leaf dry mass (specific leaf area, SLA or 1/LMA): undefined if petiole is in- or exclu | `BERVO:0002369` Specific leaf area | TRY variants differ in whether the petiole, rhachis and midrib are included. |
+| 3126 | Photosynthesis drawdown of CO2 concentration from ambient airspace to intercellular airspace | `BERVO:0002740` Ambient to intercellular carbon dioxide drawdown |  |
 | 3136 | Root branching intensity 3: number of root tips per total root length | `BERVO:0002542` Root tips per unit root length |  |
 | 3147 | Root starch content per dry mass | `BERVO:0002449` Root starch content per unit dry mass |  |
 | 3362 | Photosynthesis: maximum rate of PEPc carboxylation (Vpmax) per leaf area | `BERVO:0002593` Leaf maximum phosphoenolpyruvate carboxylation rate per unit area |  |
+| 3366 | Photosynthesis A/Ci curve: intercellular CO2 concentration | `BERVO:0002741` Leaf intercellular carbon dioxide concentration |  |
 | 3372 | Seed nitrogen (N) content per seed | `BERVO:0002616` Seed nitrogen content per seed |  |
 | 3373 | Seed phosphorus (P) content per seed | `BERVO:0002617` Seed phosphorus content per seed |  |
 | 3374 | Leaf cell wall mass per leaf area | `BERVO:0002605` Leaf cell wall mass per unit area |  |
 | 3375 | Leaf cell wall mass per leaf dry mass | `BERVO:0002606` Leaf cell wall content per unit dry mass |  |
 | 3379 | Photosynthesis: intercellular CO2 concentration to ambient CO2 (ci/ca) | `BERVO:0002561` Leaf intercellular to ambient carbon dioxide ratio |  |
+| 3380 | Photosynthesis drawdown of CO2 concentration from intercellular airspace to chloroplast | `BERVO:0002742` Intercellular to chloroplast carbon dioxide drawdown |  |
 | 3381 | Leaf surface area of mesophyll cells per leaf area | `BERVO:0002600` Leaf mesophyll surface area exposed to intercellular space per unit leaf area |  |
 | 3382 | Leaf surface area of chloroplasts exposed to intercellular airspace per leaf area | `BERVO:0002601` Leaf chloroplast surface area exposed to intercellular space per unit leaf area |  |
 | 3383 | Leaf mesophyll cell wall thickness | `BERVO:0002603` Leaf mesophyll cell wall thickness |  |
@@ -497,8 +537,18 @@ species attributes.
 | 3636 | Seed coat thickness | `BERVO:0002574` Seed coat thickness |  |
 | 3660 | Seed fresh mass | `BERVO:0002426` Seed fresh mass |  |
 | 3684 | Crown (canopy) elevation (bottom height) | `BERVO:0002700` Crown base height |  |
+| 3687 | Photosynthesis organ | `BERVO:0002746` Photosynthetic organ type |  |
+| 3688 | Photosynthesis: primary photosynthetic apparatus cross section | `BERVO:0002747` Photosynthetic apparatus cross-sectional shape |  |
+| 3689 | Photosynthesis: primary photosynthetic apparatus type | `BERVO:0002748` Photosynthetic apparatus type |  |
+| 3690 | Photosynthesis: primary photosynthetic apparatus shape | `BERVO:0002749` Photosynthetic apparatus shape |  |
+| 3691 | Photosynthesis: primary photosynthetic apparatus margin | `BERVO:0002750` Photosynthetic apparatus margin |  |
+| 3692 | Photosynthesis: primary photosynthetic apparatus indumentum | `BERVO:0002751` Photosynthetic apparatus indumentum |  |
+| 3693 | Photosynthesis: primary photosynthetic apparatus adaxial color | `BERVO:0002752` Photosynthetic apparatus adaxial color |  |
+| 3694 | Photosynthesis: primary photosynthetic apparatus abaxial color | `BERVO:0002753` Photosynthetic apparatus abaxial color |  |
 | 3719 | Inflorescence number of flowers (floral density) | `BERVO:0002580` Flower number per inflorescence |  |
+| 3727 | Photosynthesis: twig photosynthetic bark | `BERVO:0002754` Twig photosynthetic bark presence |  |
 | 3753 | Stem total bark thickness | `BERVO:0002438` Bark thickness |  |
+| 3755 | Photosynthesis: stem photosynthetic bark | `BERVO:0002755` Stem photosynthetic bark presence |  |
 | 3762 | Stem total bark density | `BERVO:0002439` Bark density |  |
 | 3764 | Stem specific density (SSD, stem dry mass per stem fresh volume) or wood density: stem | `BERVO:0002371` Stem specific density |  |
 | 3765 | Stem relative total bark thickness | `BERVO:0002529` Relative bark thickness |  |
@@ -509,13 +559,19 @@ species attributes.
 | 3803 | Photosynthesis: gross photosynthesis per leaf area | `BERVO:0002595` Leaf gross photosynthetic rate per unit area |  |
 | 3804 | Photosynthesis: gross photosynthesis per leaf dry mass | `BERVO:0002596` Leaf gross photosynthetic rate per unit dry mass |  |
 | 3805 | Photosynthesis: light saturation point | `BERVO:0002555` Leaf light saturation point |  |
+| 3806 | Photosynthesis per leaf respiration | `BERVO:0002743` Photosynthesis to leaf respiration ratio |  |
+| 3807 | Photosynthesis per leaf construction cost | `BERVO:0002744` Photosynthesis to leaf construction cost ratio |  |
 | 3828 | Leaf cuticle thickness | `BERVO:0002550` Leaf cuticle thickness |  |
 | 3829 | Leaf lamina dry mass to petiole dry mass ratio | `BERVO:0002629` Leaf lamina to petiole dry mass ratio |  |
+| 3841 | Plant respiration (whole plant) | `BERVO:0002731` Whole-plant respiration rate |  |
 | 3870 | Leaf number of teeth | `BERVO:0002637` Leaf tooth number |  |
+| 3878 | Photosynthesis performance index | `BERVO:0002745` Photosynthetic performance index |  |
 | 3881 | Inflorescence: number of fruits per inflorescence | `BERVO:0002581` Fruit number per infructescence |  |
+| 3882 | Stomata conductance: potential stomatal conductance index (PCI) | `BERVO:0002723` Potential stomatal conductance index |  |
 | 3887 | Leaf complexity (leaf perimeter per square root of area) | `BERVO:0002636` Leaf dissection index |  |
 | 3888 | Leaf number of teeth per leaf area | `BERVO:0002638` Leaf tooth number per unit area |  |
 | 3889 | Leaf number of teeth per leaf perimeter | `BERVO:0002639` Leaf tooth number per unit perimeter |  |
+| 3921 | Stomatal closure type: R / P | `BERVO:0002724` Stomatal closure strategy |  |
 | 3946 | Crown (canopy) conductance for water | `BERVO:0002706` Canopy conductance |  |
 | 3973 | Photosynthesis: Quantum use efficiency | `BERVO:0002597` Leaf photosynthetic quantum yield |  |
 | 3978 | Photosynthesis: non-photochemical quenching (NPQ) | `BERVO:0002599` Leaf non-photochemical quenching |  |
@@ -532,6 +588,8 @@ species attributes.
 | 4024 | Plot aboveground biomass per ground area | `BERVO:0001971` Aboveground biomass |  |
 | 4025 | Plot canopy height | `BERVO:0001967` Canopy height |  |
 | 4029 | Leaf vein length per leaf area | `BERVO:0002480` Leaf vein density |  |
+| 4038 | Stomata conductance per leaf area: predawn to midday ratio | `BERVO:0002725` Predawn to midday leaf stomatal conductance ratio |  |
+| 4041 | Stomata size: area per stomata | `BERVO:0002715` Stomatal area |  |
 | 4076 | Fruit fresh mass | `BERVO:0002435` Fruit fresh mass |  |
 | 4079 | Bark volume relative to wood volume | `BERVO:0002655` Bark to wood volume ratio |  |
 
@@ -565,7 +623,8 @@ species attributes.
 | `BERVO:0002376` Root tissue density | 1525 Coarse root tissue density (coarse root dry mass per coarse root volume); 1781 Fine root tissue density (fine root dry mass per fine root volume); 2037 Fine root (absorptive) tissue density (absorptive fine root dry mass per absorptive fine root volume; 2293 Fine root (transport) tissue density (transport fine root dry mass per transport fine root volume) |
 | `BERVO:0002380` Plant tissue phosphorus content | 71 Litter phosphorus (P) content per litter dry mass; 340 Shoot phosphorus (P) content per shoot dry mass; 616 Stem phosphorus (P) content per stem dry mass; 619 Bark phosphorus (P) content per bark dry mass; 620 Coarse root phosphorus (P) content per coarse root dry mass; 683 Root phosphorus (P) content per root dry mass; 685 Reproductive organ phosphorus (P) content per reproductive structures dry mass; 698 Fine root phosphorus (P) content per fine root dry mass; 828 Twig phosporus (P) content per twig dry mass; 855 Coarse woody debris (CWD) branch: phosphorus (P) content per branch CWD dry mass; 863 Branch phosphorus (P) content per branch dry mass; 878 Coarse woody debris (CWD): phosphorus (P) content per CWD dry mass; 909 Litter (fine root) phosphorus (P) content per fine root litter dry mass; 957 Litter (leaf) phosphorus (P) content per leaf litter dry mass; 1068 Coarse woody debris (CWD) root: phosphorus (P) content per coarse root CWD dry mass; 1169 Coarse woody debris (CWD) stem: phosphorus (P) content per stem CWD; 2049 Fine root (absorptive) phosphorus (P) content per absorptive fine root dry mass; 2305 Fine root (transport) phosphorus (P) content per transport fine root dry mass; 2561 Belowground plant organ phosphorus (P) content per belowground plant organ dry mass; 2890 Litter other than leaf phosphorus (P) content per litter dry mass; 2988 Cone (strobilus) phosphorus (P) content per cone dry mass; 3000 Seed phosphorus (P) content per dry mass (or diaspore); 3924 Trap phosphorus (P) content per trap dry mass; 4011 Stem wood phosphorus (P) content per dry mass |
 | `BERVO:0002381` Plant tissue nitrogen to phosphorus mass ratio | 56 Leaf nitrogen/phosphorus (N/P) ratio; 686 Stem nitrogen/phosphorus (N/P) ratio; 687 Root nitrogen/phosphorus (N/P) ratio; 688 Reproductive organ nitrogen/phosphorus (N/P) ratio; 3011 Fine root nitrogen/phosphorus (N/P) ratio; 3516 Litter nitrogen/phosphorus (N/P) ratio |
-| `BERVO:0002392` Leaf stomatal conductance | 1265 Stomata conductance per leaf area: nighttime; 4032 Stomata conductance per leaf area: predawn; 4037 Stomata conductance per leaf area: midday |
+| `BERVO:0002384` Leaf net photosynthetic rate per unit area | 3364 Photosynthesis A/Ci curve: photosynthetic rate per leaf area |
+| `BERVO:0002392` Leaf stomatal conductance | 1265 Stomata conductance per leaf area: nighttime; 3365 Photosynthesis A/Ci curve: stomata conductance per leaf area; 4032 Stomata conductance per leaf area: predawn; 4037 Stomata conductance per leaf area: midday |
 | `BERVO:0002396` Individual leaf dry mass | 3050 Leaf dry mass (cotyledons) |
 | `BERVO:0002399` Leaf water potential | 3541 Leaf water potential predawn; 3542 Leaf water potential midday |
 | `BERVO:0002411` Root dry matter content | 695 Fine root dry mass per fine root fresh mass (fine root dry matter content; RDMC); 1538 Coarse root dry mass per coarse root fresh mass (coarse root dry matter content; RDMC) |
@@ -605,7 +664,7 @@ species attributes.
 | `BERVO:0002473` Individual leaf fresh mass | 3053 Leaf fresh mass (cotyledons) |
 | `BERVO:0002476` Leaf lignin content per unit dry mass | 951 Litter (leaf) lignin content per leaf litter dry mass |
 | `BERVO:0002477` Leaf cellulose content per unit dry mass | 946 Litter (leaf) cellulose content per leaf litter dry mass |
-| `BERVO:0002483` Leaf transpiration rate per unit area | 1267 Leaf transpiration rate at nighttime |
+| `BERVO:0002483` Leaf transpiration rate per unit area | 1267 Leaf transpiration rate at nighttime; 3367 Photosynthesis A/Ci curve: transpiration rate per leaf area |
 | `BERVO:0002485` Plant tissue lignin content | 73 Litter lignin content per litter dry mass; 425 Coarse woody debris (CWD): lignin content per CWD dry mass; 692 Twig lignin content per twig dry mass; 850 Coarse woody debris (CWD) branch: lignin content per branch CWD dry mass; 1122 Shoot lignin content per shoot dry mass; 1160 Coarse woody debris (CWD) stem: lignin content per stem CWD; 2552 Belowground plant organ lignin content per belowground plant organ dry mass; 2885 Litter (other than leaf: twigs, bark, flowers...) lignin content per litter dry mass; 4005 Wood lignin content per dry mass |
 | `BERVO:0002486` Plant tissue cellulose content | 76 Litter cellulose content per litter dry mass; 91 Root cellulose content per root dry mass; 426 Coarse woody debris (CWD): cellulose content per CWD dry mass; 843 Coarse woody debris (CWD) branch: cellulose content per branch CWD dry mass; 900 Litter (fine root) cellulose content per fine root litter dry mass; 1060 Coarse woody debris (CWD) root: cellulose content per coarse root CWD dry mass; 1116 Shoot cellulose content per shoot dry mass; 1156 Coarse woody debris (CWD) stem: cellulose content per stem CWD; 1529 Coarse root cellulose content per coarse root dry mass; 1785 Fine root cellulose content per fine root dry mass; 2553 Belowground plant organ cellulose content per belowground plant organ dry mass; 2888 Litter (other than leaf: twigs, bark, flowers…) cellulose content per litter dry mass; 4006 Wood cellulose content per dry mass |
 | `BERVO:0002487` Plant tissue hemicellulose content | 93 Root hemicellulose content per root dry mass; 94 Leaf hemi-cellulose content per leaf dry mass; 848 Coarse woody debris (CWD) branch: hemicellulose content per branch CWD dry mass; 903 Litter (fine root) hemicellulose content per fine root litter dry mass; 1121 Shoot hemicellulose content per shoot dry mass; 1312 Root hemicellulose content per root dry mass; 1598 Coarse root hemicellulose content per coarse root dry mass; 1854 Fine root hemicellulose content per fine root dry mass; 2622 Belowground plant organ hemicellulose content per belowground plant organ dry mass |
