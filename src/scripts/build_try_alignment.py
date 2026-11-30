@@ -1083,6 +1083,28 @@ MAPPED = [
     ("broader", "BERVO:0002521", "3849", ctx("Outer bark", "Stem") + " TRY gives no basis for the water content; per unit dry mass is assumed."),
     ("related", "BERVO:0002521", "4015", "TRY gives no basis; the name suggests water as a fraction of the fresh mass of the shoot rather than per unit dry mass."),
     ("related", "BERVO:0002614", "1014", "The conductance of the shoot alone, from the base of the stem to the leaves, rather than from the soil."),
+    # Slice 22: Crown and canopy
+    ("match", "BERVO:0002695", "20 3440", ""),
+    ("match", "BERVO:0002696", "2814", ""),
+    ("match", "BERVO:0002697", "324", ""),
+    ("match", "BERVO:0002698", "325", ""),
+    ("match", "BERVO:0002699", "773", ""),
+    ("match", "BERVO:0002700", "889 3684", ""),
+    ("match", "BERVO:0002701", "722", ""),
+    ("match", "BERVO:0002702", "3047", ""),
+    ("match", "BERVO:0002703", "3471", ""),
+    ("match", "BERVO:0002704", "36", ""),
+    ("match", "BERVO:0002705", "436", ""),
+    ("match", "BERVO:0002706", "3946", ""),
+    ("match", "BERVO:0002707", "807", ""),
+    ("broader", "BERVO:0002707", "3395", "Leaf goes in contexts."),
+    ("match", "BERVO:0002708", "3396", ""),
+    ("match", "BERVO:0002709", "3397", ""),
+    ("related", "BERVO:0001968", "480", "Canopy closure is hemispherical sky obscuration from below, whereas TRY 480 is the ground area fraction covered by projected canopy."),
+    ("related", "BERVO:0000591", "749", "EcoSIM grid-cell canopy transpiration rate, whereas TRY 749 is crown transpiration per plant or stand."),
+    ("broader", "BERVO:0002447", "3430", "Canopy goes in contexts."),
+    ("broader", "BERVO:0002710", "3433", "Canopy goes in contexts."),
+    ("broader", "BERVO:0002648", "3439", "Stem and Canopy go in contexts."),
 ]
 
 # The plant-functional-traits schema slot each TRY trait feeds

@@ -42111,7 +42111,7 @@
         <oboInOwl:hasExactSynonym>sapwood cross-sectional area</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Wood (sapwood) cross-sectional area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 29 2026), from the TRY trait of the same name, TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1095. Usually measured at breast height on trees. Huber value (BERVO:0002407) is the ratio of sapwood area to the leaf area it supplies.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1095. TRY traits mapped here, with what narrows each one in contexts: 3430. Usually measured at breast height on trees. Huber value (BERVO:0002407) is the ratio of sapwood area to the leaf area it supplies.</rdfs:comment>
         <rdfs:label>Sapwood area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -45787,7 +45787,7 @@
         <obo:IAO_0000115>Area of a section through a single plant organ or part of one, taken at right angles to its long axis.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ cross-sectional area</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Code (Nov 13 2026), after Leaf midvein cross-sectional area (BERVO:0002644), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3663. Organ goes in contexts. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 378, 801, 3663, 3439. Organ goes in contexts. Leaf midvein cross-sectional area (BERVO:0002644) is its subclass for the midvein. Sapwood area (BERVO:0002447) is the area of the sapwood alone.</rdfs:comment>
         <rdfs:label>Plant organ cross-sectional area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -46621,6 +46621,319 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002695 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002695">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Horizontal ground area covered by the vertical projection of an individual plant crown as seen from above.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown area</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) area per plant</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) area: projected as seen from above</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait IDs: 20, 3440.</rdfs:comment>
+        <rdfs:label>Crown projected area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002696 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002696">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Three-dimensional space enclosed by the outer envelope of an individual plant crown.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown volume</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) volume per plant</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 2814.</rdfs:comment>
+        <rdfs:label>Crown volume</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
+        <bervo:BERVO_has_unit>m3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002697 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002697">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Horizontal diameter of an individual plant crown measured along its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown length</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) length: diameter along the longest axis</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 324.</rdfs:comment>
+        <rdfs:label>Crown length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002698 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002698">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Horizontal diameter of an individual plant crown measured perpendicular to its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown width</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) width</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 325.</rdfs:comment>
+        <rdfs:label>Crown width</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000197"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002699 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002699">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Vertical distance from the lowest live branch or foliage to the top of an individual plant crown.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Crown height</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) height (base to top)</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 773.</rdfs:comment>
+        <rdfs:label>Crown depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002700 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002700">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Vertical distance from the ground surface to the lowest live branch or foliage of an individual plant crown.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown elevation</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) base height (ground to base)</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) elevation (bottom height)</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait IDs: 889, 3684.</rdfs:comment>
+        <rdfs:label>Crown base height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002701 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002701">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Proportion of skylight blocked by foliage, branches, and reproductive structures within an individual plant crown, or crown mass per unit crown volume.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown density</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 722.</rdfs:comment>
+        <rdfs:label>Crown density</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002702 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002702">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Ordinal index quantifying the degree of direct overhead and lateral solar illumination received by an individual plant crown within a stand.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown illumination index</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) exposure index</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3047.</rdfs:comment>
+        <rdfs:label>Crown exposure index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002703 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002703">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Overall geometric shape or silhouette of an individual plant crown, such as conical, rounded, columnar, or spreading.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown shape</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) form</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3471.</rdfs:comment>
+        <rdfs:label>Crown form</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000191"/>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002704 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002704">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Spatial arrangement and architectural organization of branches and foliage within a plant crown.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>crown architecture</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) structure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 36.</rdfs:comment>
+        <rdfs:label>Crown structure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000191"/>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002705 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002705">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Amount or fraction of incident rainfall retained on vegetation canopy surfaces and subsequently evaporated without reaching the ground.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>canopy interception</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) rainfall (water) interception</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 436.</rdfs:comment>
+        <rdfs:label>Canopy rainfall interception</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002706 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002706">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Conductance of a vegetation canopy to water vapour transfer between the canopy and the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>canopy conductance for water</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) conductance for water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3946.</rdfs:comment>
+        <rdfs:label>Canopy conductance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001299"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mmol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002707 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002707">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Dry mass of canopy foliage or aboveground crown biomass per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>canopy dry mass per ground area</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) mass per ground area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 807. TRY traits mapped here, with what narrows each one in contexts: 3395.</rdfs:comment>
+        <rdfs:label>Canopy dry mass per ground area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002708 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002708">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Mass of liquid water contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>canopy water content per ground area</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) water content per ground area (leaf water content * LAI)</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3396.</rdfs:comment>
+        <rdfs:label>Canopy water content per ground area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>g{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002709 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002709">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Mass of chlorophyll contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>canopy chlorophyll content per ground area</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area * LAI)</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3397.</rdfs:comment>
+        <rdfs:label>Canopy chlorophyll content per ground area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>g{chlorophyll}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mg{chlorophyll}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000214"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002710 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002710">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Cross-sectional area of the heartwood of a stem at the height of measurement.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>heartwood cross-sectional area</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Wood (heartwood) cross-sectional area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 3433.</rdfs:comment>
+        <rdfs:label>Heartwood area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001302"/>
     </Class>
     
 

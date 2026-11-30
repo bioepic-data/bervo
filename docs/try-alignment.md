@@ -101,7 +101,12 @@ and areas of wood fibres; vessel element length, vessel wall thickness and the
 interconduit wall; the pit membrane, torus, aperture and pit area traits; ray density and
 height; and the torsional, impact and splitting strength, hardness and volumetric
 shrinkage of wood, with pith, collenchyma, stolon, tiller, spine, interconduit pit, pit
-membrane and torus concepts. The trace element and contaminant contents wait on the decisions in
+membrane and torus concepts. The twenty-second added the crown and canopy traits:
+projected crown area, volume, length, width, depth, base height, density, exposure
+index, form, structure, canopy rainfall interception, canopy conductance, canopy dry
+mass, water content and chlorophyll content per ground area, and heartwood area, and
+mapped crown cover, crown transpiration, and stem, sapwood and heartwood areas at the
+base of the crown. The trace element and contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
@@ -185,12 +190,12 @@ disagree. `tests/test_try_alignment.py` runs it.
 
 ## Summary
 
-1282 TRY traits map to a BERVO term. 1327 are gaps and 52 are
+1305 TRY traits map to a BERVO term. 1304 are gaps and 52 are
 species attributes.
 
 | Group | `match` | `broader` | `related` | `gap` | `species_attribute` | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Crown and canopy | 1 | 1 | 2 | 17 |  | 21 |
+| Crown and canopy | 15 | 2 | 4 |  |  | 21 |
 | Fine root |  | 166 | 24 | 213 |  | 403 |
 | Flower and reproduction | 8 | 32 | 1 | 85 |  | 126 |
 | Leaf | 94 | 73 | 40 | 210 | 1 | 418 |
@@ -204,8 +209,8 @@ species attributes.
 | Species genetics and phylogeny |  |  |  | 13 | 3 | 16 |
 | Stem, wood and bark | 60 | 127 | 17 | 119 |  | 323 |
 | Twig, branch, shoot and bud | 2 | 107 | 13 | 49 |  | 171 |
-| Whole plant | 22 | 20 | 8 | 219 |  | 269 |
-| **Total** | **298** | **821** | **163** | **1327** | **52** | **2661** |
+| Whole plant | 25 | 23 | 8 | 213 |  | 269 |
+| **Total** | **315** | **825** | **165** | **1304** | **52** | **2661** |
 
 ## Matches
 
@@ -219,10 +224,12 @@ species attributes.
 | 14 | Leaf nitrogen (N) content per leaf dry mass | `BERVO:0002189` Leaf nitrogen content per unit dry mass |  |
 | 15 | Leaf phosphorus (P) content per leaf dry mass | `BERVO:0002382` Leaf phosphorus content per unit dry mass |  |
 | 18 | Plant height | `BERVO:0002365` Plant height |  |
+| 20 | Plant biomass and allometry: Crown (canopy) area per plant | `BERVO:0002695` Crown projected area |  |
 | 21 | Stem diameter | `BERVO:0001884` Stem diameter |  |
 | 24 | Bark thickness | `BERVO:0002438` Bark thickness |  |
 | 26 | Seed dry mass | `BERVO:0002372` Seed dry mass |  |
 | 27 | Seed length | `BERVO:0000705` Seed length |  |
+| 36 | Crown (canopy) structure | `BERVO:0002704` Crown structure |  |
 | 37 | Leaf phenology type | `BERVO:0002397` Leaf phenology type |  |
 | 38 | Plant woodiness | `BERVO:0002377` Plant woodiness |  |
 | 40 | Photosynthesis rate per leaf dry mass | `BERVO:0002385` Leaf net photosynthetic rate per unit dry mass |  |
@@ -296,8 +303,11 @@ species attributes.
 | 282 | Wood vessel element length; stem conduit (vessel and tracheids) element length | `BERVO:0002675` Wood vessel element length |  |
 | 289 | Wood fiber lengths | `BERVO:0002666` Wood fibre length |  |
 | 297 | Wood rays per millimetre (wood ray density) | `BERVO:0002688` Wood ray density |  |
+| 324 | Crown (canopy) length: diameter along the longest axis | `BERVO:0002697` Crown length |  |
+| 325 | Crown (canopy) width | `BERVO:0002698` Crown width |  |
 | 413 | Leaf chlorophyll content per leaf area | `BERVO:0002474` Leaf chlorophyll content per unit area |  |
 | 417 | Leaf xanthophyll plus carotene content per leaf area | `BERVO:0002545` Leaf carotenoid content per unit area |  |
+| 436 | Crown (canopy) rainfall (water) interception | `BERVO:0002705` Canopy rainfall interception |  |
 | 439 | Plant respiration rate per plant nitrogen (N) content | `BERVO:0002592` Plant tissue respiration rate per unit nitrogen | Whole plant; the term covers a whole plant. |
 | 476 | Stem sapwood volume per stem volume | `BERVO:0002654` Stem sapwood volume fraction |  |
 | 486 | Photosynthesis electron transport capacity (Jmax) per leaf nitrogen (N) content (Farquhar model) | `BERVO:0002588` Leaf maximum electron transport rate per unit nitrogen |  |
@@ -325,6 +335,7 @@ species attributes.
 | 719 | Xylem hydraulic vulnerability, xylem cavitation vulnerability, embolism vulnerability, (P20, P50, P8 | `BERVO:0002398` Xylem vulnerability to embolism |  |
 | 720 | Photosynthesis irradiance at saturation | `BERVO:0002555` Leaf light saturation point |  |
 | 721 | Photosynthesis light compensation point | `BERVO:0002554` Leaf light compensation point |  |
+| 722 | Crown (canopy) density | `BERVO:0002701` Crown density |  |
 | 723 | Leaf mid vein length | `BERVO:0002643` Leaf midvein length |  |
 | 724 | Leaf mid vein cross-sectional area | `BERVO:0002644` Leaf midvein cross-sectional area |  |
 | 731 | Leaf anthocyanin content per leaf dry mass | `BERVO:0002548` Leaf anthocyanin content per unit dry mass |  |
@@ -334,12 +345,15 @@ species attributes.
 | 752 | Plant hydraulic conductance | `BERVO:0002614` Plant hydraulic conductance |  |
 | 759 | Leaflet number per leaf | `BERVO:0002634` Leaflet number per leaf |  |
 | 770 | Plant mortality rate | `BERVO:0002586` Plant mortality rate |  |
+| 773 | Crown (canopy) height (base to top) | `BERVO:0002699` Crown depth |  |
 | 779 | Leaf petiole diameter (width) | `BERVO:0002628` Petiole diameter |  |
 | 785 | Root dry mass per root fresh mass (root dry matter content; RDMC) | `BERVO:0002411` Root dry matter content |  |
 | 804 | Leaf mesophyll palisade parenchym thickness | `BERVO:0002552` Leaf palisade mesophyll thickness |  |
 | 805 | Leaf mesophyll spongiophyll thickness | `BERVO:0002553` Leaf spongy mesophyll thickness |  |
+| 807 | Crown (canopy) mass per ground area | `BERVO:0002707` Canopy dry mass per ground area |  |
 | 809 | Leaf carotenoid content per leaf dry mass | `BERVO:0002546` Leaf carotenoid content per unit dry mass |  |
 | 810 | Leaf anthocyanin content per leaf area | `BERVO:0002547` Leaf anthocyanin content per unit area |  |
+| 889 | Crown (canopy) base height (ground to base) | `BERVO:0002700` Crown base height |  |
 | 917 | Fruit width (diameter) | `BERVO:0002433` Fruit width |  |
 | 918 | Fruit length | `BERVO:0002432` Fruit length |  |
 | 919 | Fruit dry mass | `BERVO:0002434` Fruit dry mass |  |
@@ -402,6 +416,7 @@ species attributes.
 | 1507 | Root length density (RLD): root length per ground area | `BERVO:0002534` Root length per ground area |  |
 | 1508 | Root length per soil volume | `BERVO:0002544` Root length per soil volume |  |
 | 2700 | Belowground plant organ growth: belowground plant organ dry mass production per ground area per year | `BERVO:0002342` Belowground net primary production |  |
+| 2814 | Plant biomass and allometry: Crown (canopy) volume per plant | `BERVO:0002696` Crown volume |  |
 | 2947 | Inflorescence: number of flowers per inflorescence | `BERVO:0002580` Flower number per inflorescence |  |
 | 2948 | Paleo trait: leaf petiole width | `BERVO:0002628` Petiole diameter | Measured on fossil leaves; the quantity is the same. |
 | 2949 | Paleo trait: leaf area | `BERVO:0002368` Individual leaf area | Reconstructed from fossil leaves; the quantity is the same. |
@@ -418,6 +433,7 @@ species attributes.
 | 3028 | Plant phosphorus (P) content per plant dry mass | `BERVO:0002380` Plant tissue phosphorus content | Whole plant; the term covers whole plant material. |
 | 3042 | Seed volume | `BERVO:0000704` Seed volume |  |
 | 3043 | Seed surface area | `BERVO:0000706` Seed surface area |  |
+| 3047 | Crown (canopy) exposure index | `BERVO:0002702` Crown exposure index |  |
 | 3058 | Leaf area (in case of compound leaves undefined if leaf or leaflet, petiole and rhachis excluded) | `BERVO:0002368` Individual leaf area | TRY variants differ in whether the petiole is included. |
 | 3061 | Leaf shape index: lamina length / lamina width | `BERVO:0000782` Leaf length:width ratio |  |
 | 3062 | Leaf lamina dissection index: lamina perimeter / square root of lamina area | `BERVO:0002636` Leaf dissection index |  |
@@ -447,9 +463,13 @@ species attributes.
 | 3383 | Leaf mesophyll cell wall thickness | `BERVO:0002603` Leaf mesophyll cell wall thickness |  |
 | 3393 | Photosynthesis: quantum efficiency of photosystem II (maximum potential; FvFm) | `BERVO:0002559` Leaf maximum quantum efficiency of photosystem II |  |
 | 3394 | Photosynthesis quantum yield (QY; corresponding to photosynthetic efficiency) | `BERVO:0002597` Leaf photosynthetic quantum yield |  |
+| 3396 | Crown (canopy) water content per ground area (leaf water content \* LAI) | `BERVO:0002708` Canopy water content per ground area |  |
+| 3397 | Crown (canopy) chlorophyll content per ground area (chlorophyll mass per leaf area \* LAI) | `BERVO:0002709` Canopy chlorophyll content per ground area |  |
 | 3400 | Plant growth form simple consolidated | `BERVO:0002378` Plant growth form | TRY variants differ in their value lists. |
 | 3401 | Plant growth form detailed consolidated | `BERVO:0002378` Plant growth form | TRY variants differ in their value lists. |
+| 3440 | Plant biomass and allometry: Crown (canopy) area: projected as seen from above | `BERVO:0002695` Crown projected area |  |
 | 3468 | Leaf water & osmotic potential: leaf water potential at turgor loss point | `BERVO:0002400` Leaf water potential at turgor loss point |  |
+| 3471 | Crown (canopy) form | `BERVO:0002703` Crown form |  |
 | 3480 | Root branching intensity: number of root branches per root length | `BERVO:0001096` Root branching frequency |  |
 | 3482 | Seed / ovule ratio | `BERVO:0002578` Seed to ovule ratio |  |
 | 3483 | Tree ring width | `BERVO:0002443` Tree ring width |  |
@@ -473,6 +493,7 @@ species attributes.
 | 3635 | Seed germination base water potential | `BERVO:0002437` Seed germination base water potential |  |
 | 3636 | Seed coat thickness | `BERVO:0002574` Seed coat thickness |  |
 | 3660 | Seed fresh mass | `BERVO:0002426` Seed fresh mass |  |
+| 3684 | Crown (canopy) elevation (bottom height) | `BERVO:0002700` Crown base height |  |
 | 3719 | Inflorescence number of flowers (floral density) | `BERVO:0002580` Flower number per inflorescence |  |
 | 3753 | Stem total bark thickness | `BERVO:0002438` Bark thickness |  |
 | 3762 | Stem total bark density | `BERVO:0002439` Bark density |  |
@@ -492,6 +513,7 @@ species attributes.
 | 3887 | Leaf complexity (leaf perimeter per square root of area) | `BERVO:0002636` Leaf dissection index |  |
 | 3888 | Leaf number of teeth per leaf area | `BERVO:0002638` Leaf tooth number per unit area |  |
 | 3889 | Leaf number of teeth per leaf perimeter | `BERVO:0002639` Leaf tooth number per unit perimeter |  |
+| 3946 | Crown (canopy) conductance for water | `BERVO:0002706` Canopy conductance |  |
 | 3973 | Photosynthesis: Quantum use efficiency | `BERVO:0002597` Leaf photosynthetic quantum yield |  |
 | 3978 | Photosynthesis: non-photochemical quenching (NPQ) | `BERVO:0002599` Leaf non-photochemical quenching |  |
 | 3989 | Wood rays height | `BERVO:0002689` Wood ray height |  |
@@ -555,6 +577,7 @@ species attributes.
 | `BERVO:0002439` Bark density | 3734 Twig total bark density; 3735 Twig inner bark density; 3763 Stem inner bark density; 3846 Stem outer bark density |
 | `BERVO:0002440` Stem dry matter content | 3714 Wood dry mass per saturated wood fresh mass (wood dry matter content, WDMC) |
 | `BERVO:0002442` Stem specific length | 3702 Internode specific length |
+| `BERVO:0002447` Sapwood area | 3430 Plant biomass and allometry: Wood (sapwood) cross-sectional area at base of crown |
 | `BERVO:0002448` Root non-structural carbohydrate content per unit dry mass | 1536 Coarse root total non-structural carbon (TNC) content per coarse root dry mass; 1792 Fine root total non-structural carbon (TNC) content per fine root dry mass; 2048 Fine root (absorptive) total non-structural carbon (TNC) content per absorptive fine root dry mass; 2304 Fine root (transport) total non-structural carbon (TNC) content per transport fine root dry mass |
 | `BERVO:0002449` Root starch content per unit dry mass | 3187 Coarse root starch content per dry mass; 3224 Fine root starch content per dry mass; 3261 Fine root (absorptive) starch content per dry mass; 3298 Fine root (transport) starch content per dry mass |
 | `BERVO:0002450` Root stele diameter | 1569 Coarse root stele diameter; 1825 Fine root stele diameter; 2081 Fine root (absorptive) stele diameter; 2337 Fine root (transport) stele diameter |
@@ -651,7 +674,7 @@ species attributes.
 | `BERVO:0002627` Plant organ specific area | 1011 Leaf petiole projected area per petiole dry mass (specific leaf area (SLA) of leaf petiole); 3084 Leaf rhachis area per dry mass (specific leaf area (SLA) of leaf rhachis); 3467 Leaf sheath area per sheath dry mass (sheath SLA); 3927 Trap SLA |
 | `BERVO:0002646` Plant organ length | 326 Stem length; 393 Stem internode length; 1202 Twig length; 3360 Branch length; 3490 Stolon length; 3631 Spines length; 3637 Shoot length; 3649 Stolon length of internodes; 4031 Tiller length |
 | `BERVO:0002647` Plant organ diameter | 1200 Twig diameter; 3404 Branch diameter; 3700 Internode diameter; 4030 Tiller thickness |
-| `BERVO:0002648` Plant organ cross-sectional area | 378 Stem cross-sectional area; 801 Stem cross-sectional area at base; 3663 Twig pith area |
+| `BERVO:0002648` Plant organ cross-sectional area | 378 Stem cross-sectional area; 801 Stem cross-sectional area at base; 3439 Plant biomass and allometry: Stem cross-sectional area at base of the crown; 3663 Twig pith area |
 | `BERVO:0002649` Plant organ volume | 362 Stem volume |
 | `BERVO:0002657` Leaf number per branch | 1203 Twig number of leaves per twig |
 | `BERVO:0002660` Pith area fraction | 380 Stem fraction of pith; 3387 Branch cross-sectional fraction of pith |
@@ -668,6 +691,8 @@ species attributes.
 | `BERVO:0002672` Wood fibre lumen fraction | 3678 Twig fibre lumen to fibre area ratio (averaged across multiple fibres measured); 3914 Stem wood cross-section: fiber lumen area fraction of toal fiber area |
 | `BERVO:0002673` Wood fibre wall fraction | 3677 Twig fibre wall to fibre area ratio (averaged across multiple fibres measured) |
 | `BERVO:0002674` Wood fibre wall to lumen area ratio | 3676 Twig fibre wall area to fibre lumen ratio (averaged across multiple fibres measured) |
+| `BERVO:0002707` Canopy dry mass per ground area | 3395 Crown (canopy) dry mass per ground area (leaf mass per area \* LAI) |
+| `BERVO:0002710` Heartwood area | 3433 Plant biomass and allometry: Wood (heartwood) cross-sectional area at base of crown |
 
 ## Related terms
 
@@ -691,6 +716,7 @@ species attributes.
 | 416 | Leaf chlorophyll a/b ratio | `BERVO:0002474` Leaf chlorophyll content per unit area | The ratio of chlorophyll a to chlorophyll b. |
 | 437 | Plant number of leaves | `BERVO:0000773` Leaf number | The BERVO term comes from a per-branch EcoSIM variable. |
 | 479 | Photosynthesis CO2 compensation point | `BERVO:0000542` Carbon dioxide compensation point | EcoSIM resolves it by node, not by leaf or plant. |
+| 480 | Crown (canopy) ground area fraction covered by projected canopy | `BERVO:0001968` Canopy closure | Canopy closure is hemispherical sky obscuration from below, whereas TRY 480 is the ground area fraction covered by projected canopy. |
 | 504 | Leaf Rubisco content per leaf area | `BERVO:0000562` Leaf rubisco content | The BERVO term is per unit leaf mass, not per leaf area. |
 | 506 | Leaf sugar content per leaf dry mass | `BERVO:0002497` Plant tissue soluble sugar content | TRY says only sugar, which may include sugars that are not soluble. |
 | 515 | Root respiration rate per root nitrogen (N) content | `BERVO:0002413` Root respiration rate per unit dry mass | Per unit root nitrogen rather than dry mass. |
@@ -707,6 +733,7 @@ species attributes.
 | 710 | Leaf water content at turgor loss point | `BERVO:0002564` Plant tissue relative water content at turgor loss point | TRY says water content, not relative water content. |
 | 732 | Leaf chlorophyll content per leaf nitrogen (N) content | `BERVO:0002475` Leaf chlorophyll content per unit dry mass | Per unit leaf nitrogen rather than dry mass. |
 | 741 | Leaf veins free ending density | `BERVO:0002480` Leaf vein density | The density of free vein endings, not vein length per area. |
+| 749 | Crown (canopy) transpiration | `BERVO:0000591` Canopy transpiration | EcoSIM grid-cell canopy transpiration rate, whereas TRY 749 is crown transpiration per plant or stand. |
 | 751 | Leaf epidermis conductance | `BERVO:0002408` Leaf cuticular conductance | Epidermal conductance, which may include leakage through incompletely closed stomata as well as through the cuticle. |
 | 781 | Stomata distribution to ab- and adaxial leaf surfaces | `BERVO:0002469` Stomatal density | How the stomata are divided between the two leaf surfaces. |
 | 839 | Bark thickness per stem diameter | `BERVO:0002529` Relative bark thickness | Per stem diameter rather than radius, so half the value. |
