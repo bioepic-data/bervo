@@ -106,9 +106,9 @@ individual-crown traits under `Plant trait variable` and stand-level canopy trai
 `Canopy variable`): projected crown area, volume, length, width, depth, base height,
 density, exposure index, form, structure, canopy rainfall interception, canopy
 conductance, canopy dry mass, water content and chlorophyll content per ground area, and
-heartwood area, and noted related existing terms for crown cover and canopy
-transpiration as well as stem, sapwood and heartwood areas at the base of the crown. The
-trace element and contaminant contents wait on the decisions in
+heartwood area, mapped crown cover to `Fractional vegetation cover`, and noted a related
+existing term for canopy transpiration as well as stem, sapwood and heartwood areas at
+the base of the crown. The trace element and contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
@@ -197,7 +197,7 @@ species attributes.
 
 | Group | `match` | `broader` | `related` | `gap` | `species_attribute` | Total |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Crown and canopy | 15 | 2 | 4 |  |  | 21 |
+| Crown and canopy | 16 | 2 | 3 |  |  | 21 |
 | Fine root |  | 166 | 24 | 213 |  | 403 |
 | Flower and reproduction | 8 | 32 | 1 | 85 |  | 126 |
 | Leaf | 94 | 73 | 40 | 210 | 1 | 418 |
@@ -212,7 +212,7 @@ species attributes.
 | Stem, wood and bark | 60 | 127 | 17 | 119 |  | 323 |
 | Twig, branch, shoot and bud | 2 | 107 | 13 | 49 |  | 171 |
 | Whole plant | 25 | 23 | 8 | 213 |  | 269 |
-| **Total** | **315** | **825** | **165** | **1304** | **52** | **2661** |
+| **Total** | **316** | **825** | **164** | **1304** | **52** | **2661** |
 
 ## Matches
 
@@ -312,6 +312,7 @@ species attributes.
 | 436 | Crown (canopy) rainfall (water) interception | `BERVO:0002705` Canopy rainfall interception |  |
 | 439 | Plant respiration rate per plant nitrogen (N) content | `BERVO:0002592` Plant tissue respiration rate per unit nitrogen | Whole plant; the term covers a whole plant. |
 | 476 | Stem sapwood volume per stem volume | `BERVO:0002654` Stem sapwood volume fraction |  |
+| 480 | Crown (canopy) ground area fraction covered by projected canopy | `BERVO:0001883` Fractional vegetation cover |  |
 | 486 | Photosynthesis electron transport capacity (Jmax) per leaf nitrogen (N) content (Farquhar model) | `BERVO:0002588` Leaf maximum electron transport rate per unit nitrogen |  |
 | 487 | Photosynthesis carboxylation capacity (Vcmax) per leaf nitrogen (N) content (Farquhar model) | `BERVO:0002587` Leaf maximum carboxylation rate per unit nitrogen |  |
 | 488 | Photosynthesis electron transport capacity (Jmax) temperature dependence (Farquhar model) | `BERVO:0002591` Leaf maximum electron transport rate temperature sensitivity |  |
@@ -718,7 +719,6 @@ species attributes.
 | 416 | Leaf chlorophyll a/b ratio | `BERVO:0002474` Leaf chlorophyll content per unit area | The ratio of chlorophyll a to chlorophyll b. |
 | 437 | Plant number of leaves | `BERVO:0000773` Leaf number | The BERVO term comes from a per-branch EcoSIM variable. |
 | 479 | Photosynthesis CO2 compensation point | `BERVO:0000542` Carbon dioxide compensation point | EcoSIM resolves it by node, not by leaf or plant. |
-| 480 | Crown (canopy) ground area fraction covered by projected canopy | `BERVO:0001968` Canopy closure | Canopy closure is hemispherical sky obscuration from below, whereas TRY 480 is the ground area fraction covered by projected canopy. |
 | 504 | Leaf Rubisco content per leaf area | `BERVO:0000562` Leaf rubisco content | The BERVO term is per unit leaf mass, not per leaf area. |
 | 506 | Leaf sugar content per leaf dry mass | `BERVO:0002497` Plant tissue soluble sugar content | TRY says only sugar, which may include sugars that are not soluble. |
 | 515 | Root respiration rate per root nitrogen (N) content | `BERVO:0002413` Root respiration rate per unit dry mass | Per unit root nitrogen rather than dry mass. |
