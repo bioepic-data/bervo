@@ -26899,9 +26899,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001577">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001873"/>
-        <obo:IAO_0000115>The total volume of liquid water that would result from melting all snow components in the entire snowpack. This parameter integrates both ice and liquid water content, representing total water storage for hydrological forecasting and water resource management applications.</obo:IAO_0000115>
+        <obo:IAO_0000115>Volume of liquid water that would result from melting all snow components, including ice and liquid water, across the entire snowpack.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VcumSnowWE_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), house style cleanup, issue #67</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
         <rdfs:label>Water equivalent snowpack</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
@@ -31933,7 +31933,9 @@
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), broadened for component water equivalents, issue #67</rdfs:comment>
         <rdfs:label>Snow water equivalent</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
