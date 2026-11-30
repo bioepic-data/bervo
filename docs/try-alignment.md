@@ -110,13 +110,13 @@ area; mapped crown cover to `Fractional vegetation cover`, canopy dry mass per g
 to `Vegetation biomass`, and stem, sapwood and heartwood cross-sectional areas at multiple
 heights; and noted a related existing term for canopy transpiration. The twenty-third
 added the remaining photosynthesis and gas exchange traits: stomatal cross-sectional,
-surface and pore areas, guard cell size, mass-based stomatal conductance, water potential
+surface and pore areas, guard cell length, mass-based stomatal conductance, water potential
 and VPD thresholds for stomatal closure, stomatal conductance model parameters, potential
 stomatal conductance index, stomatal closure strategy and predawn-to-midday conductance
 ratio; leaf growth and maintenance respiration coefficients, dark-minus-light respiration,
 nighttime intercellular CO2, Rd/Vcmax and whole-plant respiration; isoprene and
-monoterpene emission capacities and non-monoterpene VOC emission rate; Rubisco oxygenation
-capacity, net assimilation rate, photoperiodism daylength and type, chloroplast CO2 and
+monoterpene emission categories and non-monoterpene VOC emission rate; Rubisco oxygenation
+capacity, plant net assimilation rate, photoperiodism daylength and type, chloroplast CO2 and
 CO2 drawdowns, photosynthesis-to-respiration and construction-cost ratios, photosynthetic
 performance index, photosynthetic apparatus morphology, and twig and stem photosynthetic
 bark, with a `Volatile organic compound` concept; and mapped A/Ci curve gas-exchange
@@ -366,7 +366,7 @@ species attributes.
 | 723 | Leaf mid vein length | `BERVO:0002643` Leaf midvein length |  |
 | 724 | Leaf mid vein cross-sectional area | `BERVO:0002644` Leaf midvein cross-sectional area |  |
 | 731 | Leaf anthocyanin content per leaf dry mass | `BERVO:0002548` Leaf anthocyanin content per unit dry mass |  |
-| 733 | Stomata guard cell size | `BERVO:0002711` Stomatal guard cell size |  |
+| 733 | Stomata guard cell size | `BERVO:0002711` Stomatal guard cell length |  |
 | 734 | Stomata pore length | `BERVO:0002518` Stomatal pore length |  |
 | 735 | Stomata pore area per leaf surface area (abaxial, adaxial, total) | `BERVO:0002712` Stomatal pore area per leaf area |  |
 | 740 | Leaf vein density | `BERVO:0002480` Leaf vein density |  |
@@ -377,7 +377,7 @@ species attributes.
 | 773 | Crown (canopy) height (base to top) | `BERVO:0002699` Crown depth |  |
 | 779 | Leaf petiole diameter (width) | `BERVO:0002628` Petiole diameter |  |
 | 780 | Stomata area per leaf area | `BERVO:0002713` Stomatal area per leaf area |  |
-| 784 | Photosynthesis net assimilation rate per leaf area (NAR) | `BERVO:0002736` Net assimilation rate |  |
+| 784 | Photosynthesis net assimilation rate per leaf area (NAR) | `BERVO:0002736` Plant net assimilation rate |  |
 | 785 | Root dry mass per root fresh mass (root dry matter content; RDMC) | `BERVO:0002411` Root dry matter content |  |
 | 804 | Leaf mesophyll palisade parenchym thickness | `BERVO:0002552` Leaf palisade mesophyll thickness |  |
 | 805 | Leaf mesophyll spongiophyll thickness | `BERVO:0002553` Leaf spongy mesophyll thickness |  |
@@ -388,10 +388,10 @@ species attributes.
 | 918 | Fruit length | `BERVO:0002432` Fruit length |  |
 | 919 | Fruit dry mass | `BERVO:0002434` Fruit dry mass |  |
 | 928 | Leaf area-specific conductivity (leaf specific conductivity) | `BERVO:0002405` Leaf-specific hydraulic conductivity |  |
-| 937 | Leaf isoprene emission category | `BERVO:0002732` Leaf isoprene emission capacity |  |
+| 937 | Leaf isoprene emission category | `BERVO:0002732` Leaf isoprene emission category |  |
 | 938 | Leaf isoprene emission rate per leaf area | `BERVO:0002514` Leaf isoprene emission rate |  |
 | 964 | Leaf mesophyll conductance | `BERVO:0002560` Leaf mesophyll conductance |  |
-| 965 | Leaf volatile organic carbon (VOC): monoterpene emission category | `BERVO:0002733` Leaf monoterpene emission capacity |  |
+| 965 | Leaf volatile organic carbon (VOC): monoterpene emission category | `BERVO:0002733` Leaf monoterpene emission category |  |
 | 966 | Leaf volatile organic carbon (VOC): monoterpene emission rate per leaf area | `BERVO:0002515` Leaf monoterpene emission rate |  |
 | 977 | Leaf sheath length | `BERVO:0002631` Leaf sheath length |  |
 | 982 | Leaf relative water content (leaf water content fresh / leaf water content saturated; RWC) | `BERVO:0002403` Leaf relative water content |  |

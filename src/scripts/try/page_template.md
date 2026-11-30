@@ -110,13 +110,13 @@ area; mapped crown cover to `Fractional vegetation cover`, canopy dry mass per g
 to `Vegetation biomass`, and stem, sapwood and heartwood cross-sectional areas at multiple
 heights; and noted a related existing term for canopy transpiration. The twenty-third
 added the remaining photosynthesis and gas exchange traits: stomatal cross-sectional,
-surface and pore areas, guard cell size, mass-based stomatal conductance, water potential
+surface and pore areas, guard cell length, mass-based stomatal conductance, water potential
 and VPD thresholds for stomatal closure, stomatal conductance model parameters, potential
 stomatal conductance index, stomatal closure strategy and predawn-to-midday conductance
 ratio; leaf growth and maintenance respiration coefficients, dark-minus-light respiration,
 nighttime intercellular CO2, Rd/Vcmax and whole-plant respiration; isoprene and
-monoterpene emission capacities and non-monoterpene VOC emission rate; Rubisco oxygenation
-capacity, net assimilation rate, photoperiodism daylength and type, chloroplast CO2 and
+monoterpene emission categories and non-monoterpene VOC emission rate; Rubisco oxygenation
+capacity, plant net assimilation rate, photoperiodism daylength and type, chloroplast CO2 and
 CO2 drawdowns, photosynthesis-to-respiration and construction-cost ratios, photosynthetic
 performance index, photosynthetic apparatus morphology, and twig and stem photosynthetic
 bark, with a `Volatile organic compound` concept; and mapped A/Ci curve gas-exchange

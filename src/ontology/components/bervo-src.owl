@@ -41079,7 +41079,7 @@
         <oboInOwl:hasExactSynonym>gs</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Stomata conductance per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 22 2026), from the TRY trait of the same name, TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 45. TRY traits mapped here, with what narrows each one in contexts: 1265, 3365, 4032, 4037. Minimum stomatal resistance to carbon dioxide (BERVO:0000164) and Canopy stomatal resistance (BERVO:0000525) are EcoSIM resistances on a velocity basis, in s.m-1 and h.m-1. Their reciprocal is a conductance in m.s-1, which converts to this molar conductance only through the molar density of air, and so they are not the same quantity inverted.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 45. TRY traits mapped here, with what narrows each one in contexts: 1265, 3365, 4032, 4037. TRY 3365 is measured along an A/Ci response curve, with intercellular CO2 concentration reported alongside the value. Minimum stomatal resistance to carbon dioxide (BERVO:0000164) and Canopy stomatal resistance (BERVO:0000525) are EcoSIM resistances on a velocity basis, in s.m-1 and h.m-1. Their reciprocal is a conductance in m.s-1, which converts to this molar conductance only through the molar density of air, and so they are not the same quantity inverted.</rdfs:comment>
         <rdfs:label>Leaf stomatal conductance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001299"/>
         <bervo:BERVO_has_unit>mmol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
@@ -42745,7 +42745,7 @@
         <obo:IAO_0000115>Rate of water vapour loss from a leaf per unit of its one-sided area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Leaf transpiration rate per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 30 2026), from the TRY trait of the same name, TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 111. The leaf temperature and air vapour pressure deficit should be reported with the value. TRY traits mapped here, with what narrows each one in contexts: 1267, 3367.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 111. The leaf temperature and air vapour pressure deficit should be reported with the value. TRY traits mapped here, with what narrows each one in contexts: 1267, 3367. TRY 3367 is measured along an A/Ci response curve, with intercellular CO2 concentration reported alongside the value.</rdfs:comment>
         <rdfs:label>Leaf transpiration rate per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>mmol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
@@ -46935,7 +46935,7 @@
         <oboInOwl:hasRelatedSynonym>Stomata guard cell size</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 733. Linear guard cell length; area-based guard cell measurements would be a separate term.</rdfs:comment>
-        <rdfs:label>Stomatal guard cell size</rdfs:label>
+        <rdfs:label>Stomatal guard cell length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -47041,7 +47041,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002717 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002717">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002399"/>
         <obo:IAO_0000115>Leaf water potential at which stomatal conductance begins to decline during progressive water stress.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata conductance: leaf water potential at initial reduction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
@@ -47059,7 +47059,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002718 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002718">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002399"/>
         <obo:IAO_0000115>Leaf water potential at which stomatal conductance reaches its minimum or complete closure during water stress.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata conductance: leaf water potential at final reduction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
@@ -47083,10 +47083,10 @@
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 429.</rdfs:comment>
         <rdfs:label>Vapor pressure deficit at initial stomatal closure</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000507"/>
         <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
     </Class>
     
@@ -47101,10 +47101,10 @@
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 430.</rdfs:comment>
         <rdfs:label>Vapor pressure deficit at complete stomatal closure</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000507"/>
         <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
     </Class>
     
@@ -47125,7 +47125,6 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000829"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000201"/>
     </Class>
     
@@ -47134,7 +47133,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002722 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002722">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002392"/>
         <obo:IAO_0000115>Molar stomatal conductance of a leaf to water vapor measured at the leaf turgor loss point.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata conductance per leaf area at turgor loss point</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
@@ -47261,7 +47260,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002729 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002729">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002741"/>
         <obo:IAO_0000115>Concentration of carbon dioxide in the intercellular airspace of a leaf measured during nighttime.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Leaf respiration intercellular CO2 concentration at nighttime</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
@@ -47269,7 +47268,6 @@
         <rdfs:label>Nighttime leaf intercellular carbon dioxide concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001104"/>
-        <bervo:BERVO_has_unit>[ppm]</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol.mol-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
@@ -47286,7 +47284,7 @@
         <oboInOwl:hasExactSynonym>Rd/Vcmax</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 2943.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 2943. Ratio of Leaf dark respiration rate per unit area (BERVO:0002386) to Leaf maximum carboxylation rate per unit area (BERVO:0002388).</rdfs:comment>
         <rdfs:label>Leaf dark respiration to maximum carboxylation capacity ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
@@ -47307,7 +47305,6 @@
         <rdfs:comment>TRY trait ID: 3841. Per-individual-plant rate; distinct from EcoSIM grid-cell Pft level plant respiration (BERVO:0000349, in g{C}.h-1/{grid}).</rdfs:comment>
         <rdfs:label>Whole-plant respiration rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
-        <bervo:BERVO_has_unit>nmol{CO2}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{CO2}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -47321,10 +47318,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002732">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Categorical indicator or class of whether and at what level a leaf emits isoprene.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Leaf isoprene emission category</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 937. Categorical counterpart to Leaf isoprene emission rate (BERVO:0002514).</rdfs:comment>
-        <rdfs:label>Leaf isoprene emission capacity</rdfs:label>
+        <rdfs:label>Leaf isoprene emission category</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -47342,7 +47338,7 @@
         <oboInOwl:hasRelatedSynonym>Leaf volatile organic carbon (VOC): monoterpene emission category</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 965. Categorical counterpart to Leaf monoterpene emission rate (BERVO:0002515).</rdfs:comment>
-        <rdfs:label>Leaf monoterpene emission capacity</rdfs:label>
+        <rdfs:label>Leaf monoterpene emission category</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -47398,7 +47394,7 @@
         <oboInOwl:hasRelatedSynonym>Photosynthesis net assimilation rate per leaf area (NAR)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 784. Growth-analysis net assimilation rate (NAR); distinct from instantaneous Leaf net photosynthetic rate per unit area (BERVO:0002384).</rdfs:comment>
-        <rdfs:label>Net assimilation rate</rdfs:label>
+        <rdfs:label>Plant net assimilation rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>g.m-2.d-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -47416,7 +47412,7 @@
         <oboInOwl:hasExactSynonym>critical daylength</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis photoperiodism: threshold value</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1012.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1012. Distinct from EcoSIM&apos;s Critical daylength for phenological progress (BERVO:0000830), which is scoped specifically to phenological development.</rdfs:comment>
         <rdfs:label>Photoperiodism critical daylength</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
         <bervo:BERVO_has_unit>h</bervo:BERVO_has_unit>
@@ -47472,7 +47468,7 @@
         <oboInOwl:hasExactSynonym>Ca - Ci</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis drawdown of CO2 concentration from ambient airspace to intercellular airspace</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3126.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3126. Compare EcoSIM&apos;s Gaseous carbon dioxide concentration difference across stomates (BERVO:0000531, in umol.m-3) and the ratio form Leaf intercellular to ambient carbon dioxide ratio (BERVO:0002561, Ci/Ca).</rdfs:comment>
         <rdfs:label>Ambient to intercellular carbon dioxide drawdown</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
@@ -47492,7 +47488,7 @@
         <oboInOwl:hasExactSynonym>Ci</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis A/Ci curve: intercellular CO2 concentration</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3366. Measured along an A/Ci response curve in TRY 3366.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3366. Measured along an A/Ci response curve in TRY 3366. Related to Leaf intercellular to ambient carbon dioxide ratio (BERVO:0002561, Ci/Ca).</rdfs:comment>
         <rdfs:label>Leaf intercellular carbon dioxide concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
@@ -47531,7 +47527,7 @@
         <obo:IAO_0000115>Ratio of leaf photosynthetic rate to leaf respiration rate.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis per leaf respiration</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3806.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3806. Ratio of Leaf net photosynthetic rate per unit area (BERVO:0002384) to Leaf dark respiration rate per unit area (BERVO:0002386).</rdfs:comment>
         <rdfs:label>Photosynthesis to leaf respiration ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
@@ -47546,10 +47542,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002744">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Ratio of leaf photosynthetic carbon assimilation rate to leaf construction cost per unit mass.</obo:IAO_0000115>
+        <obo:IAO_0000115>Ratio of mass-based leaf photosynthetic carbon assimilation rate to leaf construction cost per unit dry mass.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Photosynthesis per leaf construction cost</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3807.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3807. Mass-based assimilation (umol{CO2}.g-1{dry_mass}.s-1) divided by leaf construction cost (g{glucose}.g-1{dry_mass}, as in Plant tissue construction cost BERVO:0002507).</rdfs:comment>
         <rdfs:label>Photosynthesis to leaf construction cost ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>umol{CO2}.g-1{glucose}.s-1</bervo:BERVO_has_unit>
@@ -67231,10 +67227,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001395">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000590"/>
-        <obo:IAO_0000115>Low-boiling-point organic chemical compound emitted as a gas from plant tissues, such as isoprene and monoterpenes.</obo:IAO_0000115>
+        <obo:IAO_0000115>Organic chemical compound with a high vapor pressure and low boiling point at ordinary room temperature, readily evaporating into the gas phase.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>VOC</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>volatile organic carbon</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>volatile organic carbon</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>In plant ecology, commonly refers to biogenic VOCs emitted from plant tissues, such as isoprene and monoterpenes.</rdfs:comment>
         <rdfs:label>Volatile organic compound</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
