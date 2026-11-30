@@ -43328,7 +43328,7 @@
         <oboInOwl:hasRelatedSynonym>Stomata length</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>guard cell length</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), from the TRY trait of the same name, TRY alignment for issue #27; reworded by Claude Opus 5.5 through Claude Code (Nov 06 2026), issue #215</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1190. Distinct from Stomatal pore length (BERVO:0002518), the length of the opening between the guard cells.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1190. Distinct from Stomatal pore length (BERVO:0002518), the length of the opening between the guard cells, and from Stomatal guard cell length (BERVO:0002711), which measures an individual guard cell rather than the whole stomatal complex.</rdfs:comment>
         <rdfs:label>Stomatal length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
@@ -44133,7 +44133,7 @@
         <oboInOwl:hasExactSynonym>Ci/Ca</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis: intercellular CO2 concentration to ambient CO2 (ci/ca)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3379. TRY traits mapped here, with what narrows each one in contexts: 4034, 4039. Time of day goes in contexts. Leaf gaseous carbon dioxide concentration (BERVO:0000529) is the EcoSIM intercellular concentration. Ci:Ca ratio (BERVO:0000567), the EcoSIM parameter set for each plant functional type, is its subclass.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3379. TRY traits mapped here, with what narrows each one in contexts: 4034, 4039. Time of day goes in contexts. Leaf gaseous carbon dioxide concentration (BERVO:0000529) is the EcoSIM volumetric intercellular concentration, and Leaf intercellular carbon dioxide concentration (BERVO:0002741) is the mole-fraction/partial-pressure form. Ci:Ca ratio (BERVO:0000567), the EcoSIM parameter set for each plant functional type, is its subclass.</rdfs:comment>
         <rdfs:label>Leaf intercellular to ambient carbon dioxide ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
@@ -46934,7 +46934,7 @@
         <obo:IAO_0000115>Length of a stomatal guard cell in a leaf epidermis.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stomata guard cell size</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 733. Linear guard cell length; area-based guard cell measurements would be a separate term.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 733. Linear guard cell length; area-based guard cell measurements would be a separate term. Distinct from Stomatal length (BERVO:0002516), which measures the full stomatal complex (both guard cells and the pore between them).</rdfs:comment>
         <rdfs:label>Stomatal guard cell length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
@@ -47192,7 +47192,8 @@
         <rdfs:comment>TRY trait ID: 4038.</rdfs:comment>
         <rdfs:label>Predawn to midday leaf stomatal conductance ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001104"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001312"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001313"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
@@ -47448,7 +47449,7 @@
         <oboInOwl:hasExactSynonym>Cc</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis CO2 concentration at chloroplast</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3007.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3007. Gas-phase equivalent mole fraction or partial pressure at the chloroplast carboxylation sites; distinct from EcoSIM&apos;s Leaf aqueous carbon dioxide concentration (BERVO:0000533, in umol.L-1), which is dissolved aqueous CO2 in leaf cellular water.</rdfs:comment>
         <rdfs:label>Chloroplast carbon dioxide concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
@@ -47488,7 +47489,7 @@
         <oboInOwl:hasExactSynonym>Ci</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis A/Ci curve: intercellular CO2 concentration</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3366. Measured along an A/Ci response curve in TRY 3366. Related to Leaf intercellular to ambient carbon dioxide ratio (BERVO:0002561, Ci/Ca).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3366. Measured along an A/Ci response curve in TRY 3366. Mole-fraction or partial-pressure form (umol.mol-1|Pa); distinct from EcoSIM&apos;s Leaf gaseous carbon dioxide concentration (BERVO:0000529, LeafIntracellularCO2_pft, in umol.m-3), which is a volumetric molar concentration that converts only through air molar density/pressure. Related to Leaf intercellular to ambient carbon dioxide ratio (BERVO:0002561, Ci/Ca).</rdfs:comment>
         <rdfs:label>Leaf intercellular carbon dioxide concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
