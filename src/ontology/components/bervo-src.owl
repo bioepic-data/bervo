@@ -26823,11 +26823,13 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001573">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001873"/>
-        <obo:IAO_0000115>The total volume of liquid water that would result from completely melting all accumulated snow. This parameter represents the water storage capacity of the entire snowpack, essential for seasonal water resource assessment and flood forecasting in snow-dominated watersheds.</obo:IAO_0000115>
+        <obo:IAO_0000115>Volume of liquid water that would result from melting only the dry snow component of a snowpack column, summed over all snowpack layers per grid cell. Unlike Water equivalent snowpack (BERVO:0001577), which includes ice and liquid water across the entire snowpack, this variable covers only the dry snow fraction.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Snow volume in snowpack (water equivalent)</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>VcumDrySnoWE_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), from the EcoSIM source, issue #67</rdfs:comment>
+        <rdfs:comment>EcoSIM&apos;s VcumDrySnoWE_col sums VLDrySnoWE_snvr over snowpack layers in SnowBalanceMod.F90 (issue #67). Formerly labelled Snow volume in snowpack (water equivalent).</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
-        <rdfs:label>Snow volume in snowpack (water equivalent)</rdfs:label>
+        <rdfs:label>Water equivalent of dry snow in snowpack</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
