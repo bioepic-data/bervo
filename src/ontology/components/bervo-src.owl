@@ -49148,7 +49148,7 @@
     <!-- https://w3id.org/bervo/BERVO_8000008 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000008">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001414"/>
         <obo:IAO_0000115>Carbon in ionic forms dissolved in water, including carbonate, bicarbonate, and dissolved carbon dioxide species. This carbon pool is fundamental for understanding aquatic carbon cycling, ocean acidification, carbonate chemistry, and the exchange of carbon dioxide between water bodies and the atmosphere in global carbon cycle studies.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>DIC</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
@@ -57118,7 +57118,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/speciation/Br"/>
         <oboInOwl:hasExactSynonym>Br</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ODM2 speciation alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 speciation concept &quot;Br&quot;: Expressed as bromine</rdfs:comment>
+        <rdfs:comment>ODM2 speciation concept &quot;Br&quot;: Expressed as bromine. Distinct from Bromide, the anion in which bromine is usually measured in water.</rdfs:comment>
         <rdfs:label>Bromine</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -57214,7 +57214,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/speciation/F"/>
         <oboInOwl:hasExactSynonym>F</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ODM2 speciation alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 speciation concept &quot;F&quot;: Expressed as fluorine</rdfs:comment>
+        <rdfs:comment>ODM2 speciation concept &quot;F&quot;: Expressed as fluorine. Distinct from Fluoride, the anion in which fluorine is usually measured in water.</rdfs:comment>
         <rdfs:label>Fluorine</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -63758,8 +63758,6 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
         <obo:IAO_0000115>Sum of hydrogen sulfide, bisulfide, and sulfide ion dissolved in water, forms of reduced inorganic sulfur whose proportions shift with pH.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>total dissolved sulfide</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>H2S</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>hydrogen sulfide</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
         <rdfs:label>Dissolved sulfide</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
@@ -68526,6 +68524,481 @@
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/GO_0009845"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:label>Seed germination</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001397 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001397">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000094"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Trigonal carbonate mineral composed of calcium carbonate (CaCO3), the most stable and widespread polymorph of calcium carbonate in soils, aquifers, and sedimentary rocks.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46719"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Distinct from Aragonite (BERVO:8000919), the orthorhombic polymorph of calcium carbonate.</rdfs:comment>
+        <rdfs:label>Calcite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001398 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001398">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Trigonal carbonate mineral composed of calcium magnesium carbonate (CaMg(CO3)2), common in carbonate aquifers, dolostones, and calcareous soils.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dolomite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001399 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001399">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Trigonal carbonate mineral composed of iron(II) carbonate (FeCO3), forming under anoxic, reducing conditions in sediments, wetlands, and iron-rich groundwaters.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Siderite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001400 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001400">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>1:1 dioctahedral aluminosilicate clay mineral with formula Al2Si2O5(OH)4, characterized by low cation exchange capacity and minimal shrink-swell behavior in weathered soils.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_140499"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Kaolinite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001401 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001401">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Non-expanding 2:1 micaceous clay mineral with interlayer potassium ions, common in temperate soils, shales, and fine-grained sediments.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>hydromica</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Illite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001402 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001402">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Group of expanding 2:1 phyllosilicate clay minerals with high cation exchange capacity and strong shrink-swell behavior in response to wetting and drying.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Smectite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001403 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001403">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001402"/>
+        <obo:IAO_0000115>Dioctahedral smectite clay mineral formed by octahedral substitution of magnesium for aluminum, a primary contributor to high cation exchange capacity and swelling in soils and bentonites.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_133353"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Montmorillonite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001404 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001404">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Group of 2:1:1 phyllosilicate clay minerals containing an interlayer hydroxide sheet, occurring in metamorphic rocks, sediments, and moderately weathered soils.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>chlorite mineral</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Refers to the phyllosilicate mineral group, not the chlorite oxyanion (ClO2-).</rdfs:comment>
+        <rdfs:label>Chlorite group</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001405 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001405">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Poorly crystalline, nanoparticulate hydrous ferric oxyhydroxide mineral with high specific surface area that strongly sorbs phosphate, arsenic, trace metals, and organic matter in soils and natural waters.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_192761"/>
+        <oboInOwl:hasRelatedSynonym>hydrous ferric oxide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Ferrihydrite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001406 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001406">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Trigonal iron(III) oxide mineral (Fe2O3), a major ferric oxide phase responsible for reddish coloration and trace-element sorption in aerobic, weathered soils and sediments.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_50818"/>
+        <oboInOwl:hasExactSynonym>haematite</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Hematite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001407 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001407">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Mixed-valence iron(II,III) oxide spinel mineral (Fe3O4), occurring as a detrital, igneous, or authigenic phase in soils, aquifers, and suboxic sediments.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46726"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Magnetite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001408 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001408">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Cubic iron(II) disulfide mineral (FeS2), the most abundant sulfide mineral in anoxic sediments and coal-bearing strata, whose oxidation drives acid mine drainage and sulfate mobilization.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_86471"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Pyrite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001409 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001409">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+        <obo:IAO_0000115>Cubic evaporite mineral composed of sodium chloride (NaCl), formed by evaporation of saline waters and occurring in arid soils and evaporite deposits.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_46715"/>
+        <oboInOwl:hasExactSynonym>rock salt</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Halite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001410 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001410">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
+        <obo:IAO_0000115>Trivalent cation of iron (Fe3+), the oxidized form of iron that readily hydrolyzes and precipitates as ferric oxyhydroxides in circumneutral oxic waters.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_29034"/>
+        <oboInOwl:hasExactSynonym>Fe(III)</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Fe3+</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Iron(3+)</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>ferric iron</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Oxidized counterpart to Iron(II) (BERVO:8001061).</rdfs:comment>
+        <rdfs:label>Iron(III)</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001411 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001411">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
+        <obo:IAO_0000115>Monovalent anion of fluorine (F-), occurring naturally in groundwaters from weathering of fluorite, apatite, and micas.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_17051"/>
+        <oboInOwl:hasExactSynonym>F-</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Fluoride</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001412 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001412">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
+        <obo:IAO_0000115>Monovalent anion of bromine (Br-), a conservative tracer in groundwater hydrology and seawater-intrusion studies.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_15858"/>
+        <oboInOwl:hasExactSynonym>Br-</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Bromide</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001413 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001413">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+        <obo:IAO_0000115>Colorless, weak diprotic acid gas (H2S) produced by microbial sulfate reduction under anoxic conditions in wetlands, sediments, and groundwaters.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16136"/>
+        <oboInOwl:hasExactSynonym>H2S</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Chemical species distinct from the Dissolved sulfide pool (BERVO:8001062), which sums H2S, HS-, and S2-.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Hydrogen sulfide</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001414 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001414">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <obo:IAO_0000115>Carbon present in inorganic chemical forms, including dissolved carbon dioxide, carbonic acid, bicarbonate, carbonate, and solid carbonate minerals.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>TIC</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Inorganic carbon</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001415 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001415">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <obo:IAO_0000115>Soil or sediment organic matter physically or chemically bound to silt- and clay-sized mineral surfaces, typically isolated as the fine (&lt;53 micrometer) or heavy density fraction.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>MAOM</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Complementary soil organic matter fraction to Particulate organic matter (BERVO:8000801).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Mineral-associated organic matter</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001416 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001416">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+        <obo:IAO_0000115>Organic carbon held within mineral-associated organic matter bound to fine mineral surfaces in soils or sediments.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>MAOC</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Complementary soil organic carbon fraction to Particulate organic carbon (BERVO:8000802).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Mineral-associated organic carbon</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001417 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001417">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <obo:IAO_0000115>Operationally defined fraction of natural humic substances that is soluble in water under alkaline conditions but precipitates at acidic pH (below pH 2).</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Humic acid</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001418 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001418">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <obo:IAO_0000115>Operationally defined fraction of natural humic substances that remains soluble in water across all pH values, characterized by lower molecular weight and higher oxygen-containing functional group density than humic acid.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Fulvic acid</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001419 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001419">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Measure of the total concentration of electric charge from all dissolved ions in a solution, equal to half the sum of the molar concentration of each ion multiplied by the square of its charge.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/NCIT_C52478"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Ionic strength</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001420 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001420">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <obo:IAO_0000115>Naturally occurring surface or subsurface water with low dissolved salt concentration, generally less than 0.5 to 1 gram per liter of total dissolved solids.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002011"/>
+        <oboInOwl:hasExactSynonym>fresh water</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Freshwater</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001421 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001421">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <obo:IAO_0000115>Saline water of the ocean or marginal seas, typically having a salinity near 35 grams of dissolved salts per kilogram of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002149"/>
+        <oboInOwl:hasExactSynonym>ocean water</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>sea water</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Seawater</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001422 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001422">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <obo:IAO_0000115>Water with salinity intermediate between freshwater and seawater, characteristic of estuaries, coastal aquifers, and saline-intruded wetlands.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002019"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Brackish water</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001423 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001423">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000402"/>
+        <obo:IAO_0000115>Aqueous liquid produced when water percolates through soil, rock, tailings, or waste material, carrying dissolved solutes and suspended matter extracted from that medium.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002141"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Leachate</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001424 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001424">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000468"/>
+        <obo:IAO_0000115>Stable isotope of sulfur with sixteen protons and eighteen neutrons, 34S, whose abundance relative to sulfur-32 is reported as delta 34S.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_37981"/>
+        <oboInOwl:hasExactSynonym>34S</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>delta 34S</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>ODM2 speciation has no sulfur-34 entry (only delta2H, deltaN15, and deltaO18 are present).</rdfs:comment>
+        <rdfs:label>Sulfur-34</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001425 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001425">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000468"/>
+        <obo:IAO_0000115>Radioactive isotope of carbon with six protons and eight neutrons, 14C, and a half-life of approximately 5,730 years, used to determine soil organic matter turnover times and groundwater residence ages.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_36927"/>
+        <oboInOwl:hasExactSynonym>14C</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>radiocarbon</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>delta 14C</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>percent modern carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>ODM2 speciation has no carbon-14 entry (only delta2H, deltaN15, and deltaO18 are present).</rdfs:comment>
+        <rdfs:label>Carbon-14</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001426 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001426">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001068"/>
+        <obo:IAO_0000115>Isotope reference standard that defines the zero of the delta scale for sulfur-34, originally based on troilite from the Canyon Diablo meteorite and now realized through synthetic silver sulfide reference materials distributed by the International Atomic Energy Agency.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>V-CDT</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>VCDT</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Vienna Canyon Diablo Troilite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001427 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001427">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000303"/>
+        <obo:IAO_0000115>Elemental analytical technique that ionizes a sample in an inductively coupled argon plasma and separates the resulting ions by mass-to-charge ratio for trace-element and isotope quantification.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHMO_0000538"/>
+        <oboInOwl:hasExactSynonym>ICP-MS</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Inductively coupled plasma mass spectrometry</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001428 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001428">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000303"/>
+        <obo:IAO_0000115>Elemental analytical technique that excites atoms and ions in an inductively coupled argon plasma and measures the intensity of emitted electromagnetic radiation at element-specific wavelengths.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHMO_0000267"/>
+        <oboInOwl:hasExactSynonym>ICP-AES</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>ICP-OES</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>inductively coupled plasma atomic emission spectroscopy</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Inductively coupled plasma optical emission spectroscopy</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001429 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001429">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000303"/>
+        <obo:IAO_0000115>Liquid chromatographic separation technique using ion-exchange stationary phases to separate and quantify dissolved inorganic and small organic ions in aqueous samples.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHMO_0002874"/>
+        <oboInOwl:hasExactSynonym>IC</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Ion chromatography</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001430 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001430">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000303"/>
+        <obo:IAO_0000115>Volumetric analytical method in which a reagent of known concentration (titrant) is incrementally added to a sample until a defined chemical equivalence point is reached, widely used for alkalinity, acidity, and hardness.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHMO_0001211"/>
+        <oboInOwl:hasExactSynonym>titrimetry</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Titration</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
