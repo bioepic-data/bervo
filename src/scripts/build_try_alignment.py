@@ -196,8 +196,8 @@ MAPPED = [
     ("related", "BERVO:0001632", "3", "BERVO has only the cosine and sine of leaf angle, as canopy radiation parameters."),
     ("related", "BERVO:0002346", "4046", "The BERVO term is the increment at breast height over a stated period."),
     ("related", "BERVO:0000773", "437", "The BERVO term comes from a per-branch EcoSIM variable."),
-    ("related", "BERVO:0000562", "3656", "An EcoSIM parameter; the mass basis is not stated as dry mass."),
-    ("related", "BERVO:0000562", "504", "The BERVO term is per unit leaf mass, not per leaf area."),
+    ("related", "BERVO:0000562", "3656", "The BERVO term is a fraction of total leaf protein carbon, not per unit leaf dry mass."),
+    ("related", "BERVO:0000562", "504", "The BERVO term is a fraction of total leaf protein carbon, not per unit leaf area."),
     # Slice 2: the plant-functional-traits schema traits
     ("match", "BERVO:0002365", "18", ""),
     ("match", "BERVO:0002366", "3106", ""),

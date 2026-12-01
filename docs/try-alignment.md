@@ -877,7 +877,7 @@ species attributes.
 | 416 | Leaf chlorophyll a/b ratio | `BERVO:0002474` Leaf chlorophyll content per unit area | The ratio of chlorophyll a to chlorophyll b. |
 | 437 | Plant number of leaves | `BERVO:0000773` Leaf number | The BERVO term comes from a per-branch EcoSIM variable. |
 | 479 | Photosynthesis CO2 compensation point | `BERVO:0000542` Carbon dioxide compensation point | EcoSIM resolves it by node, not by leaf or plant. |
-| 504 | Leaf Rubisco content per leaf area | `BERVO:0000562` Leaf rubisco content | The BERVO term is per unit leaf mass, not per leaf area. |
+| 504 | Leaf Rubisco content per leaf area | `BERVO:0000562` Leaf rubisco protein fraction | The BERVO term is a fraction of total leaf protein carbon, not per unit leaf area. |
 | 506 | Leaf sugar content per leaf dry mass | `BERVO:0002497` Plant tissue soluble sugar content | TRY says only sugar, which may include sugars that are not soluble. |
 | 515 | Root respiration rate per root nitrogen (N) content | `BERVO:0002413` Root respiration rate per unit dry mass | Per unit root nitrogen rather than dry mass. |
 | 517 | Root respiration rate per root surface area | `BERVO:0002413` Root respiration rate per unit dry mass | Per unit root surface area rather than dry mass. |
@@ -994,7 +994,7 @@ species attributes.
 | 3618 | Fruits per ground area | `BERVO:0002572` Seed number per ground area | Fruits rather than seeds per unit ground area. |
 | 3650 | Stem dry mass per shoot dry mass (aboveground) | `BERVO:0002582` Plant organ mass fraction | Stem mass as a fraction of the aboveground shoot, not of the whole plant. |
 | 3653 | Leaf surface of chloroplasts area per leaf area | `BERVO:0002601` Leaf chloroplast surface area exposed to intercellular space per unit leaf area | The name does not say the surface is the part exposed to the intercellular space; it may be the whole chloroplast surface. |
-| 3656 | Leaf rubisco content per dry mass | `BERVO:0000562` Leaf rubisco content | An EcoSIM parameter; the mass basis is not stated as dry mass. |
+| 3656 | Leaf rubisco content per dry mass | `BERVO:0000562` Leaf rubisco protein fraction | The BERVO term is a fraction of total leaf protein carbon, not per unit leaf dry mass. |
 | 3659 | Branch sapwood lumen to sapwood area ratio | `BERVO:0002523` Wood vessel area fraction | Lumens as a fraction of the sapwood cross-section, in a branch; TRY does not say whether fibre lumens are counted. |
 | 3661 | Twig leaf area per sapwood area ratio | `BERVO:0002407` Huber value | The reciprocal, leaf area per sapwood area, for a twig. |
 | 3665 | Twig hydraulically-weighted vessel diameter (Sperry equation) | `BERVO:0002409` Stem conduit diameter | Vessels only, hydraulically weighted, and in a twig; conduits include tracheids. |
