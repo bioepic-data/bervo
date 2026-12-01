@@ -313,6 +313,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000264"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000887"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
@@ -335,6 +336,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -357,6 +359,7 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -378,6 +381,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -453,13 +457,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000013">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
-        <obo:IAO_0000115>EcoSIM output: The removal of biological products including timber, fodder, firewood, biofuels, and non-timber forest products from terrestrial ecosystems through human activities. This anthropogenic flux significantly impacts vegetation structure, biodiversity, and biogeochemical cycles and represents an important ecosystem service in Earth system modeling.</obo:IAO_0000115>
+        <obo:IAO_0000115>EcoSIM output: The cumulative removal of biological products including timber, fodder, firewood, biofuels, and non-timber forest products from terrestrial ecosystems through human activities, accumulated from the beginning of the year to the current day. This anthropogenic flux significantly impacts vegetation structure, biodiversity, and biogeochemical cycles and represents an important ecosystem service in Earth system modeling.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>EcoHavstElmnt_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>EcosimBGCFluxType.txt</rdfs:comment>
         <rdfs:label>Ecosystem harvest</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -480,6 +486,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000542"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -501,6 +509,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000542"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -583,14 +593,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000019">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
-        <obo:IAO_0000115>EcoSIM output: The accumulated net carbon balance of an entire ecosystem calculated as the difference between carbon dioxide fixation through photosynthesis and carbon losses through plant and microbial respiration plus any disturbances. This comprehensive measure represents the long-term carbon storage capacity of ecosystems and is critical for assessing ecosystem carbon sequestration potential and responses to environmental changes in Earth system models.</obo:IAO_0000115>
+        <obo:IAO_0000115>EcoSIM output: The net carbon balance of an entire ecosystem, accumulated from the beginning of the year to the current day and calculated as the difference between carbon dioxide fixation through photosynthesis and carbon losses through plant and microbial respiration plus any disturbances. This comprehensive measure represents the long-term carbon storage capacity of ecosystems and is critical for assessing ecosystem carbon sequestration potential and responses to environmental changes in Earth system models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Eco_NBP_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>EcosimBGCFluxType.txt</rdfs:comment>
         <rdfs:label>Cumulative net biome production</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000548"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -5792,6 +5803,8 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
@@ -5811,6 +5824,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000547"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
@@ -6050,6 +6065,7 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000887"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
@@ -6095,6 +6111,8 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000782"/>
@@ -6115,6 +6133,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -6167,7 +6186,9 @@
         <rdfs:label>Plant element litterfall</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000547"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
+        <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -6229,6 +6250,8 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>m/{grid}</bervo:BERVO_has_unit>
     </Class>
     
@@ -6246,6 +6269,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
@@ -6263,6 +6288,8 @@
         <rdfs:label>Plant element harvest</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
@@ -6299,6 +6326,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
@@ -6319,6 +6348,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
@@ -6339,6 +6370,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000124"/>
@@ -6358,6 +6391,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
@@ -6377,6 +6412,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000017"/>
@@ -6396,6 +6433,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000538"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000138"/>
@@ -6851,6 +6890,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
@@ -6872,6 +6913,7 @@
         <rdfs:label>Pft cumulative nitrogen uptake</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
@@ -6891,6 +6933,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
@@ -15631,13 +15674,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000893">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The cumulative carbon input to soil systems through organic matter additions, including compost, crop residues, and other carbon-rich materials applied to enhance soil fertility. This total carbon amendment affects soil organic matter content and influences carbon sequestration and soil health improvement.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative carbon input to soil systems through organic matter additions, including compost, crop residues, and other carbon-rich materials applied to enhance soil fertility, accumulated from the beginning of the year to the current day. This total carbon amendment affects soil organic matter content and influences carbon sequestration and soil health improvement.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>AmendC_CumYr_flx_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total carbon amendment</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000545"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
@@ -15667,14 +15712,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000895">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The cumulative nitrogen input to soil systems through synthetic and organic fertilizer applications, representing anthropogenic nitrogen additions to terrestrial ecosystems. This total fertilizer nitrogen amendment affects soil nitrogen availability and influences nitrous oxide emissions and groundwater contamination potential.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative nitrogen input to soil systems through synthetic and organic fertilizer applications, accumulated from the beginning of the year to the current day and representing anthropogenic nitrogen additions to terrestrial ecosystems. This total fertilizer nitrogen amendment affects soil nitrogen availability and influences nitrous oxide emissions and groundwater contamination potential.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>FertN_Flx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total fertilizer nitrogen amendment</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000545"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
@@ -15686,14 +15733,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000896">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The cumulative phosphorus input to soil systems through synthetic and organic fertilizer applications, representing anthropogenic phosphorus additions to terrestrial ecosystems. This total fertilizer phosphorus amendment affects soil phosphorus availability and influences eutrophication potential in surface waters through runoff and erosion.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative phosphorus input to soil systems through synthetic and organic fertilizer applications, accumulated from the beginning of the year to the current day and representing anthropogenic phosphorus additions to terrestrial ecosystems. This total fertilizer phosphorus amendment affects soil phosphorus availability and influences eutrophication potential in surface waters through runoff and erosion.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>FerPFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total fertilizer phosphorus amendment</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000545"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
@@ -15762,13 +15811,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000900">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The cumulative transport rate of dissolved organic nitrogen across terrestrial surface boundaries, including runoff and surface flow pathways of nitrogen-containing organic compounds. This total surface dissolved organic nitrogen flux affects nitrogen cycling between terrestrial and aquatic ecosystems and influences eutrophication potential in receiving waters.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative transport of dissolved organic nitrogen across terrestrial surface boundaries from the beginning of the year to the current day, including runoff and surface flow pathways of nitrogen-containing organic compounds. This total surface dissolved organic nitrogen flux affects nitrogen cycling between terrestrial and aquatic ecosystems and influences eutrophication potential in receiving waters.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HydroSufDONFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total surface dissolved organic nitrogen flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000100"/>
@@ -15799,13 +15850,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000902">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>Total surface DOP Flux refers to the total quantity of Dissolved Organic Phosphorus (DOP) that is transferred from one place to another on the earth&apos;s surface over a specific time period. It is a critical component of the phosphate cycle and is primarily produced through the breakdown of organic compound. This measure plays a critical role in the uptake of phosphorus and its availability in the environment.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total surface DOP Flux refers to the cumulative quantity of Dissolved Organic Phosphorus (DOP) that is transferred from one place to another on the earth&apos;s surface from the beginning of the year to the current day. It is a critical component of the phosphate cycle and is primarily produced through the breakdown of organic compound. This measure plays a critical role in the uptake of phosphorus and its availability in the environment.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HydroSufDOPFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total surface dissolved organic phosphorus flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000185"/>
@@ -15854,15 +15907,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000905">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>Total soil autotrophic respiration refers to the total amount of carbon dioxide (CO2) released by the metabolic activity of autotrophic organisms in the soil. Autotrophic organisms, which include plants and some types of microorganisms, produce energy through photosynthesis and release CO2 as a byproduct. Autotrophic respiration contributes significantly to the overall soil respiration and is a key component of the carbon cycle. It is influenced by various factors such as temperature, moisture, and nutrient availability.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total soil autotrophic respiration refers to the cumulative amount of carbon dioxide (CO2) released by the metabolic activity of autotrophic organisms in the soil from the beginning of the year to the current day. Autotrophic organisms, which include plants and some types of microorganisms, produce energy through photosynthesis and release CO2 as a byproduct. Autotrophic respiration contributes significantly to the overall soil respiration and is a key component of the carbon cycle. It is influenced by various factors such as temperature, moisture, and nutrient availability.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RootResp_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>I think CO2 is wrong?  Autotrophic should go somewhere.</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total soil autotrophic respiration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
@@ -15911,13 +15966,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000909">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The total surface dissolved inorganic nitrogen (DIN) flux refers to the total amount of DIN (comprising nitrate, nitrite, and ammonium) that moves across the surface of a given area over a certain period of time. This can include fluxes from atmospheric deposition, biological activity, and hydrological processes. Measuring the total surface DIN flux is important for understanding nitrogen cycling and nutrient availability in ecosystems.</obo:IAO_0000115>
+        <obo:IAO_0000115>The total surface dissolved inorganic nitrogen (DIN) flux refers to the cumulative amount of DIN (comprising nitrate, nitrite, and ammonium) that moves across the surface of a given area from the beginning of the year to the current day. This can include fluxes from atmospheric deposition, biological activity, and hydrological processes. Measuring the total surface DIN flux is important for understanding nitrogen cycling and nutrient availability in ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HydroSufDINFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total surface dissolved inorganic nitrogen flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000048"/>
@@ -15948,13 +16005,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000911">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The total amount of DIP that is transferred from the surface of the Earth (land and water bodies) to the atmosphere. The DIP flux is an important part of the phosphorus cycle and plays a crucial role in marine and terrestrial ecosystems. It influences productivity, food web dynamics, and the concentrations of greenhouse gases.</obo:IAO_0000115>
+        <obo:IAO_0000115>Cumulative mass of dissolved inorganic phosphorus (DIP) transported in surface water across the land surface, accumulated from the beginning of the year to the current day. This hydrologic flux is a key component of the phosphorus cycle, influencing nutrient availability, aquatic productivity, and eutrophication in receiving waters.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HydroSufDIPFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158 (PR #297 review)</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total surface dissolved inorganic phosphorus flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000067"/>
@@ -16057,14 +16116,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000917">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The total amount of dissolved ions transported through subsurface water systems over a specified time period. This includes the movement of various ions such as nitrate, phosphate, calcium, and potassium through groundwater and soil water pathways, which is essential for understanding nutrient cycling, soil chemistry, and the potential for groundwater contamination in terrestrial ecosystems.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative amount of dissolved ions transported through subsurface water systems from the beginning of the year to the current day. This includes the movement of various ions such as nitrate, phosphate, calcium, and potassium through groundwater and soil water pathways, which is essential for understanding nutrient cycling, soil chemistry, and the potential for groundwater contamination in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HydroIonFlx_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Total water subsurface ion flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>mol/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
@@ -18400,14 +18461,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001051">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Total carbon dioxide flux from fire quantifies the amount of carbon dioxide gas released to the atmosphere during combustion events in terrestrial ecosystems. This parameter represents the largest component of fire emissions and is fundamental for understanding the carbon cycle impacts of wildfires and prescribed burns, as well as their contribution to atmospheric carbon dioxide concentrations in Earth system models.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total carbon dioxide flux from fire quantifies the cumulative amount of carbon dioxide gas released to the atmosphere during combustion events in terrestrial ecosystems from the beginning of the year to the current day. This parameter represents the largest component of fire emissions and is fundamental for understanding the carbon cycle impacts of wildfires and prescribed burns, as well as their contribution to atmospheric carbon dioxide concentrations in Earth system models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CO2byFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total carbon dioxide flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
@@ -18419,14 +18482,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001052">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Total methane flux from fire quantifies the amount of methane gas released to the atmosphere during combustion events in terrestrial ecosystems. This parameter is essential for understanding greenhouse gas emissions from wildfires and prescribed burns, as methane is a potent greenhouse gas that contributes to global warming and climate change impacts in Earth system models.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total methane flux from fire quantifies the cumulative amount of methane gas released to the atmosphere during combustion events in terrestrial ecosystems from the beginning of the year to the current day. This parameter is essential for understanding greenhouse gas emissions from wildfires and prescribed burns, as methane is a potent greenhouse gas that contributes to global warming and climate change impacts in Earth system models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CH4byFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total methane flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
@@ -18438,15 +18503,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001053">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Cumulative mass of oxygen consumed from the atmosphere by the combustion of organic matter during fire, the oxidant drawn down as carbon is burned to carbon dioxide.</obo:IAO_0000115>
+        <obo:IAO_0000115>Cumulative mass of oxygen consumed from the atmosphere by the combustion of organic matter during fire, accumulated from the beginning of the year to the current day, representing the oxidant drawn down as carbon is burned to carbon dioxide.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>O2byFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), issue #142</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), issue #142; cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>EcoSIM accumulates O2byFire_CumYr_col over a model year, and SetAnnualAccumlators in YearMod.F90 resets it to zero. It adds 2.667 g of oxygen per g of carbon burned to carbon dioxide (the mass ratio 32/12), so a positive value is oxygen taken up, while the carbon dioxide, methane, ammonia and phosphate fire totals are negative for release. The same routine adds zero to the nitrous oxide total. Only the burning of soil organic matter is added to it; oxygen consumed by burning plants is recorded per plant in Plant oxygen uptake from fire (BERVO:0000360), with the opposite sign. Formerly labelled Total flux from fire.</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total oxygen flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000124"/>
@@ -18458,14 +18525,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001054">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Total ammonia flux from fire represents the amount of ammonia gas emitted to the atmosphere during combustion processes in vegetation and organic matter. Fire-induced ammonia emissions contribute significantly to nitrogen cycling in ecosystems and can affect air quality, soil chemistry, and atmospheric nitrogen deposition patterns in regional and global biogeochemical models.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total ammonia flux from fire represents the cumulative amount of ammonia gas emitted to the atmosphere during combustion processes in vegetation and organic matter from the beginning of the year to the current day. Fire-induced ammonia emissions contribute significantly to nitrogen cycling in ecosystems and can affect air quality, soil chemistry, and atmospheric nitrogen deposition patterns in regional and global biogeochemical models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>NH3byFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonia flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
@@ -18477,15 +18546,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001055">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Cumulative mass of nitrous oxide released to the atmosphere by the combustion of organic matter during fire.</obo:IAO_0000115>
+        <obo:IAO_0000115>Cumulative mass of nitrous oxide released to the atmosphere by the combustion of organic matter during fire, accumulated from the beginning of the year to the current day.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>N2ObyFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), PR #199 review</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), PR #199 review; cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>EcoSIM declares N2ObyFire_CumYr_col but its soil fire routine adds zero to it, so the total stays at zero in the EcoSIM source as of October 2026.</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total nitrous oxide flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{N}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000017"/>
@@ -18497,15 +18568,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001056">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
-        <obo:IAO_0000115>Cumulative mass of phosphate released from organic matter by combustion during fire.</obo:IAO_0000115>
+        <obo:IAO_0000115>Cumulative mass of phosphate released from organic matter by combustion during fire, accumulated from the beginning of the year to the current day.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>PO4byFire_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), PR #199 review</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 19 2026), PR #199 review; cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>EcoSIM adds the mass of phosphorus burned to PO4byFire_CumYr_col, so the value is in grams of phosphorus rather than grams of phosphate, and it is negative for release.</rdfs:comment>
         <rdfs:comment>PlantMgmtDataType.txt</rdfs:comment>
         <rdfs:label>Total phosphate flux from fire</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>g{P}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000138"/>
@@ -30938,13 +31011,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001812">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
-        <obo:IAO_0000115>The accumulated volume of water that has flowed over the land surface during a specified time period, representing the total surface water yield from precipitation events. This parameter is essential for watershed management, flood prediction, and understanding the hydrological response of landscapes to precipitation patterns and land use changes.</obo:IAO_0000115>
+        <obo:IAO_0000115>The accumulated volume of water that has flowed over the land surface from the beginning of the year to the current day, representing the total surface water yield from precipitation events. This parameter is essential for watershed management, flood prediction, and understanding the hydrological response of landscapes to precipitation patterns and land use changes.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Qrunoff_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Cumulative total surface runoff</rdfs:label>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
@@ -30975,14 +31049,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001814">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
-        <obo:IAO_0000115>The cumulative volume of water lost from soil through subsurface pathways including deep drainage, lateral seepage, and groundwater discharge over a specified time period. This parameter quantifies the component of water balance that represents water moving below the root zone and is crucial for understanding groundwater recharge, contaminant transport, and long-term water availability in terrestrial ecosystems.</obo:IAO_0000115>
+        <obo:IAO_0000115>The cumulative volume of water lost from soil through subsurface pathways including deep drainage, lateral seepage, and groundwater discharge from the beginning of the year to the current day. This parameter quantifies the component of water balance that represents water moving below the root zone and is crucial for understanding groundwater recharge, contaminant transport, and long-term water availability in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>H2OLoss_CumYr_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025); cumulative annual period added by Gemini 4 Neon through Antigravity (Dec 01 2026), issue #158</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Total subsurface water loss</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -31177,6 +31253,7 @@
         <rdfs:label>Cumulative dew deposition on canopy</rdfs:label>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000534"/>
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
