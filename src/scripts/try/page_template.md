@@ -128,8 +128,21 @@ wood and bark mass fractions, plant-tissue organic carbon functional groups (ace
 alkyl, aromatic, carboxyl, N-alkyl and O-alkyl), water-soluble carbon and labile compound
 contents, root mass and length decomposition rates, and nitrogen immobilization in
 decomposing plant material, while mapping litterfall per ground area to `Litterfall rate`
-and litter molybdenum to `Plant tissue molybdenum content`. The trace element and
-contaminant contents wait on the decisions in
+and litter molybdenum to `Plant tissue molybdenum content`. The twenty-fifth closed the
+seed, fruit and dispersal group: diaspore type, shape, color, appendages, exposure,
+surface structure and floating capacity; dispersal syndrome, frequency, probability and
+kernel relative abundance; seed bank longevity, persistence, type, layer count and top
+layer thickness; seed shape, morphology, structure, surface structure, curvature, width
+to length ratio, projected perimeter, wing length and width, heteromorphy, mucilage,
+aril color, fructan content, abortion fraction, total seed mass per fruit, release
+height, lift-off velocity, spread rate, seeding frequency, seed year interval, storage
+behavior, germination temperature, stimulation, requirement, type and germinability
+group; seedling vigor, establishment rate and temperature tolerance; fruit type, shape,
+pericarp type, dehiscence type, surface type, internal texture, moniliform form,
+palatability, pulp color and fruit/seed color and conspicuousness, with a `Seed
+germination` phenological progress concept; and mapped seed area to `Plant organ
+projected area` and seed germination date to `Phenological event date`. The trace
+element and contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
