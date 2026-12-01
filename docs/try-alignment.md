@@ -133,16 +133,17 @@ seed, fruit and dispersal group: diaspore type, shape, color, appendages, exposu
 surface structure and floating capacity; dispersal syndrome, frequency, probability and
 kernel relative abundance; seed bank longevity, persistence, type, layer count and top
 layer thickness; seed shape, morphology, structure, surface structure, curvature, width
-to length ratio, projected perimeter, wing length and width, heteromorphy, mucilage,
-aril color, fructan content, abortion fraction, total seed mass per fruit, release
+to length ratio, projected area, projected perimeter, wing length and width, heteromorphy,
+mucilage, aril color, fructan content, abortion fraction, total seed mass per fruit, release
 height, lift-off velocity, spread rate, seed production frequency, seed year interval, storage
 behavior, germination temperature, stimulation, requirement, type and germinability
 group; seedling vigor, establishment rate and temperature tolerance; fruit type, shape,
-pericarp type, dehiscence type, surface type, internal texture, moniliform constriction,
-palatability, pulp color and fruit/seed color and conspicuousness, with a `Seed
-germination` phenological progress concept; and mapped seed area to `Plant organ
-projected area` and seed germination date to `Phenological event date`. The trace
-element and contaminant contents wait on the decisions in
+pericarp type, dehiscence type, surface type, internal texture, fruit moniliform,
+palatability, pulp color and fruit/seed color and conspicuousness (with species-level
+traits under `Plant trait variable` and stand/soil-profile variables under `Ecology
+variable`), with a `Seed germination` phenological progress concept; and mapped seed
+germination date to `Phenological event date`. The trace element and contaminant contents
+wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.
@@ -240,13 +241,13 @@ species attributes.
 | Photosynthesis and gas exchange | 86 | 10 | 17 |  |  | 113 |
 | Plot and stand | 2 | 7 |  |  | 1 | 10 |
 | Root | 31 | 135 | 17 | 225 |  | 408 |
-| Seed, fruit and dispersal | 93 | 9 | 11 |  |  | 113 |
+| Seed, fruit and dispersal | 94 | 8 | 11 |  |  | 113 |
 | Species ecology and distribution |  |  |  | 3 | 47 | 50 |
 | Species genetics and phylogeny |  |  |  | 13 | 3 | 16 |
 | Stem, wood and bark | 60 | 127 | 17 | 119 |  | 323 |
 | Twig, branch, shoot and bud | 2 | 107 | 13 | 49 |  | 171 |
 | Whole plant | 25 | 29 | 8 | 207 |  | 269 |
-| **Total** | **422** | **869** | **166** | **1152** | **52** | **2661** |
+| **Total** | **423** | **868** | **166** | **1152** | **52** | **2661** |
 
 ## Matches
 
@@ -458,6 +459,7 @@ species attributes.
 | 1089 | Root surface area per root dry mass (specific root area) | `BERVO:0002453` Specific root area |  |
 | 1095 | Wood (sapwood) cross-sectional area | `BERVO:0002447` Sapwood area |  |
 | 1096 | Wood (sapwood) specific conductivity (stem specific conductivity) | `BERVO:0002406` Sapwood-specific hydraulic conductivity |  |
+| 1099 | Seed area | `BERVO:0002829` Seed projected area |  |
 | 1101 | Seed germinability group | `BERVO:0002798` Seed germinability group |  |
 | 1102 | Seed germination type | `BERVO:0002799` Seed germination type |  |
 | 1104 | Inflorescence: seed number per inflorescence (total, fertile, infertile) | `BERVO:0002621` Seed number per inflorescence |  |
@@ -814,7 +816,7 @@ species attributes.
 | `BERVO:0002612` Plant relative growth rate | 3459 Plant belowground relative growth rate |
 | `BERVO:0002624` Plant organ dry mass | 778 Leaf petiole dry mass; 1201 Twig dry mass; 3079 Leaf rhachis dry mass; 3389 Branch dry mass; 3466 Leaf sheath dry mass; 3502 Twig woody dry mass; 3701 Internode dry mass; 3926 Trap dry mass |
 | `BERVO:0002625` Plant organ fresh mass | 777 Leaf petiole fresh mass; 1119 Shoot fresh mass; 3080 Leaf rhachis fresh mass |
-| `BERVO:0002626` Plant organ projected area | 973 Leaf petiole projected area; 1099 Seed area; 3076 Leaf rhachis projected area; 3465 Leaf sheath area; 3928 Trap area |
+| `BERVO:0002626` Plant organ projected area | 973 Leaf petiole projected area; 3076 Leaf rhachis projected area; 3465 Leaf sheath area; 3928 Trap area |
 | `BERVO:0002627` Plant organ specific area | 1011 Leaf petiole projected area per petiole dry mass (specific leaf area (SLA) of leaf petiole); 3084 Leaf rhachis area per dry mass (specific leaf area (SLA) of leaf rhachis); 3467 Leaf sheath area per sheath dry mass (sheath SLA); 3927 Trap SLA |
 | `BERVO:0002646` Plant organ length | 326 Stem length; 393 Stem internode length; 1202 Twig length; 3360 Branch length; 3490 Stolon length; 3631 Spines length; 3637 Shoot length; 3649 Stolon length of internodes; 4031 Tiller length |
 | `BERVO:0002647` Plant organ diameter | 1200 Twig diameter; 3404 Branch diameter; 3700 Internode diameter; 4030 Tiller thickness |

@@ -45371,7 +45371,7 @@
         <obo:IAO_0000115>Area of the outline of a single plant organ or part of one projected onto a plane.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ projected area</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 10 2026), after Individual leaf area (BERVO:0002368), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 973, 1099, 3076, 3465, 3928. Organ goes in contexts. Individual leaf area (BERVO:0002368) is its subclass for a leaf. Usually measured by laying the organ flat and scanning it.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 973, 3076, 3465, 3928. Organ goes in contexts. Individual leaf area (BERVO:0002368) is its subclass for a leaf. Usually measured by laying the organ flat and scanning it.</rdfs:comment>
         <rdfs:label>Plant organ projected area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
         <bervo:BERVO_has_unit>cm2</bervo:BERVO_has_unit>
@@ -48366,7 +48366,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Qualitative or index assessment of early seedling growth performance and establishment capacity.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 611.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 611. Plant life stage goes in contexts while measured_ins stays Plant.</rdfs:comment>
         <rdfs:label>Seedling vigor</rdfs:label>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001192"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
@@ -48808,7 +48808,7 @@
         <obo:IAO_0000115>Proportion of sown or germinated seeds that successfully establish as surviving seedlings.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Seedling establishment</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3620.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3620. Plant life stage goes in contexts while measured_ins stays Plant.</rdfs:comment>
         <rdfs:label>Seedling establishment rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001192"/>
@@ -48929,7 +48929,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Extreme low or high temperature threshold tolerated by a seedling without lethal injury.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3948.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3948. Plant life stage goes in contexts while measured_ins stays Plant.</rdfs:comment>
         <rdfs:label>Seedling temperature tolerance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001192"/>
@@ -49000,6 +49000,24 @@
         <rdfs:label>Seed aril color</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002829 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002829">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Area of the outline of a single seed projected onto a plane.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Seed area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1099. Projected planar area of a single seed; distinct from Seed surface area (BERVO:0000706).</rdfs:comment>
+        <rdfs:label>Seed projected area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>mm2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
     </Class>

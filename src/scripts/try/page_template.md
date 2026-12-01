@@ -133,16 +133,17 @@ seed, fruit and dispersal group: diaspore type, shape, color, appendages, exposu
 surface structure and floating capacity; dispersal syndrome, frequency, probability and
 kernel relative abundance; seed bank longevity, persistence, type, layer count and top
 layer thickness; seed shape, morphology, structure, surface structure, curvature, width
-to length ratio, projected perimeter, wing length and width, heteromorphy, mucilage,
-aril color, fructan content, abortion fraction, total seed mass per fruit, release
+to length ratio, projected area, projected perimeter, wing length and width, heteromorphy,
+mucilage, aril color, fructan content, abortion fraction, total seed mass per fruit, release
 height, lift-off velocity, spread rate, seed production frequency, seed year interval, storage
 behavior, germination temperature, stimulation, requirement, type and germinability
 group; seedling vigor, establishment rate and temperature tolerance; fruit type, shape,
-pericarp type, dehiscence type, surface type, internal texture, moniliform constriction,
-palatability, pulp color and fruit/seed color and conspicuousness, with a `Seed
-germination` phenological progress concept; and mapped seed area to `Plant organ
-projected area` and seed germination date to `Phenological event date`. The trace
-element and contaminant contents wait on the decisions in
+pericarp type, dehiscence type, surface type, internal texture, fruit moniliform,
+palatability, pulp color and fruit/seed color and conspicuousness (with species-level
+traits under `Plant trait variable` and stand/soil-profile variables under `Ecology
+variable`), with a `Seed germination` phenological progress concept; and mapped seed
+germination date to `Phenological event date`. The trace element and contaminant contents
+wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.

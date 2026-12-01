@@ -1248,7 +1248,7 @@ MAPPED = [
     ("match", "BERVO:0002826", "3984", ""),
     ("match", "BERVO:0002827", "3985", ""),
     ("match", "BERVO:0002828", "3986", ""),
-    ("broader", "BERVO:0002626", "1099", "Seed goes in contexts."),
+    ("match", "BERVO:0002829", "1099", ""),
     ("broader", "BERVO:0002352", "3510", "Seed germination goes in contexts."),
     ("related", "BERVO:0002618", "605", "Qualitative or unspecified-denominator fruit or seed abundance."),
     ("related", "BERVO:0002618", "2810", "Seed count with unspecified denominator in TRY."),
