@@ -135,10 +135,10 @@ kernel relative abundance; seed bank longevity, persistence, type, layer count a
 layer thickness; seed shape, morphology, structure, surface structure, curvature, width
 to length ratio, projected perimeter, wing length and width, heteromorphy, mucilage,
 aril color, fructan content, abortion fraction, total seed mass per fruit, release
-height, lift-off velocity, spread rate, seeding frequency, seed year interval, storage
+height, lift-off velocity, spread rate, seed production frequency, seed year interval, storage
 behavior, germination temperature, stimulation, requirement, type and germinability
 group; seedling vigor, establishment rate and temperature tolerance; fruit type, shape,
-pericarp type, dehiscence type, surface type, internal texture, moniliform form,
+pericarp type, dehiscence type, surface type, internal texture, moniliform constriction,
 palatability, pulp color and fruit/seed color and conspicuousness, with a `Seed
 germination` phenological progress concept; and mapped seed area to `Plant organ
 projected area` and seed germination date to `Phenological event date`. The trace

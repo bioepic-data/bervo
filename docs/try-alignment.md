@@ -135,10 +135,10 @@ kernel relative abundance; seed bank longevity, persistence, type, layer count a
 layer thickness; seed shape, morphology, structure, surface structure, curvature, width
 to length ratio, projected perimeter, wing length and width, heteromorphy, mucilage,
 aril color, fructan content, abortion fraction, total seed mass per fruit, release
-height, lift-off velocity, spread rate, seeding frequency, seed year interval, storage
+height, lift-off velocity, spread rate, seed production frequency, seed year interval, storage
 behavior, germination temperature, stimulation, requirement, type and germinability
 group; seedling vigor, establishment rate and temperature tolerance; fruit type, shape,
-pericarp type, dehiscence type, surface type, internal texture, moniliform form,
+pericarp type, dehiscence type, surface type, internal texture, moniliform constriction,
 palatability, pulp color and fruit/seed color and conspicuousness, with a `Seed
 germination` phenological progress concept; and mapped seed area to `Plant organ
 projected area` and seed germination date to `Phenological event date`. The trace
@@ -355,7 +355,7 @@ species attributes.
 | 349 | Seed shape | `BERVO:0002785` Seed shape |  |
 | 350 | Seed morphology type | `BERVO:0002786` Seed morphology type |  |
 | 353 | Seed germination temperature | `BERVO:0002787` Seed germination temperature |  |
-| 359 | Seeding frequency | `BERVO:0002788` Seeding frequency |  |
+| 359 | Seeding frequency | `BERVO:0002788` Seed production frequency |  |
 | 392 | Dispersal unit color | `BERVO:0002773` Diaspore color |  |
 | 413 | Leaf chlorophyll content per leaf area | `BERVO:0002474` Leaf chlorophyll content per unit area |  |
 | 417 | Leaf xanthophyll plus carotene content per leaf area | `BERVO:0002545` Leaf carotenoid content per unit area |  |
@@ -653,7 +653,7 @@ species attributes.
 | 3973 | Photosynthesis: Quantum use efficiency | `BERVO:0002597` Leaf photosynthetic quantum yield |  |
 | 3978 | Photosynthesis: non-photochemical quenching (NPQ) | `BERVO:0002599` Leaf non-photochemical quenching |  |
 | 3981 | Fruit texture inside (fleshy, leathrey, …) | `BERVO:0002825` Fruit internal texture |  |
-| 3984 | Fruit moniliform | `BERVO:0002826` Fruit moniliform form |  |
+| 3984 | Fruit moniliform | `BERVO:0002826` Fruit moniliform |  |
 | 3985 | Fruit pulp color | `BERVO:0002827` Fruit pulp color |  |
 | 3986 | Seed aril color | `BERVO:0002828` Seed aril color |  |
 | 3989 | Wood rays height | `BERVO:0002689` Wood ray height |  |
