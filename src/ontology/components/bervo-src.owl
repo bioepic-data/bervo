@@ -26007,6 +26007,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001523">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002863"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The mass of organic carbon per unit mass of soil, representing the soil carbon stock and fertility. This parameter affects soil structure, water retention, nutrient cycling, and is fundamental for modeling carbon sequestration, decomposition processes, and soil quality in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CORGCI_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>ORG_CARBON</oboInOwl:hasRelatedSynonym>
