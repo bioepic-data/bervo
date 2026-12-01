@@ -769,7 +769,7 @@ species attributes.
 | `BERVO:0002759` Coarse woody debris bark mass fraction | 1151 Coarse woody debris (CWD) stem: bark fraction |
 | `BERVO:0002760` Plant tissue acetal content | 1147 Coarse woody debris (CWD) stem: acetals content per stem CWD |
 | `BERVO:0002761` Plant tissue alkyl content | 1148 Coarse woody debris (CWD) stem: alkyls content per stem CWD |
-| `BERVO:0002762` Plant tissue aromatic compound content | 1150 Coarse woody debris (CWD) stem: aromatic content per stem CWD |
+| `BERVO:0002762` Plant tissue aromatic carbon content | 1150 Coarse woody debris (CWD) stem: aromatic content per stem CWD |
 | `BERVO:0002763` Plant tissue carboxyl content | 1155 Coarse woody debris (CWD) stem: carboxyls content per stem CWD |
 | `BERVO:0002764` Plant tissue N-alkyl content | 1164 Coarse woody debris (CWD) stem: N-alkyl content per stem CWD |
 | `BERVO:0002765` Plant tissue O-alkyl content | 1166 Coarse woody debris (CWD) stem: O-alkyl content per stem CWD |
