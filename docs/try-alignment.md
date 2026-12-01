@@ -777,7 +777,7 @@ species attributes.
 | `BERVO:0002767` Plant tissue labile compound content | 431 Litter labile compound content per litter dry mass |
 | `BERVO:0002768` Root mass decomposition per ground area | 1911 Litter (fine root) decomposition per soil surface area (monthly); 1912 Litter (fine root) decomposition per soil surface area (annual) |
 | `BERVO:0002769` Root mass decomposition per soil volume | 1917 Litter (fine root) decomposition: fine root dry mass decomposed per soil volume and time |
-| `BERVO:0002770` Root length decomposition per ground area | 1919 Litter (fine root) decomposition: fine root length decomposed per ground area during exposition |
+| `BERVO:0002770` Root length decomposed per ground area | 1919 Litter (fine root) decomposition: fine root length decomposed per ground area during exposition |
 | `BERVO:0002771` Nitrogen immobilization in decomposing plant material | 1913 Litter (fine root) decomposition: nitrogen (N) immobilization in decomposing fine roots |
 
 ## Related terms
