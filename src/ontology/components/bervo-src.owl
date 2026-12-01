@@ -37738,6 +37738,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002200">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002852"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Combined amount of nitrate and nitrite dissolved per unit volume of water, as reported where one analysis measures both.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenDissolvedNitrite_NO2_Nitrate_NO3"/>
         <oboInOwl:hasExactSynonym>NOx concentration</oboInOwl:hasExactSynonym>
