@@ -26007,6 +26007,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001523">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002863"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The mass of organic carbon per unit mass of soil, representing the soil carbon stock and fertility. This parameter affects soil structure, water retention, nutrient cycling, and is fundamental for modeling carbon sequestration, decomposition processes, and soil quality in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CORGCI_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>ORG_CARBON</oboInOwl:hasRelatedSynonym>
@@ -29124,6 +29130,7 @@
         <oboInOwl:hasRelatedSynonym>SolutesIonStrenth_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AqueChemDatatype.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Soil-solution counterpart to Water ionic strength (BERVO:0002833).</rdfs:comment>
         <rdfs:label>Solution ion strength</rdfs:label>
         <bervo:BERVO_has_unit>mol.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000162"/>
@@ -34526,6 +34533,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002024">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002162"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Part of the cation exchange capacity of a soil held by exchangeable hydrogen and aluminium ions, commonly extracted with a neutral salt such as potassium chloride.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/acidityExchange"/>
         <oboInOwl:hasExactSynonym>exchangeable acidity</oboInOwl:hasExactSynonym>
@@ -37046,6 +37059,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002163">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002162"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Sum of the exchangeable calcium, magnesium, potassium, and sodium held by a soil, per unit mass of dry soil.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>total exchangeable bases</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>TEB</oboInOwl:hasRelatedSynonym>
@@ -37607,6 +37626,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002193">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002846"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Amount of ferrous iron, Fe(II), dissolved per unit volume of water.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>dissolved Fe(II) concentration</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
@@ -37726,6 +37751,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002200">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002852"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Combined amount of nitrate and nitrite dissolved per unit volume of water, as reported where one analysis measures both.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenDissolvedNitrite_NO2_Nitrate_NO3"/>
         <oboInOwl:hasExactSynonym>NOx concentration</oboInOwl:hasExactSynonym>
@@ -39665,7 +39696,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
         <obo:IAO_0000115>Ability of water to conduct an electric current, which rises with the concentration of dissolved ions.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>COND_WATER</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux FP-Standard base name: COND_WATER. AmeriFlux does not say whether values are compensated to 25 degrees Celsius; compensated values are Specific conductance (BERVO:8000426).</rdfs:comment>
+        <rdfs:comment>AmeriFlux FP-Standard base name: COND_WATER. AmeriFlux does not say whether values are compensated to 25 degrees Celsius; compensated values are Water specific conductance (BERVO:0002832, concept Specific conductance BERVO:8000426).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 3</rdfs:comment>
         <rdfs:label>Water electrical conductivity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000885"/>
@@ -49020,6 +49051,800 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002830 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002830">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Oxidation-reduction potential (Eh) of water relative to the standard hydrogen electrode, indicating the tendency of the aqueous solution to oxidize or reduce redox-active chemical species.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>water Eh</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>water ORP</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>water oxidation-reduction potential</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Water redox potential</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000349"/>
+        <bervo:BERVO_has_unit>mV</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002831 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002831">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total dissolved salt content of water, expressed on the dimensionless Practical Salinity Scale (PSS-78) or as mass of dissolved salts per unit mass of water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Dimensionless on the Practical Salinity Scale (PSS-78, often written PSU); absolute or mass-fraction salinity is expressed in g/kg ([ppth]).</rdfs:comment>
+        <rdfs:label>Water salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002832 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002832">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Electrical conductivity of water normalized to a reference temperature of 25 degrees Celsius so that dissolved-ion measurements taken at different temperatures are directly comparable.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>specific conductivity of water</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Temperature-compensated counterpart to Water electrical conductivity (BERVO:0002313).</rdfs:comment>
+        <rdfs:label>Water specific conductance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000426"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000249"/>
+        <bervo:BERVO_has_unit>uS.cm-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002833 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002833">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Half the sum of the molar concentration of each dissolved ion in water multiplied by the square of its electric charge, quantifying the electrostatic environment governing ion activity coefficients.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>General aqueous counterpart to EcoSIM Solution ion strength (BERVO:0001704).</rdfs:comment>
+        <rdfs:label>Water ionic strength</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001419"/>
+        <bervo:BERVO_has_unit>mol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002834 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002834">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Relative difference between the sum of dissolved cation equivalents and the sum of dissolved anion equivalents in a water sample, computed as (sum of cations minus sum of anions) divided by (sum of cations plus sum of anions) as an electroneutrality check on major-ion water analyses.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>charge balance error</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>electroneutrality error</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>ion balance error</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Keeps the conventional analytical name without a Water prefix; scoped to aqueous major-ion analyses (measured_ins Water).</rdfs:comment>
+        <rdfs:label>Ion charge balance error</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000112"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002835 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002835">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Ratio of the calcium and carbonate ion activity product in water to the solubility product of calcite, indicating undersaturation (&lt;1), equilibrium (=1), or supersaturation (&gt;1) with respect to calcite.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>calcite saturation index</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>omega calcite</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Calcite counterpart to Aragonite saturation state (BERVO:0002112); the base-10 logarithm of this ratio is the calcite saturation index (SI).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Calcite saturation state</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000429"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001397"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002836 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002836">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of calcium dissolved per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/calciumDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved calcium concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000108"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002837 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002837">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of magnesium dissolved per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/magnesiumDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved magnesium concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000207"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002838 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002838">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of sodium dissolved per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/sodiumDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved sodium concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000143"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002839 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002839">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of potassium dissolved per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/potassiumDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved potassium concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000198"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002840 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002840">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of bicarbonate ion (HCO3-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved bicarbonate concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000141"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002841 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002841">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of carbonate ion (CO3 2-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved carbonate concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000098"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002842 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002842">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of dissolved silicon, predominantly present as monomeric silicic acid (H4SiO4), per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/silicaDissolved"/>
+        <oboInOwl:hasRelatedSynonym>dissolved silicon concentration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>ODM2 silicaDissolved is defined as dissolved silica (SiO2), while natural waters carry monomeric silicic acid (H4SiO4); all three bases (Si, SiO2, H4SiO4) are 1:1 molar, so umol.L-1 is identical.</rdfs:comment>
+        <rdfs:label>Dissolved silica concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000896"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002843 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002843">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of fluoride ion (F-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/fluorideDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved fluoride concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001411"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002844 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002844">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of bromide ion (Br-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/bromideDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved bromide concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001412"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002845 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002845">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002846"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Amount of ferric iron, Fe(III), dissolved per unit volume of water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Oxidized counterpart to Dissolved ferrous iron concentration (BERVO:0002193).</rdfs:comment>
+        <rdfs:label>Dissolved ferric iron concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001410"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002846 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002846">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total amount of iron in all dissolved oxidation states and complexes per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/ironDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Total dissolved iron concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000182"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002847 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002847">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of aluminum dissolved per unit volume of filtered water, including free Al3+ and dissolved aluminum-hydroxide, fluoride, and organic complexes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/aluminumDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved aluminum concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000180"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002848 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002848">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002200"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Amount of nitrate ion (NO3-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenDissolvedNitrate_NO3"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Standalone nitrate counterpart to Dissolved nitrate plus nitrite concentration (BERVO:0002200). ODM2 expresses nitrogenDissolvedNitrate_NO3 as nitrogen; a molar unit (umol.L-1) is identical either way.</rdfs:comment>
+        <rdfs:label>Dissolved nitrate concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002849 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002849">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002200"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Amount of nitrite ion (NO2-) dissolved per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenDissolvedNitrite_NO2"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>Standalone nitrite counterpart to Dissolved nitrate plus nitrite concentration (BERVO:0002200). ODM2 expresses nitrogenDissolvedNitrite_NO2 as nitrogen; a molar unit (umol.L-1) is identical either way.</rdfs:comment>
+        <rdfs:label>Dissolved nitrite concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000627"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002850 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002850">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002852"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Mass of nitrogen in dissolved organic compounds per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenDissolvedOrganic"/>
+        <oboInOwl:hasExactSynonym>DON concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved organic nitrogen concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{N}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000100"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002851 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002851">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002853"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Mass of phosphorus in dissolved organic compounds per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/phosphorusDissolvedOrganic"/>
+        <oboInOwl:hasExactSynonym>DOP concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Dissolved organic phosphorus concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{P}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000185"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002852 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002852">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002854"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Total mass of nitrogen in all dissolved inorganic and organic forms per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nitrogenTotalDissolved"/>
+        <oboInOwl:hasExactSynonym>TDN concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Total dissolved nitrogen concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>mg{N}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002853 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002853">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002855"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Total mass of phosphorus in all dissolved inorganic and organic forms per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/phosphorusTotalDissolved"/>
+        <oboInOwl:hasExactSynonym>TDP concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Total dissolved phosphorus concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>mg{P}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002854 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002854">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total mass of nitrogen in all dissolved and particulate forms per unit volume of unfiltered water.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>total nitrogen in water</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>water TN concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Water total nitrogen concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>mg{N}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002855 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002855">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total mass of phosphorus in all dissolved and particulate forms per unit volume of unfiltered water.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>total phosphorus in water</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>water TP concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Water total phosphorus concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>mg{P}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002856 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002856">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000047"/>
+        <obo:IAO_0000115>Isotope delta of sulfur-34 relative to sulfur-32, reported in per mil relative to Vienna Canyon Diablo Troilite (VCDT).</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>d34S</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>delta 34S</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Delta sulfur-34</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001067"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001426"/>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001424"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002857 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002857">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Oxidation-reduction potential (Eh) of soil relative to the standard hydrogen electrode, indicating the redox state governing aerobic respiration, denitrification, iron and manganese reduction, sulfate reduction, and methanogenesis.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil Eh</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>soil ORP</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>soil oxidation-reduction potential</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil redox potential</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000349"/>
+        <bervo:BERVO_has_unit>mV</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002858 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002858">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002163"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Charge-equivalent amount of exchangeable calcium ions held on soil cation-exchange surfaces per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil exchangeable calcium</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>ceq.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000108"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002859 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002859">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002163"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Charge-equivalent amount of exchangeable magnesium ions held on soil cation-exchange surfaces per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil exchangeable magnesium</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>ceq.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000207"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002860 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002860">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002163"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Charge-equivalent amount of exchangeable potassium ions held on soil cation-exchange surfaces per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil exchangeable potassium</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>ceq.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000198"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002861 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002861">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002163"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Charge-equivalent amount of exchangeable sodium ions held on soil cation-exchange surfaces per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil exchangeable sodium</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>ceq.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000143"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002862 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002862">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002024"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Charge-equivalent amount of exchangeable aluminum ions held on soil cation-exchange surfaces per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil exchangeable aluminum</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>ceq.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000180"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002863 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002863">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Total mass of carbon in both organic and inorganic forms per unit mass of dry soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil TC content</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil total carbon content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002864 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002864">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002863"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Mass of carbon present in inorganic forms, predominantly carbonate minerals such as calcite and dolomite, per unit mass of dry soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil SIC content</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Complementary to Soil organic carbon content (BERVO:0001523); distinct from Soil calcium carbonate equivalent (BERVO:0002166), which reports carbonate as CaCO3 mass rather than elemental carbon.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil inorganic carbon content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001414"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002865 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002865">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Total mass of sulfur in all organic and inorganic forms per unit mass of dry soil.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil total sulfur content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>g{S}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000614"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002866 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002866">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0001523"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Mass of organic carbon held in the mineral-associated organic matter fraction per unit mass of dry soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil MAOC content</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Complementary to Soil particulate organic carbon content (BERVO:0002867).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil mineral-associated organic carbon content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001416"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002867 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002867">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0001523"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Mass of organic carbon held in the particulate organic matter fraction per unit mass of dry soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil POC content</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:comment>General soil organic matter physical fraction complementary to Soil mineral-associated organic carbon content (BERVO:0002866); distinct from EcoSIM Soil litter particulate carbon content (BERVO:0001661). ODM2 carbonParticulateOrganic is medium-agnostic/water-column rather than soil-specific, so it is not cross-referenced as an equivalent.</rdfs:comment>
+        <rdfs:label>Soil particulate organic carbon content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000802"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002868 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002868">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of carbon divided by the mass of phosphorus in a soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil C:P mass ratio</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil carbon to phosphorus mass ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000072"/>
+        <bervo:BERVO_has_unit>g{C}.g-1{P}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002869 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002869">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of nitrogen divided by the mass of phosphorus in a soil.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>soil N:P mass ratio</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
+        <rdfs:label>Soil nitrogen to phosphorus mass ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001298"/>
+        <bervo:BERVO_has_unit>g{N}.g-1{P}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
     </Class>
     
 
