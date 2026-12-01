@@ -9724,16 +9724,21 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000562">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>The mass-based concentration of Ribulose-1,5-bisphosphate carboxylase/oxygenase enzyme in leaf tissue expressed as enzyme mass per unit leaf mass. This leaf Rubisco content represents photosynthetic capacity and nitrogen investment in carbon fixation machinery, serving as a key indicator of C3 plant productivity potential.</obo:IAO_0000115>
+        <obo:IAO_0000115>Fraction of total leaf protein carbon that is ribulose-1,5-bisphosphate carboxylase/oxygenase (Rubisco).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>LeafRuBPConc_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>LeafRubisco2Protein_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>leaf rubisco content</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:label>Leaf rubisco content</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), from the EcoSIM source, issue #132</rdfs:comment>
+        <rdfs:comment>EcoSIM renamed LeafRuBPConc_pft to LeafRubisco2Protein_pft and describes it in PlantInfoMod.F90 as &apos;Fraction of total leaf protein as Rubisco [-]&apos;. StomatesMod.F90 multiplies leaf protein carbon (LeafProteinC_node) by this fraction to obtain mesophyll Rubisco carbon (MesophyllRubiscoC). Formerly labelled Leaf rubisco content (issue #132).</rdfs:comment>
+        <rdfs:label>Leaf rubisco protein fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C_rubisco}.g-1{C_protein}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000333"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001431"/>
     </Class>
     
 
@@ -9742,16 +9747,22 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000563">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>The concentration of phosphoenolpyruvate carboxylase enzyme in leaf tissue, representing the primary carbon dioxide fixation enzyme in C4 photosynthetic plants. This leaf phosphoenolpyruvate carboxylase content determines C4 photosynthetic capacity and influences plant productivity responses to environmental factors such as temperature and carbon dioxide concentration.</obo:IAO_0000115>
+        <obo:IAO_0000115>Fraction of total leaf protein carbon that is phosphoenolpyruvate carboxylase (PEPC).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>FracLeafProtinAsPEPCarboxyl_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>LeafPEP2Protein_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>leaf PEP carboxylase protein fraction</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>leaf phosphoenolpyruvate carboxylase content</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:label>Leaf phosphoenolpyruvate carboxylase content</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), from the EcoSIM source, issue #132</rdfs:comment>
+        <rdfs:comment>EcoSIM renamed FracLeafProtinAsPEPCarboxyl_pft to LeafPEP2Protein_pft and describes it in PlantInfoMod.F90 as &apos;Fraction of total leaf protein as PEP carboxylase [-]&apos;. StomatesMod.F90 multiplies leaf protein carbon (LeafProteinC_node) by this fraction to obtain mesophyll PEP carboxylase carbon (MesophyllPEPC). Formerly labelled Leaf phosphoenolpyruvate carboxylase content (issue #132).</rdfs:comment>
+        <rdfs:label>Leaf phosphoenolpyruvate carboxylase protein fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C_PEPC}.g-1{C_protein}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000061"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000333"/>
     </Class>
     
 
@@ -69901,6 +69912,20 @@
         <oboInOwl:hasExactSynonym>titrimetry</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), soil and water geochemistry gap review</rdfs:comment>
         <rdfs:label>Titration</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001431 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001431">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000852"/>
+        <obo:IAO_0000115>Enzyme (EC 4.1.1.39) that catalyzes the carboxylation and oxygenation of ribulose-1,5-bisphosphate, serving as the primary carbon-fixing enzyme of the Calvin cycle in photosynthesis.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>RuBisCO</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>ribulose-1,5-bisphosphate carboxylase/oxygenase</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), issue #132</rdfs:comment>
+        <rdfs:label>Rubisco</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
