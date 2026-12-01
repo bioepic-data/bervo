@@ -120,8 +120,16 @@ capacity, plant net assimilation rate, photoperiodism daylength and type, chloro
 CO2 drawdowns, photosynthesis-to-respiration and construction-cost ratios, photosynthetic
 performance index, photosynthetic apparatus morphology, and twig and stem photosynthetic
 bark, with a `Volatile organic compound` concept; and mapped A/Ci curve gas-exchange
-traits to the existing leaf terms. The trace element and contaminant contents wait on the
-decisions in
+traits to the existing leaf terms. The twenty-fourth closed the plot-and-stand group
+(mapping plot biomass, carbon and nitrogen traits to `Vegetation biomass`, `Plant tissue
+carbon content` and `Plant tissue nitrogen content`) and the non-trace-element litter and
+coarse woody debris traits: dead plant material density and rot type, coarse woody debris
+wood and bark mass fractions, plant-tissue organic carbon functional groups (acetal,
+alkyl, aromatic, carboxyl, N-alkyl and O-alkyl), water-soluble carbon and labile compound
+contents, root mass and length decomposition rates, and nitrogen immobilization in
+decomposing plant material, while mapping litterfall per ground area to `Litterfall rate`
+and litter molybdenum to `Plant tissue molybdenum content`. The trace element and
+contaminant contents wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
 and terms for the gaps listed here.

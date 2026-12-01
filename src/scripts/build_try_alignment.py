@@ -66,7 +66,7 @@ BROADER = [
     (r"nickel \(Ni\) content per [\w\s(),-]*dry mass$", "BERVO:0002465"),
     (r"silicon \(Si\) content per [\w\s(),-]*dry mass$", "BERVO:0002466"),
     (r"boron \(B\) content per [\w\s(),-]*dry mass$", "BERVO:0002467"),
-    (r"molybdenum \(Mo\) content per [\w\s(),-]*dry mass$", "BERVO:0002468"),
+    (r"molybdeni?um \(Mo\) content per [\w\s(),-]*dry mass$", "BERVO:0002468"),  # TRY spells it "molybdenium" once
 ]
 # Compound contents, ruled separately because EXCLUDE keeps them out of the element rules.
 # COMPOUND_EXCLUDE keeps out mixtures ("cellulose and lignin"), contents per unit carbon,
@@ -1158,6 +1158,38 @@ MAPPED = [
     ("broader", "BERVO:0002384", "3364", "Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value."),
     ("broader", "BERVO:0002392", "3365", "Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value."),
     ("broader", "BERVO:0002483", "3367", "Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value."),
+    # Slice 24: Plot and stand + Litter and coarse woody debris
+    ("broader", "BERVO:0001970", "4017", "Aboveground plant material goes in contexts."),
+    ("broader", "BERVO:0001970", "4018", "Aboveground plant material and Wood go in contexts; dominant-species scope is reported alongside the value."),
+    ("broader", "BERVO:0001970", "4019", "Leaf goes in contexts; dominant-species scope is reported alongside the value."),
+    ("broader", "BERVO:0001970", "4020", "Aboveground plant material goes in contexts; non-dominant-species scope is reported alongside the value."),
+    ("broader", "BERVO:0002339", "4021", "Aboveground plant material goes in contexts."),
+    ("broader", "BERVO:0002339", "4022", "Non-dominant-species scope is reported alongside the value."),
+    ("broader", "BERVO:0002340", "4023", "Non-dominant-species scope is reported alongside the value."),
+    ("match", "BERVO:0002343", "768", ""),
+    ("broader", "BERVO:0002756", "871", "Coarse woody debris goes in contexts."),
+    ("broader", "BERVO:0002756", "847", "Coarse woody debris and Branch go in contexts."),
+    ("broader", "BERVO:0002756", "1063", "Coarse woody debris and Root go in contexts."),
+    ("broader", "BERVO:0002756", "2878", "Dead vegetation goes in contexts."),
+    ("broader", "BERVO:0002757", "857", "Coarse woody debris and Branch go in contexts."),
+    ("broader", "BERVO:0002757", "1070", "Coarse woody debris and Root go in contexts."),
+    ("broader", "BERVO:0002757", "1172", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002757", "2879", "Dead vegetation goes in contexts."),
+    ("broader", "BERVO:0002758", "1072", "Root goes in contexts."),
+    ("broader", "BERVO:0002758", "1175", "Stem goes in contexts."),
+    ("broader", "BERVO:0002759", "1151", "Stem goes in contexts."),
+    ("broader", "BERVO:0002760", "1147", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002761", "1148", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002762", "1150", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002763", "1155", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002764", "1164", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002765", "1166", "Coarse woody debris and Stem go in contexts."),
+    ("broader", "BERVO:0002766", "75", "Dead vegetation goes in contexts."),
+    ("broader", "BERVO:0002767", "431", "Dead vegetation goes in contexts."),
+    ("broader", "BERVO:0002768", "1911 1912", "Fine root and Dead vegetation go in contexts."),
+    ("broader", "BERVO:0002769", "1917", "Fine root and Dead vegetation go in contexts."),
+    ("broader", "BERVO:0002770", "1919", "Fine root and Dead vegetation go in contexts."),
+    ("broader", "BERVO:0002771", "1913", "Fine root goes in contexts."),
 ]
 
 # The plant-functional-traits schema slot each TRY trait feeds
