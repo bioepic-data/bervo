@@ -34532,6 +34532,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002024">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002162"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Part of the cation exchange capacity of a soil held by exchangeable hydrogen and aluminium ions, commonly extracted with a neutral salt such as potassium chloride.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/acidityExchange"/>
         <oboInOwl:hasExactSynonym>exchangeable acidity</oboInOwl:hasExactSynonym>
@@ -37052,6 +37058,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002163">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002162"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Sum of the exchangeable calcium, magnesium, potassium, and sodium held by a soil, per unit mass of dry soil.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>total exchangeable bases</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>TEB</oboInOwl:hasRelatedSynonym>
