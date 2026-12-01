@@ -59,7 +59,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 65	Root type, root architecture	Root	gap			
 66	Seed terminal velocity	Seed, fruit and dispersal	match	BERVO:0002427		TRY names it for the seed; what falls is the diaspore.
 67	Stomata index (number of stomata per epidermis cells)	Photosynthesis and gas exchange	related	BERVO:0002469		Stomata per epidermal cell, not per unit area.
-68	Stomata cross-sectional area	Photosynthesis and gas exchange	gap			
+68	Stomata cross-sectional area	Photosynthesis and gas exchange	match	BERVO:0002710		
 69	Litter SLA (leaf area per leaf dry mass, specific leaf area, 1/LMA of leaf litter)	Litter and woody debris	broader	BERVO:0002369		Leaf and Dead vegetation go in contexts.
 70	Litter nitrogen (N) content per litter dry mass	Litter and woody debris	broader	BERVO:0002340		Dead vegetation goes in contexts.
 71	Litter phosphorus (P) content per litter dry mass	Litter and woody debris	broader	BERVO:0002380		Dead vegetation goes in contexts.
@@ -95,7 +95,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 103	Leaf mesophyll thickness	Leaf	match	BERVO:0002551		
 104	Leaf mid vein thickness	Leaf	match	BERVO:0002642		
 105	Leaf mid vein support tissue thickness	Leaf	gap			
-106	Stomata conductance per leaf dry mass	Photosynthesis and gas exchange	gap			
+106	Stomata conductance per leaf dry mass	Photosynthesis and gas exchange	match	BERVO:0002716		
 107	Leaf mesophyll area per leaf area	Leaf	gap			
 108	Leaf mesophyll density (number of mesophyll cells per area)	Leaf	gap			
 109	Leaf area per plant dry mass (leaf area ratio; LAR)	Leaf	match	BERVO:0002484		
@@ -349,10 +349,10 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 424	Fine root lignin carbon (C) content per fine root carbon (C) content	Fine root	broader	BERVO:0002498		Fine root goes in contexts.
 425	Coarse woody debris (CWD): lignin content per CWD dry mass	Litter and woody debris	broader	BERVO:0002485		Coarse woody debris goes in contexts.
 426	Coarse woody debris (CWD): cellulose content per CWD dry mass	Litter and woody debris	broader	BERVO:0002486		Coarse woody debris goes in contexts.
-427	Stomata conductance: leaf water potential at initial reduction	Photosynthesis and gas exchange	gap			
-428	Stomata conductance: leaf water potential at final reduction	Photosynthesis and gas exchange	gap			
-429	Stomata conductance: vapor pressure deficit at initial reduction	Photosynthesis and gas exchange	gap			
-430	Stomata conductance: vapor pressure deficit at final reduction	Photosynthesis and gas exchange	gap			
+427	Stomata conductance: leaf water potential at initial reduction	Photosynthesis and gas exchange	match	BERVO:0002717		
+428	Stomata conductance: leaf water potential at final reduction	Photosynthesis and gas exchange	match	BERVO:0002718		
+429	Stomata conductance: vapor pressure deficit at initial reduction	Photosynthesis and gas exchange	match	BERVO:0002719		
+430	Stomata conductance: vapor pressure deficit at final reduction	Photosynthesis and gas exchange	match	BERVO:0002720		
 431	Litter labile compound content per litter dry mass	Litter and woody debris	gap			
 432	Coarse woody debris (CWD): carbon/nitrogen (C/N) ratio	Litter and woody debris	broader	BERVO:0002055		Coarse woody debris goes in contexts.
 435	Plant carbon (C) allocation to root, stem, leaves	Whole plant	gap			
@@ -392,7 +392,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 478	Plant biomass and allometry: Wood dry mass per plant dry mass	Whole plant	broader	BERVO:0002582		Wood goes in contexts.
 479	Photosynthesis CO2 compensation point	Photosynthesis and gas exchange	related	BERVO:0000542		EcoSIM resolves it by node, not by leaf or plant.
 480	Crown (canopy) ground area fraction covered by projected canopy	Crown and canopy	match	BERVO:0001883		
-481	Stomata conductance model parameter (Ball-Berry, Jarvis, Leuning)	Photosynthesis and gas exchange	gap			
+481	Stomata conductance model parameter (Ball-Berry, Jarvis, Leuning)	Photosynthesis and gas exchange	match	BERVO:0002721		
 486	Photosynthesis electron transport capacity (Jmax) per leaf nitrogen (N) content (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002588		
 487	Photosynthesis carboxylation capacity (Vcmax) per leaf nitrogen (N) content (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002587		
 488	Photosynthesis electron transport capacity (Jmax) temperature dependence (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002591		
@@ -400,9 +400,9 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 490	Leaf area fraction in given age class	Leaf	gap			
 491	Leaf carotenoid content per leaf area	Leaf	match	BERVO:0002545		
 494	Leaf dry mass per ground area	Leaf	broader	BERVO:0001971		Leaf goes in contexts.
-496	Leaf respiration coefficient: growth	Photosynthesis and gas exchange	gap			
+496	Leaf respiration coefficient: growth	Photosynthesis and gas exchange	match	BERVO:0002726		
 498	Leaf mineral content per leaf dry mass	Leaf	gap			
-499	Leaf respiration coefficient: maintenance	Photosynthesis and gas exchange	gap			
+499	Leaf respiration coefficient: maintenance	Photosynthesis and gas exchange	match	BERVO:0002727		
 500	Leaf respiration rate in the dark per leaf nitrogen (N) content	Photosynthesis and gas exchange	broader	BERVO:0002592		Leaf goes in contexts. Respiration in the dark.
 501	Crown (canopy) nitrogen (N) content per ground area	Crown and canopy	broader	BERVO:0002520		Canopy goes in contexts.
 502	Plant biomass and allometry: Leaf nitrogen (N) content per plant	Whole plant	gap			
@@ -543,8 +543,8 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 662	Root sugar content per root dry mass	Root	related	BERVO:0002497		TRY says only sugar, which may include sugars that are not soluble.
 663	Leaf respiration rate in light per dry mass	Photosynthesis and gas exchange	related	BERVO:0002556		Per unit leaf dry mass rather than area.
 664	Leaf respiration rate in light per leaf respiration rate in the dark	Photosynthesis and gas exchange	related	BERVO:0002556		The ratio of respiration in light to respiration in the dark.
-665	Leaf respiration rate in the dark minus respiration in light, mass based	Photosynthesis and gas exchange	gap			
-666	Photosynthesis oxygenation capacity (Farquhar model)	Photosynthesis and gas exchange	gap			
+665	Leaf respiration rate in the dark minus respiration in light, mass based	Photosynthesis and gas exchange	match	BERVO:0002728		
+666	Photosynthesis oxygenation capacity (Farquhar model)	Photosynthesis and gas exchange	match	BERVO:0002735		
 667	Leaf nitrogen (N) content per dry mass (cotyledons)	Leaf	broader	BERVO:0002189		Cotyledon goes in contexts.
 668	Plant nitrogen (N) content per plant dry mass	Whole plant	match	BERVO:0002340		Whole plant; the term covers whole plant material.
 669	Plant biomass and allometry: Root nitrogen (N) content per plant nitrogen (N) content	Whole plant	broader	BERVO:0002583		Root goes in contexts.
@@ -599,9 +599,9 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 729	Leaf mesophyll cell lumen thickness	Leaf	gap			
 731	Leaf anthocyanin content per leaf dry mass	Leaf	match	BERVO:0002548		
 732	Leaf chlorophyll content per leaf nitrogen (N) content	Leaf	related	BERVO:0002475		Per unit leaf nitrogen rather than dry mass.
-733	Stomata guard cell size	Photosynthesis and gas exchange	gap			
+733	Stomata guard cell size	Photosynthesis and gas exchange	match	BERVO:0002711		
 734	Stomata pore length	Photosynthesis and gas exchange	match	BERVO:0002518		
-735	Stomata pore area per leaf surface area (abaxial, adaxial, total)	Photosynthesis and gas exchange	gap			
+735	Stomata pore area per leaf surface area (abaxial, adaxial, total)	Photosynthesis and gas exchange	match	BERVO:0002712		
 738	Leaf veins number of vein orders	Leaf	gap			
 739	Leaf veins number of veins on first order	Leaf	gap			
 740	Leaf vein density	Leaf	match	BERVO:0002480		
@@ -632,11 +632,11 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 777	Leaf petiole fresh mass	Leaf	broader	BERVO:0002625		Petiole goes in contexts.
 778	Leaf petiole dry mass	Leaf	broader	BERVO:0002624		Petiole goes in contexts.
 779	Leaf petiole diameter (width)	Leaf	match	BERVO:0002628		
-780	Stomata area per leaf area	Photosynthesis and gas exchange	gap			
+780	Stomata area per leaf area	Photosynthesis and gas exchange	match	BERVO:0002713		
 781	Stomata distribution to ab- and adaxial leaf surfaces	Photosynthesis and gas exchange	related	BERVO:0002469		How the stomata are divided between the two leaf surfaces.
 782	Leaf volume of chloroplasts	Leaf	gap			
 783	Leaf number of chloroplasts per leaf mesopyll cell	Leaf	gap			
-784	Photosynthesis net assimilation rate per leaf area (NAR)	Photosynthesis and gas exchange	gap			
+784	Photosynthesis net assimilation rate per leaf area (NAR)	Photosynthesis and gas exchange	match	BERVO:0002736		
 785	Root dry mass per root fresh mass (root dry matter content; RDMC)	Root	match	BERVO:0002411		
 788	Species light requirement	Species ecology and distribution	species_attribute			
 789	Leaf vascular bundle volume fraction: xylem	Leaf	gap			
@@ -766,7 +766,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 934	Leaf floating capacity	Leaf	gap			
 935	Leaf herbivore species	Leaf	species_attribute			
 936	Leaf heterophylly	Leaf	gap			
-937	Leaf isoprene emission category	Photosynthesis and gas exchange	gap			
+937	Leaf isoprene emission category	Photosynthesis and gas exchange	match	BERVO:0002732		
 938	Leaf isoprene emission rate per leaf area	Photosynthesis and gas exchange	match	BERVO:0002514		
 939	Leaf isoprene emission rate per leaf dry mass	Photosynthesis and gas exchange	related	BERVO:0002514		Per unit leaf dry mass rather than area.
 940	Leaf length excluding petiole (leaf lamina length)	Leaf	related	BERVO:0002470		The length of the lamina alone, without the petiole.
@@ -791,7 +791,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 962	Litter (leaf) zinc (Zn) content per leaf litter dry mass	Litter and woody debris	broader	BERVO:0002462		Leaf and Dead vegetation go in contexts.
 963	Leaf margin type	Leaf	gap			
 964	Leaf mesophyll conductance	Photosynthesis and gas exchange	match	BERVO:0002560		
-965	Leaf volatile organic carbon (VOC): monoterpene emission category	Photosynthesis and gas exchange	gap			
+965	Leaf volatile organic carbon (VOC): monoterpene emission category	Photosynthesis and gas exchange	match	BERVO:0002733		
 966	Leaf volatile organic carbon (VOC): monoterpene emission rate per leaf area	Photosynthesis and gas exchange	match	BERVO:0002515		
 967	Leaf volatile organic carbon (VOC): monoterpene emission rate per leaf dry mass	Photosynthesis and gas exchange	related	BERVO:0002515		Per unit leaf dry mass rather than area.
 968	Leaf nitrogen (N) fraction in ammonium (NH4+)	Leaf	gap			
@@ -837,8 +837,8 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 1008	Plant vegetative regeneration species offspring size relative to parent	Whole plant	gap			
 1010	Leaf petiole dry mass per petiole fresh mass (leaf petiole dry matter content; LDMC petiole)	Leaf	broader	BERVO:0002528		Petiole goes in contexts.
 1011	Leaf petiole projected area per petiole dry mass (specific leaf area (SLA) of leaf petiole)	Leaf	broader	BERVO:0002627		Petiole goes in contexts.
-1012	Photosynthesis photoperiodism: threshold value	Photosynthesis and gas exchange	gap			
-1013	Photosynthesis photoperiodism: type	Photosynthesis and gas exchange	gap			
+1012	Photosynthesis photoperiodism: threshold value	Photosynthesis and gas exchange	match	BERVO:0002737		
+1013	Photosynthesis photoperiodism: type	Photosynthesis and gas exchange	match	BERVO:0002738		
 1014	Shoot: plant above ground hydraulic conductance	Twig, branch, shoot and bud	related	BERVO:0002614		The conductance of the shoot alone, from the base of the stem to the leaves, rather than from the soil.
 1015	Plant height growth relative to diameter growth	Whole plant	gap			
 1016	Plant height versus plant width relationship	Whole plant	gap			
@@ -1008,7 +1008,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 1188	Stem self-supporting	Stem, wood and bark	gap			
 1189	Stem surface patterning	Stem, wood and bark	gap			
 1190	Stomata length	Photosynthesis and gas exchange	match	BERVO:0002516		
-1191	Stomata surface area	Photosynthesis and gas exchange	gap			
+1191	Stomata surface area	Photosynthesis and gas exchange	match	BERVO:0002714		
 1192	Stomata width	Photosynthesis and gas exchange	match	BERVO:0002517		
 1193	Tiller density: number of tiller per ground area	Stem, wood and bark	broader	BERVO:0001888		Tiller goes in contexts.
 1194	Tillering type	Stem, wood and bark	gap			
@@ -1077,7 +1077,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 1263	Dispersal unit floating capacity	Seed, fruit and dispersal	gap			
 1264	Leaf petiole specific length (petiole length per petiole dry mass)	Leaf	related	BERVO:0002472		Petiole length per unit petiole dry mass.
 1265	Stomata conductance per leaf area: nighttime	Photosynthesis and gas exchange	broader	BERVO:0002392		Nighttime goes in contexts.
-1266	Leaf respiration intercellular CO2 concentration at nighttime	Photosynthesis and gas exchange	gap			
+1266	Leaf respiration intercellular CO2 concentration at nighttime	Photosynthesis and gas exchange	match	BERVO:0002729		
 1267	Leaf transpiration rate at nighttime	Photosynthesis and gas exchange	broader	BERVO:0002483		Nighttime goes in contexts.
 1268	Seed lift-off velocity	Seed, fruit and dispersal	gap			
 1269	Root manganese (Mn) content per root dry mass	Root	broader	BERVO:0002460		Root goes in contexts.
@@ -1689,7 +1689,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 2810	Seed number per unknown unit	Seed, fruit and dispersal	gap			
 2813	Leaf venation type	Leaf	gap			
 2814	Plant biomass and allometry: Crown (canopy) volume per plant	Whole plant	match	BERVO:0002696		
-2815	Leaf volatile organic carbon (VOC): other than monoterpenes emission	Photosynthesis and gas exchange	gap			
+2815	Leaf volatile organic carbon (VOC): other than monoterpenes emission	Photosynthesis and gas exchange	match	BERVO:0002734		
 2816	Species range: Highland or lowland vicariant of a genus	Species ecology and distribution	species_attribute			
 2817	Inflorescence length (height)	Flower and reproduction	gap			
 2818	Leaf presence	Leaf	gap			
@@ -1726,7 +1726,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 2940	Fruit dehiscence type	Seed, fruit and dispersal	gap			
 2941	Fruit surface type	Seed, fruit and dispersal	gap			
 2942	Species important species diagnostic traits	Species ecology and distribution	species_attribute			
-2943	Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax)	Photosynthesis and gas exchange	gap			
+2943	Leaf respiration rate in the dark as fraction of photosynthetic carboxylation capacity (Vcmax)	Photosynthesis and gas exchange	match	BERVO:0002730		
 2944	Seed carbon (C) content per dry mass (or diaspore)	Seed, fruit and dispersal	broader	BERVO:0002339		Seed goes in contexts. TRY allows a value for the whole diaspore instead of the seed alone.
 2945	Seed nitrogen (N) content per dry mass (or diaspore)	Seed, fruit and dispersal	broader	BERVO:0002340		Seed goes in contexts. TRY allows a value for the whole diaspore instead of the seed alone.
 2946	Inflorescene: seed mass per inflorescence	Flower and reproduction	gap			
@@ -1789,7 +1789,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3004	Leaf epidermis area per leaf area	Leaf	gap			
 3005	leaf mesophyll cell area per leaf area	Leaf	gap			
 3006	Leaf intercellular airspace area per leaf area	Leaf	related	BERVO:0002602		An area fraction on a cross-section, rather than a volume fraction.
-3007	Photosynthesis CO2 concentration at chloroplast	Photosynthesis and gas exchange	gap			
+3007	Photosynthesis CO2 concentration at chloroplast	Photosynthesis and gas exchange	match	BERVO:0002739		
 3008	Flower hairy	Flower and reproduction	gap			
 3009	Stem volatile carbon (VOC) content per dry mass	Stem, wood and bark	gap			
 3010	Plant height to plant dry mass ratio	Whole plant	gap			
@@ -1860,7 +1860,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3081	Leaf rhachis dry mass per leaf rhachis fresh mass (leaf rhachis dry matter content; LDMC rachis)	Leaf	broader	BERVO:0002528		Leaf rachis goes in contexts.
 3084	Leaf rhachis area per dry mass (specific leaf area (SLA) of leaf rhachis)	Leaf	broader	BERVO:0002627		Leaf rachis goes in contexts.
 3086	Leaf area per leaf dry mass (specific leaf area, SLA or 1/LMA) petiole, rhachis and midrib excluded	Leaf	match	BERVO:0002369		TRY variants differ in whether the petiole, rhachis and midrib are included.
-3087	Stomata conductance per leaf area at turgor loss point	Photosynthesis and gas exchange	gap			
+3087	Stomata conductance per leaf area at turgor loss point	Photosynthesis and gas exchange	match	BERVO:0002722		
 3088	Leaf water & osmotic potential: soil water potential at leaf turgor loss point	Leaf	gap			
 3089	Leaf water & osmotic potential: soil volumetric water content at leaf turgor loss point	Leaf	gap			
 3090	Plant time until death	Whole plant	related	BERVO:0002613		The time until death of a plant in a study, often under a treatment, rather than its lifespan.
@@ -1899,7 +1899,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3123	Seed germination rate per day (maximum)	Seed, fruit and dispersal	related	BERVO:0002569		The maximum germination rate per day, not the final fraction germinated.
 3124	Shoot: plant aboveground woody biomass per ground area	Twig, branch, shoot and bud	broader	BERVO:0001971		Wood goes in contexts.
 3125	Plant biomass and allometry: Leaf petiole dry mass per plant	Whole plant	gap			
-3126	Photosynthesis drawdown of CO2 concentration from ambient airspace to intercellular airspace	Photosynthesis and gas exchange	gap			
+3126	Photosynthesis drawdown of CO2 concentration from ambient airspace to intercellular airspace	Photosynthesis and gas exchange	match	BERVO:0002740		
 3127	Dispersal kernel measurement (relative abundance at given distance)	Seed, fruit and dispersal	gap			
 3128	Photosynthesis rate per stomatal conductance	Photosynthesis and gas exchange	related	BERVO:0002482		Intrinsic water use efficiency, divided by stomatal conductance rather than transpiration.
 3130	Root number of vessels per cross-section	Root	gap			
@@ -1984,10 +1984,10 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3361	Plant height of lowest flower	Whole plant	gap			
 3362	Photosynthesis: maximum rate of PEPc carboxylation (Vpmax) per leaf area	Photosynthesis and gas exchange	match	BERVO:0002593		
 3363	Stomata density ratio from one side of leaf to other	Photosynthesis and gas exchange	related	BERVO:0002469		The ratio of the densities on the two leaf surfaces, not a density.
-3364	Photosynthesis A/Ci curve: photosynthetic rate per leaf area	Photosynthesis and gas exchange	gap			
-3365	Photosynthesis A/Ci curve: stomata conductance per leaf area	Photosynthesis and gas exchange	gap			
-3366	Photosynthesis A/Ci curve: intercellular CO2 concentration	Photosynthesis and gas exchange	gap			
-3367	Photosynthesis A/Ci curve: transpiration rate per leaf area	Photosynthesis and gas exchange	gap			
+3364	Photosynthesis A/Ci curve: photosynthetic rate per leaf area	Photosynthesis and gas exchange	broader	BERVO:0002384		Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value.
+3365	Photosynthesis A/Ci curve: stomata conductance per leaf area	Photosynthesis and gas exchange	broader	BERVO:0002392		Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value.
+3366	Photosynthesis A/Ci curve: intercellular CO2 concentration	Photosynthesis and gas exchange	match	BERVO:0002741		
+3367	Photosynthesis A/Ci curve: transpiration rate per leaf area	Photosynthesis and gas exchange	broader	BERVO:0002483		Measured along an A/Ci response curve; intercellular CO2 concentration is reported alongside the value.
 3368	Wood (sapwood) carbon (C) content per dry mass	Stem, wood and bark	broader	BERVO:0002339		Sapwood goes in contexts.
 3369	Wood (heartwood) carbon (C) content per heartwood dry mass	Stem, wood and bark	broader	BERVO:0002339		Heartwood goes in contexts.
 3370	Mycorrhiza status and microbial interactions	Root	gap			
@@ -2000,7 +2000,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3377	Leaf cell wall nitrogen (N) content per leaf area	Leaf	gap			
 3378	Leaf fraction of nitrogen (N) in cell wall	Leaf	gap			
 3379	Photosynthesis: intercellular CO2 concentration to ambient CO2 (ci/ca)	Photosynthesis and gas exchange	match	BERVO:0002561		
-3380	Photosynthesis drawdown of CO2 concentration from intercellular airspace to chloroplast	Photosynthesis and gas exchange	gap			
+3380	Photosynthesis drawdown of CO2 concentration from intercellular airspace to chloroplast	Photosynthesis and gas exchange	match	BERVO:0002742		
 3381	Leaf surface area of mesophyll cells per leaf area	Leaf	match	BERVO:0002600		
 3382	Leaf surface area of chloroplasts exposed to intercellular airspace per leaf area	Leaf	match	BERVO:0002601		
 3383	Leaf mesophyll cell wall thickness	Leaf	match	BERVO:0002603		
@@ -2289,14 +2289,14 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3684	Crown (canopy) elevation (bottom height)	Crown and canopy	match	BERVO:0002700		
 3685	Plant multi-stemness	Whole plant	gap			
 3686	Shoot erectness	Twig, branch, shoot and bud	gap			
-3687	Photosynthesis organ	Photosynthesis and gas exchange	gap			
-3688	Photosynthesis: primary photosynthetic apparatus cross section	Photosynthesis and gas exchange	gap			
-3689	Photosynthesis: primary photosynthetic apparatus type	Photosynthesis and gas exchange	gap			
-3690	Photosynthesis: primary photosynthetic apparatus shape	Photosynthesis and gas exchange	gap			
-3691	Photosynthesis: primary photosynthetic apparatus margin	Photosynthesis and gas exchange	gap			
-3692	Photosynthesis: primary photosynthetic apparatus indumentum	Photosynthesis and gas exchange	gap			
-3693	Photosynthesis: primary photosynthetic apparatus adaxial color	Photosynthesis and gas exchange	gap			
-3694	Photosynthesis: primary photosynthetic apparatus abaxial color	Photosynthesis and gas exchange	gap			
+3687	Photosynthesis organ	Photosynthesis and gas exchange	match	BERVO:0002746		
+3688	Photosynthesis: primary photosynthetic apparatus cross section	Photosynthesis and gas exchange	match	BERVO:0002747		
+3689	Photosynthesis: primary photosynthetic apparatus type	Photosynthesis and gas exchange	match	BERVO:0002748		
+3690	Photosynthesis: primary photosynthetic apparatus shape	Photosynthesis and gas exchange	match	BERVO:0002749		
+3691	Photosynthesis: primary photosynthetic apparatus margin	Photosynthesis and gas exchange	match	BERVO:0002750		
+3692	Photosynthesis: primary photosynthetic apparatus indumentum	Photosynthesis and gas exchange	match	BERVO:0002751		
+3693	Photosynthesis: primary photosynthetic apparatus adaxial color	Photosynthesis and gas exchange	match	BERVO:0002752		
+3694	Photosynthesis: primary photosynthetic apparatus abaxial color	Photosynthesis and gas exchange	match	BERVO:0002753		
 3695	Plant part protected by spines	Whole plant	gap			
 3696	Root morphology	Root	gap			
 3697	Plant nutrient minig	Whole plant	gap			
@@ -2326,7 +2326,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3724	Plant biomass and allometry: shoot ash content per plant dry mass	Whole plant	gap			
 3725	Twig total bark thickness	Twig, branch, shoot and bud	broader	BERVO:0002438		Twig goes in contexts.
 3726	Twig inner bark thickness	Twig, branch, shoot and bud	broader	BERVO:0002438		Inner bark and Twig go in contexts.
-3727	Photosynthesis: twig photosynthetic bark	Photosynthesis and gas exchange	gap			
+3727	Photosynthesis: twig photosynthetic bark	Photosynthesis and gas exchange	match	BERVO:0002754		
 3728	Twig inner bark soluble sugar concentration	Twig, branch, shoot and bud	broader	BERVO:0002497		Inner bark and Twig go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
 3729	Twig wood soluble sugar concentration	Twig, branch, shoot and bud	broader	BERVO:0002497		Wood and Twig go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
 3730	Twig inner bark starch concentration	Twig, branch, shoot and bud	broader	BERVO:0002490		Inner bark and Twig go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
@@ -2354,7 +2354,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3752	Coarse root relative inner bark thickness	Root	gap			
 3753	Stem total bark thickness	Stem, wood and bark	match	BERVO:0002438		
 3754	Stem inner bark thickness	Stem, wood and bark	broader	BERVO:0002438		Inner bark goes in contexts.
-3755	Photosynthesis: stem photosynthetic bark	Photosynthesis and gas exchange	gap			
+3755	Photosynthesis: stem photosynthetic bark	Photosynthesis and gas exchange	match	BERVO:0002755		
 3756	Stem inner bark soluble sugar concentration	Stem, wood and bark	broader	BERVO:0002497		Inner bark and Stem go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
 3757	Stem wood soluble sugar concentration	Stem, wood and bark	broader	BERVO:0002497		Wood and Stem go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
 3758	Stem inner bark starch concentration	Stem, wood and bark	broader	BERVO:0002490		Inner bark and Stem go in contexts. TRY gives no basis for the concentration; per unit dry mass, the usual basis for plant tissue, is assumed.
@@ -2405,8 +2405,8 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3803	Photosynthesis: gross photosynthesis per leaf area	Photosynthesis and gas exchange	match	BERVO:0002595		
 3804	Photosynthesis: gross photosynthesis per leaf dry mass	Photosynthesis and gas exchange	match	BERVO:0002596		
 3805	Photosynthesis: light saturation point	Photosynthesis and gas exchange	match	BERVO:0002555		
-3806	Photosynthesis per leaf respiration	Photosynthesis and gas exchange	gap			
-3807	Photosynthesis per leaf construction cost	Photosynthesis and gas exchange	gap			
+3806	Photosynthesis per leaf respiration	Photosynthesis and gas exchange	match	BERVO:0002743		
+3807	Photosynthesis per leaf construction cost	Photosynthesis and gas exchange	match	BERVO:0002744		
 3808	Twig leaf area (leaf area per twig)	Twig, branch, shoot and bud	gap			
 3809	Leaf: number of leaves per fascicle	Leaf	gap			
 3810	Seed wing length	Seed, fruit and dispersal	gap			
@@ -2439,7 +2439,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3838	Leaf malondialdehyd content per dry mass	Leaf	gap			
 3839	Leaf alpha tocopherol content per dry mass	Leaf	gap			
 3840	Leaf alpha tocopherol content per area	Leaf	gap			
-3841	Plant respiration (whole plant)	Photosynthesis and gas exchange	gap			
+3841	Plant respiration (whole plant)	Photosynthesis and gas exchange	match	BERVO:0002731		
 3842	Plant growth temperature range	Whole plant	gap			
 3843	Stem relative outer bark thickness (outer bark thickness / radius)	Stem, wood and bark	broader	BERVO:0002529		Outer bark and Stem go in contexts.
 3844	Branch inner bark thickness	Twig, branch, shoot and bud	broader	BERVO:0002438		Inner bark and Branch go in contexts.
@@ -2476,11 +2476,11 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3875	Wood background imperforate tracheary element type	Stem, wood and bark	gap			
 3876	Xylem vasicentric tracheid presence/absence	Stem, wood and bark	gap			
 3877	Stem specific density (SSD, stem dry mass per stem fresh volume) or wood density: branch	Stem, wood and bark	broader	BERVO:0002371		Branch goes in contexts.
-3878	Photosynthesis performance index	Photosynthesis and gas exchange	gap			
+3878	Photosynthesis performance index	Photosynthesis and gas exchange	match	BERVO:0002745		
 3879	Plant size: patch length	Whole plant	gap			
 3880	Plant size: patch width	Whole plant	gap			
 3881	Inflorescence: number of fruits per inflorescence	Flower and reproduction	match	BERVO:0002581		
-3882	Stomata conductance: potential stomatal conductance index (PCI)	Photosynthesis and gas exchange	gap			
+3882	Stomata conductance: potential stomatal conductance index (PCI)	Photosynthesis and gas exchange	match	BERVO:0002723		
 3883	Leaf fresh mass change due to rehydration	Leaf	gap			
 3884	Inflorescence: number of umbels	Flower and reproduction	gap			
 3885	Species habitat characterization: climate preference: presence in Koeppen-Geiger Climate Zone	Species ecology and distribution	species_attribute			
@@ -2510,7 +2510,7 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 3918	Stem sapwood cross-section: perimeter of vessels in contact with rays	Stem, wood and bark	gap			
 3919	Primary vs secondary growth	Whole plant	gap			
 3920	Species conduit types: torus present / absent	Whole plant	gap			
-3921	Stomatal closure type: R / P	Photosynthesis and gas exchange	gap			
+3921	Stomatal closure type: R / P	Photosynthesis and gas exchange	match	BERVO:0002724		
 3922	Trap nitrogen (N) content per trap dry mass	Leaf	broader	BERVO:0002340		Carnivorous plant trap goes in contexts.
 3923	Trap carbon (C) content per trap dry mass	Leaf	broader	BERVO:0002339		Carnivorous plant trap goes in contexts.
 3924	Trap phosphorus (P) content per trap dry mass	Leaf	broader	BERVO:0002380		Carnivorous plant trap goes in contexts.
@@ -2614,10 +2614,10 @@ trait_id	trait_name	group	status	bervo_id	pft_slot	note
 4035	Leaf temperature predawn	Leaf	gap			
 4036	Leaf vapor pressure deficit predawn	Leaf	gap			
 4037	Stomata conductance per leaf area: midday	Photosynthesis and gas exchange	broader	BERVO:0002392		Midday goes in contexts.
-4038	Stomata conductance per leaf area: predawn to midday ratio	Photosynthesis and gas exchange	gap			
+4038	Stomata conductance per leaf area: predawn to midday ratio	Photosynthesis and gas exchange	match	BERVO:0002725		
 4039	Leaf ratio of intercellular to ambient CO2 concentration (CiCa) midday	Leaf	broader	BERVO:0002561		Midday goes in contexts.
 4040	Leaf vapor pressure deficit midday	Leaf	gap			
-4041	Stomata size: area per stomata	Photosynthesis and gas exchange	gap			
+4041	Stomata size: area per stomata	Photosynthesis and gas exchange	match	BERVO:0002715		
 4042	Species phylogeny: number of species per genera	Species genetics and phylogeny	species_attribute			
 4043	Species genom size: 2n	Species genetics and phylogeny	gap			
 4044	Species genom size: PL	Species genetics and phylogeny	gap			
