@@ -37607,6 +37607,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002193">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0002846"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Amount of ferrous iron, Fe(II), dissolved per unit volume of water.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>dissolved Fe(II) concentration</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
