@@ -436,14 +436,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000011">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
-        <obo:IAO_0000115>EcoSIM output: The instantaneous rate of methane release from anaerobic microbial decomposition of organic matter resolved by soil depth layers. This flux represents anaerobic decomposition processes in waterlogged or oxygen-limited soils and is critical for quantifying methane emissions from wetlands and other anaerobic environments.</obo:IAO_0000115>
+        <obo:IAO_0000115>Vertically resolved net microbial methane-carbon flux across surface litter and soil depth layers, representing the balance of methanotrophic methane uptake and methanogenic methane production from anaerobic decomposition of organic matter. Positive values represent net microbial methane uptake and negative values represent net methane production or release.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>ECO_HR_CH4_vr</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), from the EcoSIM source, issue #155</rdfs:comment>
+        <rdfs:comment>EcoSIM declares ECO_HR_CH4_vr in EcosimBGCFluxType.F90 (with stale comment &quot;[gC d-2]&quot;), resets it each hour in Hour1Mod.F90, and assigns it directly from trcs_RMicbUptake_vr(idg_CH4,...) in RedistMod.F90 (lines 599, 1024) with no sign flip before summing into ECO_HR_CH4_col and Eco_HR_CumYr_col (lines 264-265; HistRegisterColumn.F90 uses gC/m2/hr). Label kept to match EcoSIM&apos;s ECO_HR_* naming family (issue #155).</rdfs:comment>
         <rdfs:comment>EcosimBGCFluxType.txt</rdfs:comment>
         <rdfs:label>Heterotrophic respiration as methane</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>g{C}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000778"/>
@@ -16164,12 +16167,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000919">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The biochemical processes by which soil microorganisms convert gaseous compounds from one form to another through metabolic activities. This includes processes such as methanogenesis, methanotrophy, nitrification, and denitrification where microbes transform gases like methane, carbon dioxide, nitrous oxide, and oxygen, which are fundamental to biogeochemical cycling and influence greenhouse gas emissions from soils.</obo:IAO_0000115>
+        <obo:IAO_0000115>Rate of net microbial uptake of a gaseous tracer species (such as carbon dioxide, methane, hydrogen, oxygen, dinitrogen, or nitrous oxide) per soil or surface litter layer per grid cell. Positive values represent net microbial uptake (a sink from the soil or litter gas pool) and negative values represent net microbial production or release.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Microbial gases transformation</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>trcs_RMicbUptake_vr</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), from the EcoSIM source, issue #155</rdfs:comment>
+        <rdfs:comment>EcoSIM declares trcs_RMicbUptake_vr as &quot;microbial gases transformation, [g d-2 h-1]&quot;, populates it with net microbial gas uptake in MicBGCAPI.F90 (lines 556-562), and treats positive values as sinks and negative values as sources in InitNoSaltTransportMod.F90 (lines 190-195, 376-382). Formerly labelled Microbial gases transformation (issue #155).</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
-        <rdfs:label>Microbial gases transformation</rdfs:label>
+        <rdfs:label>Net microbial gas uptake</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
         <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000086"/>
@@ -16181,13 +16187,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000920">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>The cumulative rate of all microbial processes that convert gaseous compounds in soil systems. This encompasses the integrated activity of all microorganisms involved in gas cycling, including methanogenic archaea, methanotrophic bacteria, nitrifying bacteria, and denitrifying microbes, providing a comprehensive measure of microbial contribution to atmospheric gas exchange and biogeochemical cycling in terrestrial ecosystems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Column-total rate of net microbial uptake of a gaseous tracer species (such as carbon dioxide, methane, hydrogen, oxygen, dinitrogen, or nitrous oxide) summed across the surface litter and all soil layers of a grid cell. Positive values represent net microbial uptake (a sink from the soil and litter gas pools) and negative values represent net microbial production or release.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total microbial gases transformation</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>trcs_RMicbUptake_col</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 01 2026), from the EcoSIM source, issue #155</rdfs:comment>
+        <rdfs:comment>EcoSIM declares trcs_RMicbUptake_col as &quot;total microbial gases transformation, [g d-2 h-1]&quot;, resets it each hour in Hour1Mod.F90, and sums trcs_RMicbUptake_vr across surface litter and soil layers in RedistMod.F90 (lines 399-401, 1013-1015). Formerly labelled Total microbial gases transformation (issue #155).</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
-        <rdfs:label>Total microbial gases transformation</rdfs:label>
+        <rdfs:label>Total net microbial gas uptake</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
         <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000086"/>
