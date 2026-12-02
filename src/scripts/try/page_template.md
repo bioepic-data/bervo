@@ -142,7 +142,27 @@ pericarp type, dehiscence type, surface type, internal texture, fruit moniliform
 palatability, pulp color and fruit/seed color and conspicuousness (with species-level
 traits under `Plant trait variable` and stand/soil-profile variables under `Ecology
 variable`), with a `Seed germination` phenological progress concept; and mapped seed
-germination date to `Phenological event date`. The trace element and contaminant contents
+germination date to `Phenological event date`. The twenty-sixth closed both the flower
+and reproduction group and the moss and fern group: pollination syndrome and efficiency,
+floral mating and sexual systems, heterostyly, self-incompatibility, dichogamy, floral
+reward, nectar volume, availability and sugar concentration, flower color, calyx, corolla
+and stipe color, UV reflectance, conspicuousness, symmetry, morphology, pubescence,
+presence, heteromorphy, size, floral depth, inclination angle, corolla, petal, style,
+stamen, stipe and nectar-tube dimensions and counts, style and stamen positions, flowering
+requirement and lag time, inflorescence type, position, open-flower fraction, seed mass,
+flower- and bulblet-bearing lengths, umbel, branch, bract and rachilla counts, bracteole
+scar distance, fruit number per flower, pollen heteromorphy and cone serotiny, while
+mapping flower, inflorescence, cone, peduncle, rachilla, bract, inflorescence rachis and
+moss shoot lengths, diameters and dry masses onto `Plant organ length`, `Plant organ
+diameter` and `Plant organ dry mass` with the organ in contexts; and moss and fern spore
+length, width, volume, mass and ornamentation, bryophyte stem growth direction, life form,
+life strategy, protonema persistence, hyaline hairpoint presence, vegetation cover
+dominance potential, gametangia arrangement, seta length, capsule position and peristome
+presence, fruiting frequency and season, and vegetative regeneration (mapping moss
+morphological growth form to `Plant growth form`), with `Nectar`, `Petal`, `Corolla`,
+`Calyx`, `Stamen`, `Floral style`, `Stigma`, `Peduncle`, `Rachilla`, `Inflorescence
+rachis`, `Bract`, `Spore`, `Gametophyte`, `Seta`, `Sporophyte capsule` and `Protonema`
+concepts. The trace element and contaminant contents
 wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
