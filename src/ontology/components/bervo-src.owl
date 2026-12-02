@@ -29171,7 +29171,7 @@
         <oboInOwl:hasRelatedSynonym>trcx_solml_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AqueChemDatatype.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM holds each exchangeable ion as an amount of the ion, dividing a divalent cation&apos;s share of the exchange capacity by 2 and a trivalent one&apos;s by 3, so the unit is mol. The cation and anion exchange capacity entries of the same array (XCEC, XAEC) are the exception: they are moles of charge.</rdfs:comment>
+        <rdfs:comment>EcoSIM holds each exchangeable ion as an amount of the ion, dividing a divalent cation&apos;s share of the exchange capacity by 2 and a trivalent one&apos;s by 3, so the unit is mol. The cation and anion exchange capacity entries of the same array (XCEC, XAEC) are the exception: they are moles of charge. Rate counterpart is Exchangeable tracer transformation rate (BERVO:0001732, trcx_TRSoilChem_vr).</rdfs:comment>
         <rdfs:label>Exchangeable tracers</rdfs:label>
         <bervo:BERVO_has_unit>mol/{grid}</bervo:BERVO_has_unit>
     </Class>
@@ -29712,16 +29712,25 @@
     <!-- https://w3id.org/bervo/BERVO_0001732 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001732">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000031"/>
-        <obo:IAO_0000115>Total adsorbed OH- transformation non-band refers to the overall quantity of hydroxide ions (OH-) that undergo transformation through adsorption (attachment to the surface) in a non-band region in a given Earth system. This parameter represents the cumulative amount of OH- transformations occurring outside specific band regions, such as oceanic areas with specific temperature, salinity, or other physical characteristics. It is a measure of the chemical reactions and exchanges involving OH- that take place within the Earth system, which can have implications for various biogeochemical processes.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="https://w3id.org/bervo/BERVO_involves_chemicals"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar rate of geochemical transformation of chemical species adsorbed on soil exchange sites within a soil layer of a grid cell, covering exchangeable ions and surface complexes (including ammonium, surface hydroxyl groups, and sorbed phosphates) across both band and non-band soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total adsorbed hydroxide transformation non-band</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>trcx_TRSoilChem_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AqueChemDatatype.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:label>Total adsorbed hydroxide transformation non-band</rdfs:label>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), from the EcoSIM source, issue #154</rdfs:comment>
+        <rdfs:comment>EcoSIM variable trcx_TRSoilChem_vr is populated index by index in GeochemAPI.F90 from the geochemical solver for all adsorbed (exchangeable) species in both band and non-band soil (idx_NH4/idx_NH4B, idx_OH/idx_OHB, idx_OHp/idx_OHpB, idx_OHe/idx_OHeB, idx_HPO4/idx_HPO4B, idx_H2PO4/idx_H2PO4B). Rate counterpart to Exchangeable tracers (BERVO:0001701, trcx_solml_vr). Formerly labelled Total adsorbed hydroxide transformation non-band (issue #154).</rdfs:comment>
+        <rdfs:label>Exchangeable tracer transformation rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000786"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>mol.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
     </Class>
     
 
