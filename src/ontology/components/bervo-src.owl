@@ -32749,10 +32749,13 @@
     <!-- https://w3id.org/bervo/BERVO_0001909 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001909">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of rain that falls on a horizontal surface per unit time, the intensity of rainfall.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0410/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/rainfallRate"/>
         <oboInOwl:hasRelatedSynonym>rainfall intensity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>rainfall_rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Rainfall rate&quot;: A measure of the intensity of rainfall, calculated as the depth of water to fall over a given time period if the intensity were to remain constant over that time interval (in/hr, mm/hr, etc)</rdfs:comment>
         <rdfs:label>Rainfall rate</rdfs:label>
@@ -51548,7 +51551,7 @@
         <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
     </Class>
     
 
@@ -51567,7 +51570,7 @@
         <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
     </Class>
     
 
@@ -51758,7 +51761,7 @@
         <rdfs:comment>CF standard name: lwe_precipitation_rate. Distinct from Precipitation mass flux (BERVO:0002964, kg.m-2.s-1) and Rainfall rate (BERVO:0001909, liquid rain only).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Liquid water equivalent precipitation rate</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -51819,7 +51822,7 @@
         <rdfs:comment>CF standard name: lwe_snowfall_rate.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Snowfall rate</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
