@@ -29964,7 +29964,7 @@
         <oboInOwl:hasRelatedSynonym>THETW_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>volume_fraction_of_condensed_water_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM THETW_vr is a volume fraction of bulk soil. The ATS-EcoSIM coupling currently writes ATS saturation_liquid, a fraction of pore volume, into it; see Soil liquid water saturation. ODM2 variable name concept &quot;Volumetric water content&quot;: Volume of liquid water relative to bulk volume. Used for example to quantify soil moisture. AmeriFlux FP-Standard base name: SWC. AmeriFlux reports it in percent. BADM reports this quantity under a stated condition as SOIL_TEX_WILT, SOIL_TEX_FIELD_CAP and SOIL_TEX_SAT, which are this term with Wilting point, Field capacity or Saturation in contexts, and as PFCURVE_SWC, a point on a water retention curve paired with PFCURVE_MP on Soil water potential. These codes are not synonyms because each is the quantity under a condition.</rdfs:comment>
+        <rdfs:comment>EcoSIM THETW_vr is a volume fraction of bulk soil. The ATS-EcoSIM coupling currently writes ATS saturation_liquid, a fraction of pore volume, into it; see Soil liquid water saturation. ODM2 variable name concept &quot;Volumetric water content&quot;: Volume of liquid water relative to bulk volume. Used for example to quantify soil moisture. AmeriFlux FP-Standard base name: SWC. AmeriFlux reports it in percent. BADM reports this quantity under a stated condition as SOIL_TEX_WILT, SOIL_TEX_FIELD_CAP and SOIL_TEX_SAT, which are this term with Wilting point, Field capacity or Saturation in contexts, and as PFCURVE_SWC, a point on a water retention curve paired with PFCURVE_MP on Soil water potential. These codes are not synonyms because each is the quantity under a condition. CF condensed_water (NVS.P07:CFSNA042/) means liquid and ice whereas EcoSIM THETW_vr, ODM2 volumetric water content, and AmeriFlux SWC are liquid-only, so the P07 mapping is a close match rather than exact; the ice component is Volumetric ice content (BERVO:0001744).</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Volumetric water content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -29978,7 +29978,6 @@
     <!-- https://w3id.org/bervo/BERVO_0001744 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001744">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The volume of ice present in soil expressed as a fraction of the total soil volume, representing the frozen water component that occupies pore spaces in cold climate soils. This parameter is crucial for understanding freeze-thaw processes, soil thermal dynamics, and hydrological changes in seasonally frozen soils and permafrost regions where ice content affects soil structure, water movement, and biogeochemical processes.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0068/"/>
