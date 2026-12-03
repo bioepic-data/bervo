@@ -23176,15 +23176,17 @@
     <!-- https://w3id.org/bervo/BERVO_0001342 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001342">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>The total amount of water falling as rain, snow, or other forms of precipitation during a 24-hour period. This parameter is essential for hydrological modeling, soil moisture calculations, and determining water availability for plant growth and ecosystem processes.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RAIN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Daily precipitation</rdfs:label>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000282"/>
         <bervo:BERVO_has_unit>mm.d-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -23266,9 +23268,10 @@
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Hourly precipitation</rdfs:label>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000283"/>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -24438,7 +24441,7 @@
         <obo:IAO_0000115>The liquid water precipitation that falls from clouds when water droplets reach sufficient size to overcome air resistance. This parameter represents the primary source of freshwater input to terrestrial ecosystems and is fundamental for hydrological modeling, soil moisture dynamics, and plant water availability assessments.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RainFalPrec_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-precipitation_rain</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-precipitation_rain [m s-1], a depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM RainFalPrec_col as a volume per grid cell per hour.</rdfs:comment>
+        <rdfs:comment>ATS: surface-precipitation_rain [m s-1], a depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM RainFalPrec_col as a volume per grid cell per hour. Distinct from Rainfall rate (BERVO:0001909), the per-area liquid rainfall depth rate (CF rainfall_rate); this term is the EcoSIM/ATS model forcing carrying both grid-cell volume rate (m3.h-1/{grid}) and m.s-1.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>This is a measurement, not a concept</rdfs:comment>
