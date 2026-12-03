@@ -23331,8 +23331,10 @@
         <oboInOwl:hasRelatedSynonym>PBOT_hrly</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM hourly forcing form of Surface air pressure (BERVO:0002946).</rdfs:comment>
         <rdfs:label>Hourly surface atmospheric pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000283"/>
         <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
@@ -51532,7 +51534,7 @@
         <obo:IAO_0000115>Perceived ambient temperature accounting for the combined effects of air temperature, humidity, and optionally wind or solar radiation on human thermal comfort.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3BE43498/"/>
         <oboInOwl:hasRelatedSynonym>apparent_air_temperature</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: apparent_air_temperature. Related to thermal-comfort indices such as Heat index (BERVO:0001921), Wind chill (BERVO:0001926), Temperature-humidity-wind index (BERVO:0001923), and Temperature-humidity-sun-wind index (BERVO:0001922).</rdfs:comment>
+        <rdfs:comment>CF standard name: apparent_air_temperature. Related to thermal-comfort indices such as Heat index (BERVO:0001921), Wind chill (BERVO:0001926), Temperature-humidity-wind index (BERVO:0001923), and Temperature-humidity-sun-wind index (BERVO:0001922). Note that CF apparent_air_temperature is defined piecewise (wind chill at or below 283.15 K, heat index above 299.817 K, air temperature in between, excluding solar radiation) and is thus narrower than this general term.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Apparent air temperature</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
@@ -51609,7 +51611,7 @@
         <obo:IAO_0000115>Aerodynamic roughness length scale characterizing the surface&apos;s resistance to turbulent exchange with the overlying atmosphere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0245/"/>
         <oboInOwl:hasRelatedSynonym>surface_roughness_length</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_roughness_length. Related EcoSIM surface-specific roughness terms are Initial soil surface roughness height (BERVO:0000671), Canopy surface roughness height (BERVO:0000673), Canopy roughness height (BERVO:0000714), and Snowpack surface roughness (BERVO:0001314).</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_roughness_length. Related EcoSIM surface-specific roughness terms are Initial soil surface roughness height (BERVO:0000671), Canopy surface roughness height (BERVO:0000673), Canopy roughness height (BERVO:0000714), and Snowpack surface roughness (BERVO:0001314). Excludes Soil surface roughness height for calculating runoff velocity (BERVO:0000674), which is hydraulic roughness rather than aerodynamic z0.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Surface roughness length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
