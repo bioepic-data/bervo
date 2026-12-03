@@ -559,8 +559,8 @@ species attributes.
 | 2934 | Inflorescence type | `BERVO:0002889` Inflorescence type |  |
 | 2935 | Flower symmetry type (flower shape) | `BERVO:0002890` Flower symmetry type |  |
 | 2936 | Flower corolla type | `BERVO:0002891` Flower corolla type |  |
-| 2937 | Flower petal number | `BERVO:0002892` Flower petal count |  |
-| 2938 | Flower stamen number | `BERVO:0002893` Flower stamen count |  |
+| 2937 | Flower petal number | `BERVO:0002892` Petal number per flower |  |
+| 2938 | Flower stamen number | `BERVO:0002893` Stamen number per flower |  |
 | 2939 | Fruit pericarp type | `BERVO:0002807` Fruit pericarp type |  |
 | 2940 | Fruit dehiscence type | `BERVO:0002808` Fruit dehiscence type |  |
 | 2941 | Fruit surface type | `BERVO:0002809` Fruit surface type |  |
@@ -719,7 +719,7 @@ species attributes.
 | 3821 | Flower nectar availablity | `BERVO:0002913` Flower nectar availability |  |
 | 3822 | Flower morphology type | `BERVO:0002914` Flower morphology type |  |
 | 3823 | Flower petal size: radius | `BERVO:0002915` Flower petal radius |  |
-| 3824 | Flower number of stigma | `BERVO:0002916` Flower stigma count |  |
+| 3824 | Flower number of stigma | `BERVO:0002916` Stigma number per flower |  |
 | 3828 | Leaf cuticle thickness | `BERVO:0002550` Leaf cuticle thickness |  |
 | 3829 | Leaf lamina dry mass to petiole dry mass ratio | `BERVO:0002629` Leaf lamina to petiole dry mass ratio |  |
 | 3832 | Seed surface structure | `BERVO:0002820` Seed surface structure |  |
@@ -735,7 +735,7 @@ species attributes.
 | 3878 | Photosynthesis performance index | `BERVO:0002745` Leaf photosynthetic performance index |  |
 | 3881 | Inflorescence: number of fruits per inflorescence | `BERVO:0002581` Fruit number per infructescence |  |
 | 3882 | Stomata conductance: potential stomatal conductance index (PCI) | `BERVO:0002723` Potential stomatal conductance index |  |
-| 3884 | Inflorescence: number of umbels | `BERVO:0002920` Umbel count per inflorescence |  |
+| 3884 | Inflorescence: number of umbels | `BERVO:0002920` Umbel number per inflorescence |  |
 | 3887 | Leaf complexity (leaf perimeter per square root of area) | `BERVO:0002636` Leaf dissection index |  |
 | 3888 | Leaf number of teeth per leaf area | `BERVO:0002638` Leaf tooth number per unit area |  |
 | 3889 | Leaf number of teeth per leaf perimeter | `BERVO:0002639` Leaf tooth number per unit perimeter |  |
@@ -766,10 +766,10 @@ species attributes.
 | 4029 | Leaf vein length per leaf area | `BERVO:0002480` Leaf vein density |  |
 | 4038 | Stomata conductance per leaf area: predawn to midday ratio | `BERVO:0002725` Predawn to midday leaf stomatal conductance ratio |  |
 | 4041 | Stomata size: area per stomata | `BERVO:0002715` Stomatal area per stoma |  |
-| 4058 | Reproductive organ inflorescence branch count | `BERVO:0002923` Inflorescence branch count |  |
+| 4058 | Reproductive organ inflorescence branch count | `BERVO:0002923` Branch number per inflorescence |  |
 | 4059 | Reproductive organ distance scar bracteole | `BERVO:0002924` Inflorescence bracteole scar distance |  |
-| 4060 | Reproductive organ bracts number | `BERVO:0002925` Inflorescence bract count |  |
-| 4066 | Reproductive organ rachilla count | `BERVO:0002926` Inflorescence rachilla count |  |
+| 4060 | Reproductive organ bracts number | `BERVO:0002925` Bract number per inflorescence |  |
+| 4066 | Reproductive organ rachilla count | `BERVO:0002926` Rachilla number per inflorescence |  |
 | 4076 | Fruit fresh mass | `BERVO:0002435` Fruit fresh mass |  |
 | 4079 | Bark volume relative to wood volume | `BERVO:0002655` Bark to wood volume ratio |  |
 | 4082 | Seed persistence | `BERVO:0002775` Seed bank persistence |  |
@@ -951,7 +951,7 @@ species attributes.
 | `BERVO:0002769` Root mass decomposition per soil volume | 1917 Litter (fine root) decomposition: fine root dry mass decomposed per soil volume and time |
 | `BERVO:0002770` Root length decomposed per ground area | 1919 Litter (fine root) decomposition: fine root length decomposed per ground area during exposition |
 | `BERVO:0002771` Nitrogen immobilization in decomposing plant material | 1913 Litter (fine root) decomposition: nitrogen (N) immobilization in decomposing fine roots |
-| `BERVO:0002926` Inflorescence rachilla count | 4052 Reproductive organ pistillate flower rachilla count; 4073 Reproductive organ staminate rachilla count |
+| `BERVO:0002926` Rachilla number per inflorescence | 4052 Reproductive organ pistillate flower rachilla count; 4073 Reproductive organ staminate rachilla count |
 
 ## Related terms
 
