@@ -23259,6 +23259,7 @@
     <!-- https://w3id.org/bervo/BERVO_0001347 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001347">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>The precipitation rate measured at hourly intervals, providing detailed temporal resolution of water input to ecosystems. This parameter enables modeling of precipitation intensity effects, storm events, and sub-daily hydrological processes in terrestrial and aquatic systems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RAINH</oboInOwl:hasRelatedSynonym>
@@ -23824,9 +23825,12 @@
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Sky longwave radiation</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>MJ.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>MJ.m-2.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
     </Class>
     
 
@@ -32762,7 +32766,7 @@
         <rdfs:label>Rainfall rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
     </Class>
     
 
