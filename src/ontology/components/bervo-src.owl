@@ -33447,7 +33447,7 @@
         <oboInOwl:hasRelatedSynonym>evaporation rate</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>lwe_water_evaporation_rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Evaporation&quot;: Evaporation Mass-flux counterpart is Surface water evaporation mass flux (BERVO:0002985, NVS.P07:97T4F10I/).</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Evaporation&quot;: Evaporation. Mass-flux counterpart is Surface water evaporation mass flux (BERVO:0002985, NVS.P07:97T4F10I/).</rdfs:comment>
         <rdfs:label>Evaporation flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
@@ -33507,7 +33507,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/transpiration"/>
         <oboInOwl:hasRelatedSynonym>transpiration rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Transpiration&quot;: Transpiration Mass-flux counterpart is Transpiration mass flux (BERVO:0002989, NVS.P07:CFSN0095/).</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Transpiration&quot;: Transpiration. Mass-flux counterpart is Transpiration mass flux (BERVO:0002989, NVS.P07:CFSN0095/).</rdfs:comment>
         <rdfs:label>Transpiration flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
@@ -52209,7 +52209,8 @@
         <rdfs:comment>CF standard name: surface_water_evaporation_flux. Depth-rate counterpart is Evaporation flux (BERVO:0001946, mm.h-1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Surface water evaporation mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
@@ -52229,7 +52230,8 @@
         <rdfs:comment>CF standard name: water_evaporation_flux_from_soil. Distinct from EcoSIM Bare ground evaporation (BERVO:0001875, m3{H2O}.h-1/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Soil evaporation mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52249,7 +52251,8 @@
         <rdfs:comment>CF standard name: water_evaporation_flux_from_canopy.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Canopy evaporation mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
@@ -52268,7 +52271,9 @@
         <rdfs:comment>CF standard name: water_evapotranspiration_flux. Depth-rate counterpart is Evapotranspiration flux (BERVO:0001947, mm.h-1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Evapotranspiration mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
@@ -52287,7 +52292,8 @@
         <rdfs:comment>CF standard name: transpiration_flux. Depth-rate counterpart is Transpiration flux (BERVO:0001949, mm.h-1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Transpiration mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
@@ -52306,7 +52312,9 @@
         <rdfs:comment>CF standard name: water_potential_evaporation_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Potential evaporation mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
@@ -52325,7 +52333,7 @@
         <rdfs:comment>CF standard name: runoff_flux. In CF, unqualified runoff_flux refers to the sum of surface runoff and subsurface drainage; component subclasses are Surface runoff mass flux (BERVO:0002992) and Subsurface runoff mass flux (BERVO:0002993).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Runoff mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
@@ -52345,7 +52353,7 @@
         <rdfs:comment>CF standard name: surface_runoff_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Surface runoff mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
@@ -52365,7 +52373,7 @@
         <rdfs:comment>CF standard name: subsurface_runoff_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Subsurface runoff mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52403,7 +52411,7 @@
         <rdfs:comment>CF standard name: downward_liquid_water_mass_flux_into_groundwater. Depth-rate counterpart is Groundwater recharge (BERVO:0002006, mm.d-1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Groundwater recharge mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52425,7 +52433,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_has_unit>m3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
