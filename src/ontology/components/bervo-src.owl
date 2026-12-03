@@ -52068,7 +52068,7 @@
         <obo:IAO_0000115>Volume of water per unit bulk volume of soil when all pore spaces are completely filled with water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/G54IR8IP/"/>
         <oboInOwl:hasRelatedSynonym>volume_fraction_of_water_in_soil_at_saturation</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation.</rdfs:comment>
+        <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation. Numerically equivalent in normal usage to Soil porosity (BERVO:0001524, CF soil_porosity, NVS.P07:CFSN0351/), but defined as a water content rather than a void fraction.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Volumetric soil water content at saturation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -52319,10 +52319,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002991">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
-        <obo:IAO_0000115>Total mass of liquid water draining from land via both surface runoff and subsurface drainage per unit horizontal area and time.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mass of liquid water draining from land per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0416/"/>
         <oboInOwl:hasRelatedSynonym>runoff_flux</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: runoff_flux.</rdfs:comment>
+        <rdfs:comment>CF standard name: runoff_flux. In CF, unqualified runoff_flux refers to the sum of surface runoff and subsurface drainage; component subclasses are Surface runoff mass flux (BERVO:0002992) and Subsurface runoff mass flux (BERVO:0002993).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Runoff mass flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
@@ -52435,10 +52435,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002997">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>Bulk aerodynamic-stomatal resistance of a vegetated canopy to water vapor transfer to the atmosphere.</obo:IAO_0000115>
+        <obo:IAO_0000115>Overall resistance of a vegetated canopy to water vapor transfer to the atmosphere, incorporating stomatal resistance, leaf boundary layer resistance, and canopy structure.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TXGHQXIF/"/>
         <oboInOwl:hasRelatedSynonym>canopy_resistance_to_evapotranspiration</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: canopy_resistance_to_evapotranspiration.</rdfs:comment>
+        <rdfs:comment>CF standard name: canopy_resistance_to_evapotranspiration. Distinct from Canopy stomatal resistance (BERVO:0000525, stomatal component alone) and Canopy boundary layer resistance (BERVO:0000527, above-canopy aerodynamic resistance).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Canopy resistance to evapotranspiration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000540"/>
