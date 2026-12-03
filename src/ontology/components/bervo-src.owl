@@ -29978,9 +29978,12 @@
     <!-- https://w3id.org/bervo/BERVO_0001744 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001744">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The volume of ice present in soil expressed as a fraction of the total soil volume, representing the frozen water component that occupies pore spaces in cold climate soils. This parameter is crucial for understanding freeze-thaw processes, soil thermal dynamics, and hydrological changes in seasonally frozen soils and permafrost regions where ice content affects soil structure, water movement, and biogeochemical processes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0068/"/>
         <oboInOwl:hasRelatedSynonym>THETI_vr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_frozen_water_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Volumetric ice content</rdfs:label>
@@ -52075,26 +52078,6 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0002979 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002979">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
-        <obo:IAO_0000115>Volume of frozen water (ice) per unit bulk volume of soil.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0068/"/>
-        <oboInOwl:hasRelatedSynonym>volume_fraction_of_frozen_water_in_soil</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: volume_fraction_of_frozen_water_in_soil.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
-        <rdfs:label>Volumetric frozen soil water content</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
-        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
     </Class>
     
 
