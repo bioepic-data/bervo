@@ -45463,7 +45463,7 @@
         <obo:IAO_0000115>Oven-dry mass of a single plant organ or part of one, such as a petiole, a leaf sheath or a fruit.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ dry mass</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 10 2026), after Individual leaf dry mass (BERVO:0002396), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 778, 888, 1201, 3079, 3389, 3466, 3502, 3701, 3772, 3789, 3926. Organ goes in contexts. Individual leaf dry mass (BERVO:0002396), Seed dry mass (BERVO:0002372) and Fruit dry mass (BERVO:0002434) are its subclasses for those organs. Diaspore dry mass (BERVO:0002373) is not, because a diaspore may be several organs dispersed together, such as a fruit with its bracts. Usually reported as the mean of a sample of organs.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 778, 888, 1201, 3079, 3389, 3466, 3502, 3701, 3772, 3789, 3926. Organ goes in contexts. Individual leaf dry mass (BERVO:0002396), Seed dry mass (BERVO:0002372), Fruit dry mass (BERVO:0002434) and Spore dry mass (BERVO:0002930) are its subclasses for those organs. Diaspore dry mass (BERVO:0002373) is not, because a diaspore may be several organs dispersed together, such as a fruit with its bracts. Usually reported as the mean of a sample of organs.</rdfs:comment>
         <rdfs:label>Plant organ dry mass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g</bervo:BERVO_has_unit>
@@ -45882,7 +45882,7 @@
         <obo:IAO_0000115>Length of a single plant organ or part of one along its main axis, such as a stem, a branch, an internode or a spine, or its longest dimension where it has no clear axis, as for a seed or a fruit.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ length</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Code (Nov 13 2026), after Leaf length (BERVO:0002470), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 326, 393, 886, 1202, 2817, 3360, 3413, 3490, 3631, 3637, 3649, 4031, 4051, 4053, 4055, 4056, 4057, 4062, 4064, 4067, 4069, 4071, 4072, 4074. Organ goes in contexts. Leaf length (BERVO:0002470), Petiole length (BERVO:0002472), Leaf rachis length (BERVO:0002630), Leaf sheath length (BERVO:0002631), Leaflet length (BERVO:0002632), Leaf midvein length (BERVO:0002643), Fruit length (BERVO:0002432) and Seed length (BERVO:0000705) are its subclasses for those organs. Plant height (BERVO:0002365) is the vertical distance from the ground to the top of the plant, not a length along a stem.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 326, 393, 886, 1202, 2817, 3360, 3413, 3490, 3631, 3637, 3649, 4031, 4051, 4053, 4055, 4056, 4057, 4062, 4064, 4067, 4069, 4071, 4072, 4074. Organ goes in contexts. Leaf length (BERVO:0002470), Petiole length (BERVO:0002472), Leaf rachis length (BERVO:0002630), Leaf sheath length (BERVO:0002631), Leaflet length (BERVO:0002632), Leaf midvein length (BERVO:0002643), Fruit length (BERVO:0002432), Seed length (BERVO:0000705), Flower corolla length (BERVO:0002881), Flower petal length (BERVO:0002901), Flower style length (BERVO:0002902), Flower stamen length (BERVO:0002903), Flower-bearing inflorescence length (BERVO:0002909), Bulblet-bearing inflorescence length (BERVO:0002910), Flower stipe length (BERVO:0002921), Spore length (BERVO:0002927) and Bryophyte seta length (BERVO:0002940) are its subclasses for those organs. Plant height (BERVO:0002365) is the vertical distance from the ground to the top of the plant, not a length along a stem.</rdfs:comment>
         <rdfs:label>Plant organ length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
@@ -45939,7 +45939,7 @@
         <obo:IAO_0000115>Volume of a single plant organ or part of one.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>organ volume</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Code (Nov 13 2026), after Individual leaf volume (BERVO:0002640), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 362. Organ goes in contexts. Individual leaf volume (BERVO:0002640) and Seed volume (BERVO:0000704) are its subclasses for those organs. Measured by the water the organ displaces, or computed from its dimensions.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 362. Organ goes in contexts. Individual leaf volume (BERVO:0002640), Seed volume (BERVO:0000704) and Spore volume (BERVO:0002929) are its subclasses for those organs. Measured by the water the organ displaces, or computed from its dimensions.</rdfs:comment>
         <rdfs:label>Plant organ volume</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_has_unit>cm3</bervo:BERVO_has_unit>
@@ -50136,6 +50136,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002881 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002881">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of a flower corolla from its base to the tip of its lobes or petals.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
@@ -50481,6 +50482,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002901 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002901">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of a single flower petal from its base to its apex.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
@@ -50498,6 +50500,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002902 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002902">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of the floral style from the top of the ovary to the stigma.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Flower stylus length</oboInOwl:hasRelatedSynonym>
@@ -50516,6 +50519,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002903 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002903">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of a stamen from its point of attachment to the apex of the anther.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
@@ -50621,6 +50625,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002909 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002909">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Length of the portion of an inflorescence axis that bears flowers.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Inflorescence length carrying flowers</oboInOwl:hasRelatedSynonym>
@@ -50639,6 +50644,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002910 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002910">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Length of the portion of an inflorescence axis that bears vegetative bulblets.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Inflorescence length carrying bulblets</oboInOwl:hasRelatedSynonym>
@@ -50830,6 +50836,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002921 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002921">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of the stalk (stipe or gynophore) supporting a flower or floral receptacle.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
@@ -50936,6 +50943,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002927 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002927">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Maximum linear dimension of a moss or fern spore.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Moss and fern spore length</oboInOwl:hasRelatedSynonym>
@@ -50972,6 +50980,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002929 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002929">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002649"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Three-dimensional volume of a single moss or fern spore.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Moss and fern spore volume</oboInOwl:hasRelatedSynonym>
@@ -50990,12 +50999,13 @@
     <!-- https://w3id.org/bervo/BERVO_0002930 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002930">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002624"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Dry mass of a single moss or fern spore.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Moss and fern spore mass</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 767.</rdfs:comment>
-        <rdfs:label>Spore mass</rdfs:label>
+        <rdfs:label>Spore dry mass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>ng</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>ug</bervo:BERVO_has_unit>
@@ -51163,6 +51173,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002940 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002940">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002646"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of the sporophyte seta supporting the capsule in a bryophyte.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Moss: seta length</oboInOwl:hasRelatedSynonym>

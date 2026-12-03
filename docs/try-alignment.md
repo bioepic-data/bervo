@@ -155,7 +155,7 @@ scar distance, fruit number per flower, pollen heteromorphy and cone serotiny, w
 mapping flower, inflorescence, cone, peduncle, rachilla, bract, inflorescence rachis and
 moss shoot lengths, diameters and dry masses onto `Plant organ length`, `Plant organ
 diameter` and `Plant organ dry mass` with the organ in contexts; and moss and fern spore
-length, width, volume, mass and ornamentation, bryophyte stem growth direction, life form,
+length, width, volume, dry mass and ornamentation, bryophyte stem growth direction, life form,
 life strategy, protonema persistence, hyaline hairpoint presence, vegetation cover
 dominance potential, gametangia arrangement, seta length, capsule position and peristome
 presence, fruiting frequency and season, and vegetative regeneration (mapping moss
@@ -449,7 +449,7 @@ species attributes.
 | 763 | Moss and fern spore length | `BERVO:0002927` Spore length |  |
 | 764 | Moss and fern spore width | `BERVO:0002928` Spore width |  |
 | 766 | Moss and fern spore volume | `BERVO:0002929` Spore volume |  |
-| 767 | Moss and fern spore mass | `BERVO:0002930` Spore mass |  |
+| 767 | Moss and fern spore mass | `BERVO:0002930` Spore dry mass |  |
 | 768 | Litterfall per ground area | `BERVO:0002343` Litterfall rate |  |
 | 770 | Plant mortality rate | `BERVO:0002586` Plant mortality rate |  |
 | 773 | Crown (canopy) height (base to top) | `BERVO:0002699` Crown depth |  |

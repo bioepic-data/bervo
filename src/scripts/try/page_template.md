@@ -155,7 +155,7 @@ scar distance, fruit number per flower, pollen heteromorphy and cone serotiny, w
 mapping flower, inflorescence, cone, peduncle, rachilla, bract, inflorescence rachis and
 moss shoot lengths, diameters and dry masses onto `Plant organ length`, `Plant organ
 diameter` and `Plant organ dry mass` with the organ in contexts; and moss and fern spore
-length, width, volume, mass and ornamentation, bryophyte stem growth direction, life form,
+length, width, volume, dry mass and ornamentation, bryophyte stem growth direction, life form,
 life strategy, protonema persistence, hyaline hairpoint presence, vegetation cover
 dominance potential, gametangia arrangement, seta length, capsule position and peristome
 presence, fruiting frequency and season, and vegetative regeneration (mapping moss
