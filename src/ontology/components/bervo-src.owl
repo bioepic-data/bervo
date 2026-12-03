@@ -51890,7 +51890,7 @@
         <obo:IAO_0000115>Heat energy required to raise the temperature of one kilogram of bulk soil by one kelvin.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0355/"/>
         <oboInOwl:hasRelatedSynonym>soil_thermal_capacity</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: soil_thermal_capacity. Distinct from EcoSIM Soil heat capacity (BERVO:0001482, MJ.K-1/{grid}), which is a grid-cell total heat capacity.</rdfs:comment>
+        <rdfs:comment>CF standard name: soil_thermal_capacity. Distinct from EcoSIM Soil heat capacity (BERVO:0001482, MJ.K-1/{grid}, grid-cell total) and Soil solid heat capacity (BERVO:0001521, solid fraction only, grid-cell total).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Soil specific heat capacity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000147"/>
@@ -51970,7 +51970,7 @@
         <obo:IAO_0000115>Mass of gravel-sized mineral particles per unit mass of soil.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BX9QJR9J/"/>
         <oboInOwl:hasRelatedSynonym>mass_fraction_of_gravel_in_soil</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: mass_fraction_of_gravel_in_soil. Gravel particle-size thresholds follow the Udden-Wentworth scale (2 to 64 mm diameter) in CF. Distinct from Soil coarse fraction (BERVO:0002038, all particles &gt;2 mm on a mass or volume basis) and Rock fraction (BERVO:0001529, volumetric fraction of rock fragments).</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_fraction_of_gravel_in_soil. Gravel particle-size thresholds follow the Udden-Wentworth scale cited by CF (2 to 64 mm diameter on that scale). Distinct from Soil coarse fraction (BERVO:0002038, all particles &gt;2 mm on a mass or volume basis) and Rock fraction (BERVO:0001529, volumetric fraction of rock fragments).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Soil gravel content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -52033,7 +52033,7 @@
         <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_at_field_capacity. Distinct from EcoSIM Water contents at field capacity (BERVO:0001499, m3/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Volumetric soil water content at field capacity</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52053,7 +52053,7 @@
         <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_at_wilting_point. Distinct from EcoSIM Water contents at wilting point (BERVO:0001500, m3/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Volumetric soil water content at wilting point</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52073,7 +52073,7 @@
         <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation. Numerically equivalent in normal usage to Soil porosity (BERVO:0001524, CF soil_porosity, NVS.P07:CFSN0351/), but defined as a water content rather than a void fraction.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Volumetric soil water content at saturation</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -52089,7 +52089,7 @@
         <obo:IAO_0000115>Total mass of water in all phases stored across the full vertical depth of a soil column per unit horizontal area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TSZDW8IB/"/>
         <oboInOwl:hasRelatedSynonym>mass_content_of_water_in_soil</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: mass_content_of_water_in_soil. Distinct from EcoSIM Total soil water content (BERVO:0000301, m3/{grid}). Layer-specific counterpart is Soil layer water mass content (BERVO:0002981); liquid-water-equivalent thickness counterpart is Soil moisture liquid water equivalent thickness (BERVO:0002984).</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_content_of_water_in_soil. Distinct from EcoSIM Total soil water content (BERVO:0000301, m3/{grid}) and the time-step-scoped Soil water mass at the beginning/end of time step (BERVO:0001822, BERVO:0001823, kg.m-2). Layer-specific counterpart is Soil layer water mass content (BERVO:0002981); liquid-water-equivalent thickness counterpart is Soil moisture liquid water equivalent thickness (BERVO:0002984).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Soil column water mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
