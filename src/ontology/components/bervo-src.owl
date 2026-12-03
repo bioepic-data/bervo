@@ -23813,10 +23813,12 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>Sky longwave radiation refers to the part of the electromagnetic spectrum that is radiated from the sky in the form of thermal radiation, or heat. This is a key component of the earth&apos;s energy balance, affecting both climatic and biological processes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0279/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationIncomingLongwave"/>
         <oboInOwl:hasRelatedSynonym>LWRadSky_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LW_IN</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-incoming_longwave_radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_longwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-incoming_longwave_radiation [W m-2]. EcoSIM SkyLonwRad_col is the per-area form of this variable in MJ m-2 h-1. ODM2 variable name concept &quot;Radiation, incoming longwave&quot;: Incoming Longwave Radiation. AmeriFlux FP-Standard base name: LW_IN.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -39433,7 +39435,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002284 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002284">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002946"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <obo:IAO_0000115>Longwave radiation arriving from above at a point beneath a canopy, emitted by the canopy and transmitted from the sky.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>LW_BC_IN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: LW_BC_IN.</rdfs:comment>
@@ -51376,31 +51378,12 @@
     <!-- https://w3id.org/bervo/BERVO_0002946 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002946">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
-        <obo:IAO_0000115>Downward flux of thermal infrared (longwave) radiation emitted by the atmosphere arriving at a horizontal surface from above.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0279/"/>
-        <oboInOwl:hasRelatedSynonym>surface_downwelling_longwave_flux_in_air</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_downwelling_longwave_flux_in_air.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
-        <rdfs:label>Incoming longwave radiation</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
-        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0002947 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002947">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Atmospheric pressure at the lower boundary of the atmosphere (the land, water, or ice surface).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0327/"/>
         <oboInOwl:hasRelatedSynonym>surface_air_pressure</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_air_pressure. Distinct from general Atmospheric pressure (BERVO:0001375) at arbitrary altitude and Sea level air pressure (BERVO:0002948).</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_air_pressure. Distinct from general Atmospheric pressure (BERVO:0001375) at arbitrary altitude and Sea level air pressure (BERVO:0002947).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Surface air pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
@@ -51414,9 +51397,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002948 -->
+    <!-- https://w3id.org/bervo/BERVO_0002947 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002948">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002947">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Atmospheric pressure reduced to mean sea level, commonly abbreviated MSLP.</obo:IAO_0000115>
@@ -51435,9 +51418,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002949 -->
+    <!-- https://w3id.org/bervo/BERVO_0002948 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002949">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002948">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of moist air per unit volume.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0013/"/>
@@ -51454,9 +51437,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002950 -->
+    <!-- https://w3id.org/bervo/BERVO_0002949 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002950">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002949">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Temperature that a parcel of air would attain if brought dry-adiabatically from its current pressure to a standard reference pressure (typically 1000 hPa).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0014/"/>
@@ -51473,9 +51456,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002951 -->
+    <!-- https://w3id.org/bervo/BERVO_0002950 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002951">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002950">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Rate of decrease of ambient air temperature with increasing vertical altitude.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0026/"/>
@@ -51492,9 +51475,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002952 -->
+    <!-- https://w3id.org/bervo/BERVO_0002951 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002952">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002951">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of water vapor per unit mass of moist air.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0313/"/>
@@ -51511,9 +51494,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002953 -->
+    <!-- https://w3id.org/bervo/BERVO_0002952 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002953">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002952">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Lowest temperature to which air can be cooled by adiabatic evaporation of water into it at constant pressure until saturation.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0035/"/>
@@ -51531,9 +51514,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002954 -->
+    <!-- https://w3id.org/bervo/BERVO_0002953 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002954">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002953">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Perceived ambient temperature accounting for the combined effects of air temperature, humidity, and optionally wind or solar radiation on human thermal comfort.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3BE43498/"/>
@@ -51551,9 +51534,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002955 -->
+    <!-- https://w3id.org/bervo/BERVO_0002954 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002955">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002954">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Zonal (east-west) component of horizontal wind velocity, positive when blowing toward the east.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0653/"/>
@@ -51570,9 +51553,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002956 -->
+    <!-- https://w3id.org/bervo/BERVO_0002955 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002956">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002955">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Meridional (north-south) component of horizontal wind velocity, positive when blowing toward the north.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0461/"/>
@@ -51589,9 +51572,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002957 -->
+    <!-- https://w3id.org/bervo/BERVO_0002956 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002957">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002956">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Vertical component of air velocity in a geophysical coordinate frame, positive when directed upward.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0109/"/>
@@ -51608,9 +51591,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002958 -->
+    <!-- https://w3id.org/bervo/BERVO_0002957 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002958">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002957">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Aerodynamic roughness length scale characterizing the surface&apos;s resistance to turbulent exchange with the overlying atmosphere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0245/"/>
@@ -51627,10 +51610,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002959 -->
+    <!-- https://w3id.org/bervo/BERVO_0002958 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002959">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002958"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002958">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Height above the zero-plane displacement level at which the extrapolated logarithmic mean wind profile vanishes.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0247/"/>
@@ -51647,10 +51630,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002960 -->
+    <!-- https://w3id.org/bervo/BERVO_0002959 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002960">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002958"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002959">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Height above the surface at which the extrapolated logarithmic mean air temperature profile equals the surface temperature.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0246/"/>
@@ -51667,10 +51650,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002961 -->
+    <!-- https://w3id.org/bervo/BERVO_0002960 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002961">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002958"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002960">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Height above the surface at which the extrapolated logarithmic mean specific humidity profile equals the surface value.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QC18UPHB/"/>
@@ -51687,9 +51670,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002962 -->
+    <!-- https://w3id.org/bervo/BERVO_0002961 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002962">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002961">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Dimensionless bulk transfer coefficient relating surface turbulent flux to near-surface wind speed and vertical property gradients.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0265/"/>
@@ -51706,10 +51689,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002963 -->
+    <!-- https://w3id.org/bervo/BERVO_0002962 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002963">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002962"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002962">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002961"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Dimensionless bulk transfer coefficient relating surface shear stress (momentum flux) to air density and the square of near-surface wind speed.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0264/"/>
@@ -51726,10 +51709,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002964 -->
+    <!-- https://w3id.org/bervo/BERVO_0002963 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002964">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002962"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002963">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002961"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Dimensionless bulk transfer coefficient (Stanton number) relating surface sensible heat flux to wind speed and the surface-to-air temperature difference.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0263/"/>
@@ -51746,9 +51729,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002965 -->
+    <!-- https://w3id.org/bervo/BERVO_0002964 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002965">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002964">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of atmospheric precipitation in all water phases (liquid and solid) arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0453/"/>
@@ -51765,14 +51748,14 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002966 -->
+    <!-- https://w3id.org/bervo/BERVO_0002965 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002966">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002965">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of liquid water equivalent of atmospheric precipitation in all phases arriving at a horizontal surface per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0559/"/>
         <oboInOwl:hasRelatedSynonym>lwe_precipitation_rate</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: lwe_precipitation_rate. Distinct from Precipitation mass flux (BERVO:0002965, kg.m-2.s-1) and Rainfall rate (BERVO:0001909, liquid rain only).</rdfs:comment>
+        <rdfs:comment>CF standard name: lwe_precipitation_rate. Distinct from Precipitation mass flux (BERVO:0002964, kg.m-2.s-1) and Rainfall rate (BERVO:0001909, liquid rain only).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Liquid water equivalent precipitation rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
@@ -51785,10 +51768,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002967 -->
+    <!-- https://w3id.org/bervo/BERVO_0002966 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002967">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002966">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of liquid rain arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0409/"/>
@@ -51805,10 +51788,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002968 -->
+    <!-- https://w3id.org/bervo/BERVO_0002967 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002968">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002967">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of solid snow precipitation arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0344/"/>
@@ -51825,10 +51808,10 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0002969 -->
+    <!-- https://w3id.org/bervo/BERVO_0002968 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0002969">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002966"/>
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002968">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of liquid water equivalent of solid snow precipitation arriving at a horizontal surface per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0560/"/>
