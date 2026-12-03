@@ -355,7 +355,7 @@ species attributes.
 | 190 | Leaf elastic modulus | `BERVO:0002402` Leaf bulk modulus of elasticity |  |
 | 193 | Dispersal distance | `BERVO:0002431` Seed dispersal distance |  |
 | 204 | Flower insemination autogamous or xenogamous | `BERVO:0002871` Flower mating system |  |
-| 205 | Flower pollinator and type of reward | `BERVO:0002872` Floral reward type |  |
+| 205 | Flower pollinator and type of reward | `BERVO:0002872` Flower pollinator and reward type |  |
 | 207 | Flower color | `BERVO:0002873` Flower color |  |
 | 209 | Flower heterostyly | `BERVO:0002874` Flower heterostyly |  |
 | 210 | Flower number of pollen per ovule | `BERVO:0002577` Pollen to ovule ratio |  |
