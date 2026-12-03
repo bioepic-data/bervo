@@ -23176,15 +23176,17 @@
     <!-- https://w3id.org/bervo/BERVO_0001342 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001342">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
-        <obo:IAO_0000115>The total amount of water falling as rain, snow, or other forms of precipitation during a 24-hour period. This parameter is essential for hydrological modeling, soil moisture calculations, and determining water availability for plant growth and ecosystem processes.</obo:IAO_0000115>
+        <obo:IAO_0000115>Precipitation rate expressed as the depth of liquid water equivalent falling as rain, snow, or other forms of precipitation per 24-hour day.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RAIN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Daily precipitation</rdfs:label>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000282"/>
         <bervo:BERVO_has_unit>mm.d-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -23259,15 +23261,17 @@
     <!-- https://w3id.org/bervo/BERVO_0001347 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001347">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
-        <obo:IAO_0000115>The precipitation rate measured at hourly intervals, providing detailed temporal resolution of water input to ecosystems. This parameter enables modeling of precipitation intensity effects, storm events, and sub-daily hydrological processes in terrestrial and aquatic systems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Precipitation rate expressed as the depth of liquid water equivalent falling as rain, snow, or other forms of precipitation per hour.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RAINH</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Hourly precipitation</rdfs:label>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000283"/>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -23324,13 +23328,16 @@
     <!-- https://w3id.org/bervo/BERVO_0001351 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001351">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002946"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>The atmospheric pressure at Earth&apos;s surface measured at hourly intervals, providing detailed temporal resolution of barometric conditions. This parameter is essential for calculating vapor pressure deficit, modeling stomatal conductance, and understanding atmospheric density effects on gas exchange processes.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>PBOT_hrly</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM hourly forcing form of Surface air pressure (BERVO:0002946).</rdfs:comment>
         <rdfs:label>Hourly surface atmospheric pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000283"/>
         <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
@@ -23630,9 +23637,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001370">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>The temperature of the ambient air at a specified height above ground level. This fundamental meteorological parameter controls rates of biological processes, evapotranspiration, soil respiration, and chemical reactions in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/"/>
         <oboInOwl:hasRelatedSynonym>TA</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TCA_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TairK_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>air_temperature</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-air_temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-air_temperature [K], written into EcoSIM TairK_col, the Kelvin form of TCA_col. AmeriFlux FP-Standard base name: TA.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
@@ -23670,10 +23679,12 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Wind speed is a fundamental atmospheric quantity. It is the speed at which air is moving horizontally relative to the surface of the earth. Wind speed is measured in various units of speed, such as meters per second or kilometers per hour. It is an essential parameter in understanding atmospheric dynamics, weather forecasting, and in many environmental and engineering applications.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0038/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/windSpeed"/>
         <oboInOwl:hasRelatedSynonym>WS</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>WindSpeedAtm_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-wind_speed</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>wind_speed</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>&quot;Wind speed&quot; is a concept now, so this should be restructured as a variable measuring that attribute.</rdfs:comment>
         <rdfs:comment>ATS: surface-wind_speed [m s-1]; the ATS-EcoSIM coupling multiplies by 3600 to give EcoSIM WindSpeedAtm_col in m h-1. ODM2 variable name concept &quot;Wind speed&quot;: Wind speed. AmeriFlux FP-Standard base name: WS. AmeriFlux reports the maximum within an averaging period as WS_MAX; BERVO expresses it with the Maximum qualifier rather than a separate term.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
@@ -23715,8 +23726,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001374">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>The partial pressure exerted by water vapor molecules in the atmosphere, representing the thermodynamic activity of atmospheric moisture. This parameter is fundamental for calculating vapor pressure deficit, humidity indices, and driving forces for plant transpiration and soil evaporation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A33/"/>
         <oboInOwl:hasRelatedSynonym>VPK_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-vapor_pressure_air</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water_vapor_partial_pressure_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-vapor_pressure_air [Pa]; the ATS-EcoSIM coupling divides by 1000 to give EcoSIM VPK_col in kPa.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -23737,9 +23750,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>The pressure exerted by the weight of the atmosphere at a given location, typically measured at ground level. This parameter affects gas densities, boiling points, and is essential for calculating vapor pressure deficit and atmospheric correction factors in ecosystem modeling.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0015/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/barometricPressure"/>
         <oboInOwl:hasRelatedSynonym>PA</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>PBOT_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>air_pressure</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>barometric pressure</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -23804,18 +23819,23 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001380">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
-        <obo:IAO_0000115>Sky longwave radiation refers to the part of the electromagnetic spectrum that is radiated from the sky in the form of thermal radiation, or heat. This is a key component of the earth&apos;s energy balance, affecting both climatic and biological processes.</obo:IAO_0000115>
+        <obo:IAO_0000115>Downward flux of thermal infrared (longwave) radiation emitted by the atmosphere and incident on the land surface per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0279/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationIncomingLongwave"/>
         <oboInOwl:hasRelatedSynonym>LWRadSky_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LW_IN</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-incoming_longwave_radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_longwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-incoming_longwave_radiation [W m-2]. EcoSIM SkyLonwRad_col is the per-area form of this variable in MJ m-2 h-1. ODM2 variable name concept &quot;Radiation, incoming longwave&quot;: Incoming Longwave Radiation. AmeriFlux FP-Standard base name: LW_IN.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Sky longwave radiation</rdfs:label>
-        <bervo:BERVO_has_unit>MJ.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>MJ.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>MJ.m-2.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
     </Class>
     
 
@@ -24157,8 +24177,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001402">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001867"/>
         <obo:IAO_0000115>The solar radiation that travels in a straight path from the sun to Earth&apos;s surface without atmospheric scattering. This parameter represents the beam component of solar energy and is essential for calculating surface heating, photosynthesis rates, and directional light effects on ecosystem processes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/D6W2P30Q/"/>
         <oboInOwl:hasRelatedSynonym>RadSWDirect_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SW_DIR</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_direct_downwelling_shortwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: SW_DIR.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -24174,8 +24196,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001403">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001867"/>
         <obo:IAO_0000115>The solar radiation that has been scattered by atmospheric particles and molecules before reaching Earth&apos;s surface. This parameter represents the multidirectional component of solar energy and is important for modeling light penetration into plant canopies and understory photosynthesis.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A44/"/>
         <oboInOwl:hasRelatedSynonym>RadSWDiffus_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SW_DIF</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_diffuse_downwelling_shortwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: SW_DIF.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -24417,7 +24441,7 @@
         <obo:IAO_0000115>The liquid water precipitation that falls from clouds when water droplets reach sufficient size to overcome air resistance. This parameter represents the primary source of freshwater input to terrestrial ecosystems and is fundamental for hydrological modeling, soil moisture dynamics, and plant water availability assessments.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RainFalPrec_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-precipitation_rain</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-precipitation_rain [m s-1], a depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM RainFalPrec_col as a volume per grid cell per hour.</rdfs:comment>
+        <rdfs:comment>ATS: surface-precipitation_rain [m s-1], a depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM RainFalPrec_col as a volume per grid cell per hour. Distinct from Rainfall rate (BERVO:0001909), the per-area liquid rainfall depth rate (CF rainfall_rate); this term is the EcoSIM/ATS model forcing carrying both grid-cell volume rate (m3.h-1/{grid}) and m.s-1.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>This is a measurement, not a concept</rdfs:comment>
@@ -24437,7 +24461,7 @@
         <oboInOwl:hasRelatedSynonym>SnoFalPrec_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>snow-precipitation</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-precipitation_snow</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-precipitation_snow and snow-precipitation [m SWE s-1], snow water equivalent depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM SnoFalPrec_col as a volume per grid cell per hour.</rdfs:comment>
+        <rdfs:comment>ATS: surface-precipitation_snow and snow-precipitation [m SWE s-1], snow water equivalent depth per unit area per second; the ATS-EcoSIM coupling converts it to EcoSIM SnoFalPrec_col as a volume per grid cell per hour. Distinct from Snowfall rate (BERVO:0002968), the per-area liquid water equivalent depth rate (CF lwe_snowfall_rate); this term is the EcoSIM/ATS model forcing carrying both grid-cell volume rate (m3.h-1/{grid}) and m{SWE}.s-1.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>This is a measurement, not a concept</rdfs:comment>
@@ -25854,8 +25878,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001507">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The fraction of incoming solar radiation that is reflected by the ground surface back to the atmosphere. This parameter controls surface energy balance, soil heating rates, and local microclimate conditions, significantly affecting evapotranspiration and photosynthesis processes in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0328/"/>
         <oboInOwl:hasRelatedSynonym>SurfAlbedo_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-albedo</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_albedo</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-albedo [-].</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilPhysDataType.txt</rdfs:comment>
@@ -31796,8 +31822,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001859">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Temperature of the interface between the land surface and the overlying air, the radiating and conducting surface itself rather than the air above it or the soil beneath it.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BN30DJG1/"/>
         <oboInOwl:hasRelatedSynonym>surface-temperature</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-temperature [K], the surface skin temperature used by the surface energy balance.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>surface_skin_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>ATS: surface-temperature [K], the surface skin temperature used by the surface energy balance. CF standard name surface_temperature (NVS.P07:CFSN0225/) is a broader temperature of the lower boundary of the atmosphere.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:label>Surface skin temperature</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
@@ -31936,11 +31964,13 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>Downward flux of shortwave solar radiation, direct and diffuse together, incident on the land surface per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0275/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/globalRadiation"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationIncomingShortwave"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationTotalShortwave"/>
         <oboInOwl:hasRelatedSynonym>SW_IN</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-incoming_shortwave_radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_shortwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-incoming_shortwave_radiation [W m-2]. In the ATS-EcoSIM coupling this forcing is converted to MJ m-2 h-1 and written into EcoSIM RadSWGrnd_col, recorded in BERVO as Shortwave radiation incident on ground surface. ODM2 variable name concept &quot;Radiation, incoming shortwave&quot;: Incoming Shortwave Radiation. ODM2 variable name concept &quot;Global Radiation&quot;: Solar radiation, direct and diffuse, received from a solid angle of 2p steradians on a horizontal surface. Source: World Meteorological Organization, Meteoterm. ODM2 variable name concept &quot;Radiation, total shortwave&quot;: Total Shortwave Radiation. AmeriFlux FP-Standard base name: SW_IN.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:label>Incoming shortwave radiation</rdfs:label>
@@ -32501,6 +32531,7 @@
     <!-- https://w3id.org/bervo/BERVO_0001897 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001897">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001908"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
         <obo:IAO_0000115>Depth of precipitation received at a site over a year, averaged across a stated run of years.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>MAP</oboInOwl:hasExactSynonym>
@@ -32508,12 +32539,11 @@
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 18 2026), CHESS gap analysis for issue #29</rdfs:comment>
         <rdfs:label>Mean annual precipitation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000279"/>
         <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -32656,8 +32686,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001905">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Fraction of the sky obscured by cloud, as seen from a point on the surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0745/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/cloudCover"/>
         <oboInOwl:hasRelatedSynonym>cloud amount</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>cloud_area_fraction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>cloudiness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Cloud cover&quot;: Cloud cover (also known as cloudiness, cloudage, or cloud amount) refers to the fraction of the sky obscured by clouds when observed from a particular location.</rdfs:comment>
@@ -32675,8 +32707,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001906">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Velocity scale of turbulent momentum transfer near a surface, the square root of the surface shear stress divided by air density.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YEJFBRWR/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/frictionVelocity"/>
         <oboInOwl:hasRelatedSynonym>USTAR</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>magnitude_of_surface_friction_velocity_in_air</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>shear velocity</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>u*</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
@@ -32709,9 +32743,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001908">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of liquid water equivalent of the precipitation that falls on a horizontal surface over a period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0569/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/precipitation"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_precipitation_amount</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Precipitation&quot;: Precipitation such as rainfall. Should not be confused with settling. AmeriFlux FP-Standard base name: P. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Precipitation&quot;: Precipitation such as rainfall. Should not be confused with settling. AmeriFlux FP-Standard base name: P. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. CF precipitation_amount (NVS.P07:CFSN0452/) expresses the same precipitation as mass per unit area (kg m-2).</rdfs:comment>
         <rdfs:label>Precipitation amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
         <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
@@ -32723,16 +32759,19 @@
     <!-- https://w3id.org/bervo/BERVO_0001909 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001909">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of rain that falls on a horizontal surface per unit time, the intensity of rainfall.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0410/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/rainfallRate"/>
         <oboInOwl:hasRelatedSynonym>rainfall intensity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>rainfall_rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Rainfall rate&quot;: A measure of the intensity of rainfall, calculated as the depth of water to fall over a given time period if the intensity were to remain constant over that time interval (in/hr, mm/hr, etc)</rdfs:comment>
         <rdfs:label>Rainfall rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
         <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
     </Class>
     
 
@@ -32742,8 +32781,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001910">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Ratio of the partial pressure of water vapor in air to the saturation vapor pressure at the same temperature, expressed as a fraction.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0413/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/relativeHumidity"/>
         <oboInOwl:hasRelatedSynonym>RH</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>relative_humidity</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Relative humidity&quot;: Relative humidity. AmeriFlux FP-Standard base name: RH. AmeriFlux reports it in percent.</rdfs:comment>
         <rdfs:label>Air relative humidity</rdfs:label>
@@ -32760,7 +32801,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001911">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Length of time in a period during which direct normal solar irradiance exceeds 120 W m-2, the threshold the World Meteorological Organization sets for bright sunshine.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0643/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/sunshineDuration"/>
+        <oboInOwl:hasRelatedSynonym>duration_of_sunshine</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66; threshold from the WMO Guide to Instruments and Methods of Observation (WMO-No. 8)</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Sunshine duration&quot;: Sunshine duration</rdfs:comment>
         <rdfs:label>Sunshine duration</rdfs:label>
@@ -32776,7 +32819,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001912">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Temperature to which air must be cooled, at constant pressure and water vapor content, to reach saturation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0723/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/temperatureDewPoint"/>
+        <oboInOwl:hasRelatedSynonym>dew_point_temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Temperature, dew point&quot;: Dew point temperature</rdfs:comment>
         <rdfs:label>Dewpoint temperature</rdfs:label>
@@ -32792,8 +32837,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001913">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Difference between the saturation vapor pressure and the actual vapor pressure of air at the same temperature.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A34/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/vaporPressureDeficit"/>
         <oboInOwl:hasExactSynonym>VPD</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>water_vapor_saturation_deficit_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Vapor pressure deficit&quot;: The difference between the actual water vapor pressure and the saturation of water vapor pressure at a particular temperature. AmeriFlux FP-Standard base name: VPD. AmeriFlux reports it in hPa.</rdfs:comment>
         <rdfs:label>Vapor pressure deficit</rdfs:label>
@@ -32810,7 +32857,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001914">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Greatest distance at which a dark object can be seen and recognized against the horizon sky in daylight.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0061/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/visibility"/>
+        <oboInOwl:hasRelatedSynonym>visibility_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Visibility&quot;: Visibility</rdfs:comment>
         <rdfs:label>Visibility</rdfs:label>
@@ -32844,8 +32893,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001916">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Direction from which the wind blows near the surface, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0036/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/windDirection"/>
         <oboInOwl:hasRelatedSynonym>WD</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>wind_from_direction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Wind direction&quot;: Wind direction. AmeriFlux FP-Standard base name: WD. AmeriFlux reports the standard deviation within an averaging period as WD_SIGMA (Yamartino, 1984); BERVO expresses it with the Standard deviation qualifier rather than a separate term.</rdfs:comment>
         <rdfs:label>Near-surface wind direction</rdfs:label>
@@ -32862,7 +32913,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001917">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Direction from which the strongest short-lived wind of a period blows, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/LIZMDSCX/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/windGustDirection"/>
+        <oboInOwl:hasRelatedSynonym>wind_gust_from_direction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Wind gust direction&quot;: Direction of gusts of wind</rdfs:comment>
         <rdfs:label>Wind gust direction</rdfs:label>
@@ -32879,7 +32932,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001918">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Highest short-lived wind speed in a period, usually a peak lasting a few seconds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0039/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/windGustSpeed"/>
+        <oboInOwl:hasRelatedSynonym>wind_speed_of_gust</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Wind gust speed&quot;: Speed of gusts of wind</rdfs:comment>
         <rdfs:label>Wind gust speed</rdfs:label>
@@ -32929,7 +32984,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001921">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Apparent temperature that combines air temperature and relative humidity to express how hot the air feels to people.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RQP10X4S/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/heatIndex"/>
+        <oboInOwl:hasRelatedSynonym>heat_index_of_air_temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Heat index&quot;: The combination effect of heat and humidity on the temperature felt by people.</rdfs:comment>
         <rdfs:label>Heat index</rdfs:label>
@@ -33027,9 +33084,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001927">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Number of photons in the 400 to 700 nm waveband incident on a surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0284/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/photosyntheticPhotonFluxDensity"/>
         <oboInOwl:hasExactSynonym>PPFD</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>PPFD_IN</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_photosynthetic_photon_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Photosynthetic photon flux density (PPFD)&quot;: The number of photons per unit time and per unit area in the wavelength band 400 to 700 nm. AmeriFlux FP-Standard base name: PPFD_IN.</rdfs:comment>
         <rdfs:label>Photosynthetic photon flux density</rdfs:label>
@@ -33063,8 +33122,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001929">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <obo:IAO_0000115>Radiation in the 400 to 700 nm waveband arriving at a surface from above.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0270/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationIncomingPAR"/>
         <oboInOwl:hasExactSynonym>incoming PAR</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_photosynthetic_radiative_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Radiation, incoming PAR&quot;: Incoming Photosynthetically-Active Radiation</rdfs:comment>
         <rdfs:label>Incoming photosynthetically active radiation</rdfs:label>
@@ -33116,10 +33177,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001932">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Radiation arriving at a surface minus radiation leaving it, over all wavelengths.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0830/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationNet"/>
         <oboInOwl:hasRelatedSynonym>NETRAD</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_radiative_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net&quot;: Net Radiation. AmeriFlux FP-Standard base name: NETRAD.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net&quot;: Net Radiation. AmeriFlux FP-Standard base name: NETRAD. Sign-reversed CF counterpart is surface_net_upward_radiative_flux (NVS.P07:CFSN0240/).</rdfs:comment>
         <rdfs:label>Net radiation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
@@ -33134,9 +33197,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001933">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001932"/>
         <obo:IAO_0000115>Incoming minus outgoing longwave radiation at a surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0268/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationNetLongwave"/>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_longwave_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net longwave&quot;: Net Longwave Radiation</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net longwave&quot;: Net Longwave Radiation Sign-reversed CF counterpart is surface_net_upward_longwave_flux (NVS.P07:CFSN0239/).</rdfs:comment>
         <rdfs:label>Net longwave radiation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
@@ -33169,9 +33234,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001935">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001932"/>
         <obo:IAO_0000115>Incoming minus outgoing shortwave radiation at a surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0237/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationNetShortwave"/>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_shortwave_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net shortwave&quot;: Net Shortwave radiation</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Radiation, net shortwave&quot;: Net Shortwave radiation Sign-reversed CF counterpart is surface_net_upward_shortwave_flux (NVS.P07:CFSN0241/).</rdfs:comment>
         <rdfs:label>Net shortwave radiation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
@@ -33186,8 +33253,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001936">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
         <obo:IAO_0000115>Longwave radiation emitted and reflected upward by a surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0235/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationOutgoingLongwave"/>
         <oboInOwl:hasRelatedSynonym>LW_OUT</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_upwelling_longwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>upwelling longwave radiation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Radiation, outgoing longwave&quot;: Outgoing Longwave Radiation. AmeriFlux FP-Standard base name: LW_OUT.</rdfs:comment>
@@ -33222,9 +33291,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001938">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
         <obo:IAO_0000115>Shortwave radiation reflected upward by a surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0216/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/radiationOutgoingShortwave"/>
         <oboInOwl:hasRelatedSynonym>SW_OUT</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>reflected shortwave radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_upwelling_shortwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>upwelling shortwave radiation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Radiation, outgoing shortwave&quot;: Outgoing Shortwave Radiation. AmeriFlux FP-Standard base name: SW_OUT.</rdfs:comment>
@@ -33457,10 +33528,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001952">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of heat transfer by conduction into or out of the soil at the ground surface, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0689/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/groundHeatFlux"/>
+        <oboInOwl:hasRelatedSynonym>downward_heat_flux_at_ground_level_in_soil</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>soil heat flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Ground heat flux&quot;: Ground heat flux. This is the flux at the ground surface. The flux measured at the depth of a soil heat flux plate, AmeriFlux G, is Soil heat flux at measurement depth (BERVO:0002257); the two differ by Soil heat storage flux (BERVO:0002256).</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Ground heat flux&quot;: Ground heat flux. This is the flux at the ground surface. The flux measured at the depth of a soil heat flux plate, AmeriFlux G, is Soil heat flux at measurement depth (BERVO:0002257); the two differ by Soil heat storage flux (BERVO:0002256). CF standard name downward_heat_flux_at_ground_level_in_soil is positive downward into soil, matching BERVO and AmeriFlux G.</rdfs:comment>
         <rdfs:label>Ground heat flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000060"/>
@@ -33476,9 +33549,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001953">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of energy transfer from a surface to the atmosphere carried by evaporated water, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0231/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/latentHeatFlux"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_latent_heat_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Latent heat flux&quot;: Latent Heat Flux</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Latent heat flux&quot;: Latent Heat Flux Sign-reversed CF counterpart is surface_downward_latent_heat_flux (NVS.P07:CFSN0299/).</rdfs:comment>
         <rdfs:label>Latent heat flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
         <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
@@ -33493,9 +33568,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001954">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of heat transfer between a surface and the atmosphere by conduction and convection, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0232/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/sensibleHeatFlux"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_sensible_heat_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Sensible heat flux&quot;: Sensible Heat Flux</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Sensible heat flux&quot;: Sensible Heat Flux Sign-reversed CF counterpart is surface_downward_sensible_heat_flux (NVS.P07:CFSN0301/).</rdfs:comment>
         <rdfs:label>Sensible heat flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
         <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
@@ -38357,6 +38434,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002226">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of carbon dioxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV7N47/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_carbon_dioxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: CO2. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term. AmeriFlux reports the mole fraction in wet air under the bare chemical code and the dry-air mole fraction under the _MIXING_RATIO code. AmeriFlux reports the standard deviation within an averaging period as CO2_SIGMA; BERVO expresses it with the Standard deviation qualifier rather than a separate term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Carbon dioxide mole fraction in wet air</rdfs:label>
@@ -38394,6 +38473,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002228">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of methane per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV7N55/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_methane_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: CH4. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term. AmeriFlux reports the mole fraction in wet air under the bare chemical code and the dry-air mole fraction under the _MIXING_RATIO code.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Methane mole fraction in wet air</rdfs:label>
@@ -38431,6 +38512,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002230">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of nitrous oxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N44/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_nitrous_oxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: N2O. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term. AmeriFlux reports the mole fraction in wet air under the bare chemical code and the dry-air mole fraction under the _MIXING_RATIO code.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Nitrous oxide mole fraction in wet air</rdfs:label>
@@ -38468,6 +38551,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002232">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of water vapor per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N48/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_water_vapor_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: H2O. The code is not recorded as a synonym because it is the chemical formula of water, which belongs on the chemical rather than on a variable. AmeriFlux reports the mole fraction in wet air under the bare chemical code and the dry-air mole fraction under the _MIXING_RATIO code. AmeriFlux reports the standard deviation within an averaging period as H2O_SIGMA; BERVO expresses it with the Standard deviation qualifier rather than a separate term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Water vapor mole fraction in wet air</rdfs:label>
@@ -38505,6 +38590,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002234">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of carbon monoxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0812/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_carbon_monoxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: CO. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Carbon monoxide mole fraction in wet air</rdfs:label>
@@ -38522,6 +38609,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002235">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of nitric oxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0818/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_nitrogen_monoxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: NO. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Nitric oxide mole fraction in wet air</rdfs:label>
@@ -38539,6 +38628,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002236">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of nitrogen dioxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0817/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_nitrogen_dioxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: NO2. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Nitrogen dioxide mole fraction in wet air</rdfs:label>
@@ -38556,6 +38647,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002237">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of ozone per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0513/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_ozone_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: O3. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Ozone mole fraction in wet air</rdfs:label>
@@ -38573,6 +38666,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002238">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of sulfur dioxide per amount of moist air, water vapor included, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0821/"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_sulfur_dioxide_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: SO2. The code is not recorded as a synonym because it is also the symbol or synonym of another BERVO term.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Sulfur dioxide mole fraction in wet air</rdfs:label>
@@ -38892,7 +38987,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002257">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of heat transfer by conduction through the soil at the depth of a soil heat flux plate, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0692/"/>
         <oboInOwl:hasRelatedSynonym>G</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>downward_heat_flux_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: G. AmeriFlux describes G only as soil heat flux. Because it reports the storage above the plate separately (SG), G is read here as the flux at the plate, not at the surface; a site that reports a surface value under G is reporting Ground heat flux (BERVO:0001952).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Soil heat flux at measurement depth</rdfs:label>
@@ -39042,7 +39139,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002266">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Height above the ground of the top of the planetary boundary layer, the lowest part of the atmosphere directly influenced by the surface through turbulent mixing.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0004/"/>
         <oboInOwl:hasRelatedSynonym>PBLH</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>atmosphere_boundary_layer_thickness</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>mixing layer height</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: PBLH.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
@@ -39177,8 +39276,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002274">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001908"/>
         <obo:IAO_0000115>Depth of liquid water equivalent of the solid precipitation falling over a period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0570/"/>
         <oboInOwl:hasRelatedSynonym>P_SNOW</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux FP-Standard base name: P_SNOW. AmeriFlux gives it in mm without saying whether snow depth or water equivalent is meant; it is taken here as water equivalent, as its parent Precipitation amount is, because AmeriFlux reports snow depth separately as D_SNOW (Snowpack depth, BERVO:0001572). Distinct from Snowfall measurement (BERVO:0001422), the snowfall forcing of EcoSIM and ATS as a rate; this term is the water equivalent accumulated over a reporting period.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_snowfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>AmeriFlux FP-Standard base name: P_SNOW. AmeriFlux gives it in mm without saying whether snow depth or water equivalent is meant; it is taken here as water equivalent, as its parent Precipitation amount is, because AmeriFlux reports snow depth separately as D_SNOW (Snowpack depth, BERVO:0001572). Distinct from Snowfall measurement (BERVO:0001422), the snowfall forcing of EcoSIM and ATS as a rate; this term is the water equivalent accumulated over a reporting period. CF snowfall_amount (NVS.P07:CFSN0343/) expresses the same snowfall as mass per unit area (kg m-2).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:label>Snowfall amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -51283,6 +51384,463 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002946 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002946">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Atmospheric pressure at the lower boundary of the atmosphere (the land, water, or ice surface).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0327/"/>
+        <oboInOwl:hasRelatedSynonym>surface_air_pressure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_air_pressure. Distinct from general Atmospheric pressure (BERVO:0001375) at arbitrary altitude and Sea level air pressure (BERVO:0002947); EcoSIM hourly forcing form is Hourly surface atmospheric pressure (BERVO:0001351).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002947 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002947">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Atmospheric pressure reduced to mean sea level, commonly abbreviated MSLP.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Q9ZYSAOC/"/>
+        <oboInOwl:hasExactSynonym>MSLP</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>air_pressure_at_mean_sea_level</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_pressure_at_mean_sea_level.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Sea level air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002948 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002948">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of moist air per unit volume.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0013/"/>
+        <oboInOwl:hasRelatedSynonym>air_density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_density.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Air density</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002949 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002949">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Temperature that a parcel of air would attain if brought dry-adiabatically from its current pressure to a standard reference pressure (typically 1000 hPa).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0014/"/>
+        <oboInOwl:hasRelatedSynonym>air_potential_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_potential_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Air potential temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002950 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002950">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Rate of decrease of ambient air temperature with increasing vertical altitude.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0026/"/>
+        <oboInOwl:hasRelatedSynonym>air_temperature_lapse_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_temperature_lapse_rate. Positive when air temperature decreases with height.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Air temperature lapse rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>K.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002951 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002951">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of water vapor per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0313/"/>
+        <oboInOwl:hasRelatedSynonym>specific_humidity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: specific_humidity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Specific humidity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>kg{H2O}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002952 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002952">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Lowest temperature to which air can be cooled by adiabatic evaporation of water into it at constant pressure until saturation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0035/"/>
+        <oboInOwl:hasRelatedSynonym>wet_bulb_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: wet_bulb_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Wet-bulb temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002953 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002953">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Perceived ambient temperature accounting for the combined effects of air temperature, humidity, and optionally wind or solar radiation on human thermal comfort.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3BE43498/"/>
+        <oboInOwl:hasRelatedSynonym>apparent_air_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: apparent_air_temperature. Related to thermal-comfort indices such as Heat index (BERVO:0001921), Wind chill (BERVO:0001926), Temperature-humidity-wind index (BERVO:0001923), and Temperature-humidity-sun-wind index (BERVO:0001922). Note that CF apparent_air_temperature is defined piecewise (wind chill at or below 283.15 K, heat index above 299.817 K, air temperature in between, excluding solar radiation) and is thus narrower than this general term.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Apparent air temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002954 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002954">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Zonal (east-west) component of horizontal wind velocity, positive when blowing toward the east.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0653/"/>
+        <oboInOwl:hasRelatedSynonym>eastward_wind</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: eastward_wind. Distinct from Streamwise wind velocity (BERVO:0002270) and Crosswind velocity (BERVO:0002271), which are expressed in a streamline-rotated eddy-covariance frame rather than geophysical east/north coordinates.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Eastward wind velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002955 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002955">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Meridional (north-south) component of horizontal wind velocity, positive when blowing toward the north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0461/"/>
+        <oboInOwl:hasRelatedSynonym>northward_wind</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: northward_wind. Distinct from Streamwise wind velocity (BERVO:0002270) and Crosswind velocity (BERVO:0002271), which are expressed in a streamline-rotated eddy-covariance frame rather than geophysical east/north coordinates.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Northward wind velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002956 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002956">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertical component of air velocity in a geophysical coordinate frame, positive when directed upward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0109/"/>
+        <oboInOwl:hasRelatedSynonym>upward_air_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: upward_air_velocity. Distinct from Vertical wind velocity (BERVO:0002272), the streamline-rotated eddy-covariance component.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Upward air velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002957 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002957">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Aerodynamic roughness length scale characterizing the surface&apos;s resistance to turbulent exchange with the overlying atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0245/"/>
+        <oboInOwl:hasRelatedSynonym>surface_roughness_length</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_roughness_length. Related EcoSIM surface-specific roughness terms are Initial soil surface roughness height (BERVO:0000671), Canopy surface roughness height (BERVO:0000673), Canopy roughness height (BERVO:0000714), and Snowpack surface roughness (BERVO:0001314). Excludes Soil surface roughness height for calculating runoff velocity (BERVO:0000674), which is hydraulic roughness rather than aerodynamic z0.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface roughness length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002958 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002958">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Height above the zero-plane displacement level at which the extrapolated logarithmic mean wind profile vanishes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0247/"/>
+        <oboInOwl:hasRelatedSynonym>surface_roughness_length_for_momentum_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_roughness_length_for_momentum_in_air. Reference height is measured above Zero plane displacement height (BERVO:0000672).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface roughness length for momentum</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002959 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002959">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Height above the surface at which the extrapolated logarithmic mean air temperature profile equals the surface temperature.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0246/"/>
+        <oboInOwl:hasRelatedSynonym>surface_roughness_length_for_heat_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_roughness_length_for_heat_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface roughness length for heat</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002960 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002960">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Height above the surface at which the extrapolated logarithmic mean specific humidity profile equals the surface value.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QC18UPHB/"/>
+        <oboInOwl:hasRelatedSynonym>surface_roughness_length_for_humidity_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_roughness_length_for_humidity_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface roughness length for humidity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002961 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002961">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Dimensionless bulk transfer coefficient relating surface turbulent flux to near-surface wind speed and vertical property gradients.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0265/"/>
+        <oboInOwl:hasRelatedSynonym>surface_drag_coefficient_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_drag_coefficient_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface drag coefficient</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000227"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002962 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002962">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Dimensionless bulk transfer coefficient relating surface shear stress (momentum flux) to air density and the square of near-surface wind speed.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0264/"/>
+        <oboInOwl:hasRelatedSynonym>surface_drag_coefficient_for_momentum_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_drag_coefficient_for_momentum_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface drag coefficient for momentum</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000227"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002963 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002963">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Dimensionless bulk transfer coefficient (Stanton number) relating surface sensible heat flux to wind speed and the surface-to-air temperature difference.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0263/"/>
+        <oboInOwl:hasRelatedSynonym>surface_drag_coefficient_for_heat_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_drag_coefficient_for_heat_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Surface drag coefficient for heat</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000227"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002964 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002964">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of atmospheric precipitation in all water phases (liquid and solid) arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0453/"/>
+        <oboInOwl:hasRelatedSynonym>precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002965 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002965">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Depth of liquid water equivalent of atmospheric precipitation in all phases arriving at a horizontal surface per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0559/"/>
+        <oboInOwl:hasRelatedSynonym>lwe_precipitation_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_precipitation_rate. Distinct from Precipitation mass flux (BERVO:0002964, kg.m-2.s-1) and Rainfall rate (BERVO:0001909, liquid rain only).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Liquid water equivalent precipitation rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002966 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002966">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of liquid rain arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0409/"/>
+        <oboInOwl:hasRelatedSynonym>rainfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: rainfall_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Rainfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002967 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002967">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of solid snow precipitation arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0344/"/>
+        <oboInOwl:hasRelatedSynonym>snowfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: snowfall_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Snowfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002968 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002968">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Depth of liquid water equivalent of solid snow precipitation arriving at a horizontal surface per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0560/"/>
+        <oboInOwl:hasRelatedSynonym>lwe_snowfall_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_snowfall_rate. Liquid water equivalent depth per unit time, paralleling Rainfall rate (BERVO:0001909); parent Liquid water equivalent precipitation rate (BERVO:0002965) spells out LWE because Precipitation rate is already concept BERVO:8000503. Distinct from Snowfall measurement (BERVO:0001422), the EcoSIM/ATS snowfall forcing carrying both grid-cell volume rate (m3.h-1/{grid}) and m{SWE}.s-1.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
+        <rdfs:label>Snowfall rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
     </Class>
     
 
