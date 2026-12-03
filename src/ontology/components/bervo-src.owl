@@ -52205,7 +52205,7 @@
         <obo:IAO_0000115>Mass of water in all phases converted from liquid or solid to vapor at the surface and transferred into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/97T4F10I/"/>
         <oboInOwl:hasRelatedSynonym>surface_water_evaporation_flux</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_water_evaporation_flux. In CF, &quot;surface&quot; means the lower boundary of the atmosphere, so this covers total surface water evaporation rather than evaporation of open surface water bodies. Depth-rate counterpart is Evaporation flux (BERVO:0001946, mm.h-1).</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_water_evaporation_flux. In CF, &quot;surface&quot; means the lower boundary of the atmosphere, so this covers total evaporation at the surface rather than evaporation of open surface water bodies; CF explicitly excludes transpiration from vegetation, distinguishing this term from Evapotranspiration mass flux (BERVO:0002988). Depth-rate counterpart is Evaporation flux (BERVO:0001946, mm.h-1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:label>Surface evaporation mass flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
@@ -52376,6 +52376,7 @@
         <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000721"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
     </Class>
     
@@ -52395,6 +52396,7 @@
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000721"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000799"/>
     </Class>
     
