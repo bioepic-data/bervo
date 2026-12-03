@@ -50175,7 +50175,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Combined reproductive and floral-sex syndrome of a species, encompassing traits such as dichogamy, cleistogamy, dioecy, and monoecy.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 915.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 915. Composite syndrome combining sex expression (Flower sex, BERVO:0002877), temporal separation (Flower sex timing, BERVO:0002876), and mating traits such as cleistogamy.</rdfs:comment>
         <rdfs:label>Flower sexual syndrome</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -50260,10 +50260,10 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Mass of dissolved sugars per unit mass of floral nectar collected from an inflorescence, commonly measured by refractometry as sucrose-equivalent percent Brix.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1257. Commonly reported as percent Brix (g sugar per 100 g nectar); BERVO uses g.g-1.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1257. Commonly reported as percent Brix (g sugar per 100 g nectar); BERVO uses g{sugar}.g-1.</rdfs:comment>
         <rdfs:label>Inflorescence nectar sugar concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{sugar}.g-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001336"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001432"/>
@@ -50702,7 +50702,6 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002913">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Presence or categorical abundance of nectar offered by a flower to visitors.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Flower nectar availablity</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 3821.</rdfs:comment>
         <rdfs:label>Flower nectar availability</rdfs:label>
@@ -50842,7 +50841,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Linear length of the stalk (stipe or gynophore) supporting a flower or floral receptacle.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3982.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3982. measurement_ofs points to Flower because BERVO does not mint a separate Stipe/Gynophore concept.</rdfs:comment>
         <rdfs:label>Flower stipe length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
@@ -50860,7 +50859,7 @@
         <obo:IAO_0000115>Visible coloration of the stalk (stipe) supporting a flower.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Flower stipe colour</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3987.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3987. measurement_ofs points to Flower because BERVO does not mint a separate Stipe/Gynophore concept.</rdfs:comment>
         <rdfs:label>Flower stipe color</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -51047,7 +51046,7 @@
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000161"/>
     </Class>
     
 
@@ -51115,7 +51114,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000357"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
     </Class>
     
@@ -51143,7 +51142,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002938">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Sexual system of bryophyte gametophytes describing whether antheridia and archegonia occur on the same plant (monoicous) or separate plants (dioicous).</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Moss: arrangement of antheridia and archegonia on gametohytes</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Moss: arrangement of antheridia and archegonia on gametophytes</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 3419.</rdfs:comment>
         <rdfs:label>Bryophyte gametangia arrangement</rdfs:label>
@@ -51160,7 +51159,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002939">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Spatial arrangement of antheridia and archegonia on monoicous bryophyte gametophytes, such as autoicous, synoicous, paroicous, or cladautoicous.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Moss: arrangement of antheridia and archegonia on monoicous gametohytes</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Moss: arrangement of antheridia and archegonia on monoicous gametophytes</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>TRY trait ID: 3420.</rdfs:comment>
         <rdfs:label>Monoicous bryophyte gametangia arrangement</rdfs:label>
@@ -51221,7 +51220,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000357"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001446"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001446"/>
     </Class>
     
@@ -71297,7 +71296,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001432 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001432">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000402"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
         <obo:IAO_0000115>Sugar-rich aqueous fluid secreted by plant nectaries, typically within flowers or on vegetative organs, to attract pollinators or mutualistic defenders.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:label>Nectar</rdfs:label>
@@ -71318,6 +71317,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Modified leaf-like floral organ forming part of the corolla, often brightly colored or scented to attract pollinators.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Petal</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71336,6 +71336,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Inner perianth whorl of a flower composed of free or fused petals surrounding the reproductive organs.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Corolla</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71354,6 +71355,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Outer perianth whorl of a flower composed of free or fused sepals that encloses and protects the developing floral bud.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Calyx</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71427,6 +71429,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Main stalk supporting an inflorescence or a solitary flower.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Peduncle</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71445,6 +71448,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Flower-bearing secondary or ultimate axis of a branched inflorescence, such as a grass spikelet or palm inflorescence.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Rachilla</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71463,6 +71467,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Central axis of an inflorescence bearing flowers, spikelets, or lateral branches above the peduncle.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Inflorescence rachis</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71475,6 +71480,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001352"/>
         <obo:IAO_0000115>Modified or specialized leaf associated with a flower, inflorescence, or cone.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part (sterile perianth/axis organ) rather than Reproductive structure, which holds fertile reproductive organs.</rdfs:comment>
         <rdfs:label>Bract</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71499,6 +71505,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001352"/>
         <obo:IAO_0000115>Haploid multicellular generation of a plant life cycle that produces gametes via mitosis, forming the dominant photosynthetic plant body in bryophytes.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part as the closest available parent in BERVO; in bryophytes the gametophyte is the dominant free-living plant body rather than a sub-organ part.</rdfs:comment>
         <rdfs:label>Gametophyte</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -71536,6 +71543,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001352"/>
         <obo:IAO_0000115>Filamentous or thalloid juvenile stage of a bryophyte gametophyte that develops directly from a germinating spore.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
+        <rdfs:comment>Placed under Plant part as the closest available parent in BERVO; represents the juvenile filamentous or thalloid stage of a bryophyte gametophyte.</rdfs:comment>
         <rdfs:label>Protonema</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
