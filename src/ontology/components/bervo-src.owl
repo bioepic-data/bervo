@@ -34432,10 +34432,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002003">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Density of seawater at its in situ salinity and temperature but at atmospheric pressure, minus 1000 kg m-3.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0332"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/sigma_t"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_sigma_t</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>sigma t</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Sigma-t&quot;: Density of seawater calculated with in situ salinity and temperature, but pressure equal to zero, rather than the in situ pressure, and 1000 kg/m^3 is subtracted. Defined as (S,T)-1000 kg m-3, where (S,T) is the density of a sample of seawater at temperature T and salinity S, measured in kg m-3, at standard atmospheric pressure.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Sigma-t&quot;: Density of seawater calculated with in situ salinity and temperature, but pressure equal to zero, rather than the in situ pressure, and 1000 kg/m^3 is subtracted. Defined as (S,T)-1000 kg m-3, where (S,T) is the density of a sample of seawater at temperature T and salinity S, measured in kg m-3, at standard atmospheric pressure. CF standard name: sea_water_sigma_t.</rdfs:comment>
         <rdfs:label>Sigma-t</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
@@ -54193,7 +54195,7 @@
         <obo:IAO_0000115>In-situ mass per unit volume of seawater at its ambient temperature, salinity, and pressure.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0393"/>
         <oboInOwl:hasRelatedSynonym>sea_water_density</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: sea_water_density. Distinct from Sea water potential density (BERVO:0003083) and Sea water sigma-t (BERVO:0003084).</rdfs:comment>
+        <rdfs:comment>CF standard name: sea_water_density. Distinct from Sea water potential density (BERVO:0003083) and Sigma-t (BERVO:0002003).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
         <rdfs:label>Sea water density</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
@@ -54218,25 +54220,6 @@
         <rdfs:label>Sea water potential density</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
-        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0003084 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003084">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Density of seawater at atmospheric surface pressure having the same in-situ temperature and salinity, minus 1000 kg m-3.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0332"/>
-        <oboInOwl:hasRelatedSynonym>sea_water_sigma_t</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: sea_water_sigma_t.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
-        <rdfs:label>Sea water sigma-t</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
