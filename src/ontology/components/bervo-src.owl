@@ -10532,7 +10532,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000604">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The fraction of incident shortwave solar radiation reflected by vegetation canopy surfaces back to the atmosphere. This dimensionless canopy albedo depends on leaf optical properties, canopy architecture, and solar angle, determining surface reflectance characteristics in Earth system energy balance calculations.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Z3R8636B"/>
         <oboInOwl:hasRelatedSynonym>RadSWLeafAlbedo_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>canopy_albedo</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Canopy shortwave albedo</rdfs:label>
@@ -10605,7 +10607,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000609">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The canopy temperature in Celsius following energy and water exchange calculations between plant canopy and atmospheric air. This temperature measurement represents the thermal state of vegetation and influences physiological processes including photosynthesis, respiration, and transpiration rates.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0786"/>
         <oboInOwl:hasRelatedSynonym>TdegCCanopy_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>canopy_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name canopy_temperature (NVS.P07:CFSN0786) refers to bulk canopy temperature rather than radiometric surface skin temperature (see Radiometric canopy surface temperature, BERVO:0002322).</rdfs:comment>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Canopy temperature</rdfs:label>
@@ -11943,9 +11948,12 @@
     <!-- https://w3id.org/bervo/BERVO_0000673 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000673">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002957"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>The characteristic height representing vegetation roughness effects on atmospheric turbulence and momentum transfer processes. This roughness height determines aerodynamic resistance and influences wind profiles, heat transfer, and mass exchange between vegetation and atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/MQ4AZVM2"/>
         <oboInOwl:hasRelatedSynonym>RoughHeight_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_roughness_length_due_to_vegetation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>LandSurfDataType.txt</rdfs:comment>
         <rdfs:label>Canopy surface roughness height</rdfs:label>
@@ -32220,11 +32228,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001879">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>One-sided green leaf area of a plant canopy per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0601"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/leafAreaIndex"/>
         <oboInOwl:hasRelatedSynonym>LAI</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-LAI</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>tlai_day_pft</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-LAI [m2 m-2]. In the ATS-EcoSIM coupling it is written into EcoSIM tlai_day_pft, the daily leaf area index of the prescribed phenology, divided evenly among the active plant functional types. ODM2 variable name concept &quot;Leaf area index (LAI)&quot;: Leaf area index (LAI) is a dimensionless quantity that characterizes plant canopies. It is defined as the one-sided green leaf area per unit ground surface area (LAI = leaf area / ground area, m2 / m2) in broadleaf canopies. AmeriFlux BADM variable name: LAI. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: LAI_TOT, LAI_O_DEC, LAI_O_EVG, LAI_U. AmeriFlux&apos;s LAI_CANOPY_TYPE (Total, Overstory, Understory) and the leaf habit go in contexts. LAI_TYPE PAI is Plant area index (BERVO:0001890) and GAI is Green area index. AmeriFlux BADM LAI_TYPE value: LAI.</rdfs:comment>
+        <rdfs:comment>ATS: surface-LAI [m2 m-2]. In the ATS-EcoSIM coupling it is written into EcoSIM tlai_day_pft, the daily leaf area index of the prescribed phenology, divided evenly among the active plant functional types. ODM2 variable name concept &quot;Leaf area index (LAI)&quot;: Leaf area index (LAI) is a dimensionless quantity that characterizes plant canopies. It is defined as the one-sided green leaf area per unit ground surface area (LAI = leaf area / ground area, m2 / m2) in broadleaf canopies. AmeriFlux BADM variable name: LAI. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: LAI_TOT, LAI_O_DEC, LAI_O_EVG, LAI_U. AmeriFlux&apos;s LAI_CANOPY_TYPE (Total, Overstory, Understory) and the leaf habit go in contexts. LAI_TYPE PAI is Plant area index (BERVO:0001890) and GAI is Green area index. AmeriFlux BADM LAI_TYPE value: LAI. CF standard name leaf_area_index (NVS.P07:CFSN0601) is not recorded as a synonym because Leaf area index is the label of concept BERVO:8000164.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:comment>PlantTraitDataType.txt</rdfs:comment>
         <rdfs:label>Canopy leaf area index</rdfs:label>
@@ -32295,11 +32304,13 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001883">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Fraction of a horizontal ground area covered by the vertical projection of vegetation, without regard to the taxa that compose it.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0090"/>
         <oboInOwl:hasExactSynonym>FVC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>vegetation cover fraction</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>canopy cover</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>crown cover</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fractional cover</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>vegetation_area_fraction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 18 2026), CHESS gap analysis for issue #29</rdfs:comment>
         <rdfs:comment>TRY trait ID: 480. CHESS: Vegetation_Cover, Cover_Percent, FractionalCover. Percent area covered by specified plant (BERVO:0001834) is the per-taxon form. Unvegetated cover (BERVO:0001975) is its complement: the two sum to 1. Distinct from Canopy closure (BERVO:0001968), which measures hemispherical sky obscuration from below.</rdfs:comment>
         <rdfs:label>Fractional vegetation cover</rdfs:label>
@@ -33733,8 +33744,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001962">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
         <obo:IAO_0000115>Rate at which primary producers fix carbon from carbon dioxide, per unit area, including the carbon they later respire.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/48CPRT6U"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/primaryProductivityGross"/>
         <oboInOwl:hasExactSynonym>GPP</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>gross_primary_productivity_of_biomass_expressed_as_carbon</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Primary productivity, gross&quot;: Rate at which an ecosystem accumulates energy by fixation of sunlight, including that consumed by the ecosystem. AmeriFlux FP-Standard base name: GPP, reported in umol.m-2.s-1 of carbon dioxide.</rdfs:comment>
         <rdfs:label>Gross primary production rate</rdfs:label>
@@ -33790,9 +33803,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001965">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of carbon dioxide release from soil by roots and soil organisms, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RTIXFQZ3"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/soilRespiration"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_respiration_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Soil respiration&quot;: Soil respiration refers to the production of carbon dioxide when soil organisms respire. This includes respiration of plant roots, the rhizosphere, microbes and fauna.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Soil respiration&quot;: Soil respiration refers to the production of carbon dioxide when soil organisms respire. This includes respiration of plant roots, the rhizosphere, microbes and fauna. CF standard name surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_respiration_in_soil (NVS.P07:RTIXFQZ3) expresses this upward flux as carbon mass (kg{C}.m-2.s-1) rather than molar CO2 flux (umol.m-2.s-1).</rdfs:comment>
         <rdfs:label>Soil respiration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
@@ -33824,9 +33839,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001967">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Height of the top of a plant canopy above the ground surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0739"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/canopyHeight"/>
         <oboInOwl:hasRelatedSynonym>HEIGHTC</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Plot canopy height</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>canopy_height</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 3</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Canopy height&quot;: Forest canopy density and height are used as variables in a number of environmental applications, such as biomass estimation, vegetation coverage, and biodiversity determination. Canopy density, or canopy cover, is the ratio of vegetation to ground as seen from the air. Canopy height measures how far above the ground the top of the canopy is. Lidar can be used to determine both of these variables. AmeriFlux BADM variable name: HEIGHTC. Legacy BADM variables mapped here, with the variant in contexts or qualifiers: HEIGHTC_U. Understory canopy height is this term with Understory in contexts. TRY trait ID: 4025.</rdfs:comment>
         <rdfs:label>Canopy height</rdfs:label>
@@ -33860,8 +33877,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001969">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000049"/>
         <obo:IAO_0000115>Spectral vegetation index equal to the difference between near-infrared and red reflectance divided by their sum, (NIR - red) / (NIR + red), ranging from -1 to 1 and rising with the amount of green vegetation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0775"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/NDVI"/>
         <oboInOwl:hasExactSynonym>NDVI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>normalized_difference_vegetation_index</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 3</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;NDVI&quot;: Normalized difference vegetation index. AmeriFlux FP-Standard base name: NDVI.</rdfs:comment>
         <rdfs:label>Normalized difference vegetation index</rdfs:label>
@@ -33949,7 +33968,7 @@
         <obo:IAO_0000115>Depth of the precipitation that passes through gaps in a plant canopy or drips from it to the ground, over a period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/throughfall"/>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 3</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Throughfall&quot;: In Hydrology, throughfall is the process which describes how wet leaves shed excess water onto the ground surface. These drops have greater erosive power because they are heavier than rain drops. Furthermore, where there is a high canopy, falling drops may reach terminal velocity, about 8 metres (26 ft), thus maximizing the drop&apos;s erosive potential. AmeriFlux FP-Standard base name: THROUGHFALL. The code is not recorded as a synonym because it differs from the label only in case.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Throughfall&quot;: In Hydrology, throughfall is the process which describes how wet leaves shed excess water onto the ground surface. These drops have greater erosive power because they are heavier than rain drops. Furthermore, where there is a high canopy, falling drops may reach terminal velocity, about 8 metres (26 ft), thus maximizing the drop&apos;s erosive potential. AmeriFlux FP-Standard base name: THROUGHFALL. The code is not recorded as a synonym because it differs from the label only in case. Mass-flux counterpart is Canopy throughfall mass flux (BERVO:0003001, NVS.P07:CFV8N7).</rdfs:comment>
         <rdfs:label>Throughfall</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
@@ -37723,7 +37742,7 @@
         <oboInOwl:hasExactSynonym>area-based leaf carbon content</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf carbon (C) content per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 570.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 570. Distinct from Leaf carbon stock (BERVO:0003019, NVS.P07:IBL3SXY3), which carries the same unit string (g{C}.m-2) but is expressed per unit horizontal ground area rather than one-sided leaf area.</rdfs:comment>
         <rdfs:label>Leaf carbon content per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
@@ -37742,7 +37761,7 @@
         <oboInOwl:hasExactSynonym>area-based leaf nitrogen content</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf nitrogen (N) content per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 50.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 50. Distinct from Leaf nitrogen stock (BERVO:0003025, NVS.P07:VANF5FEN), which carries the same unit string (g{N}.m-2) but is expressed per unit horizontal ground area rather than one-sided leaf area.</rdfs:comment>
         <rdfs:label>Leaf nitrogen content per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
@@ -38076,7 +38095,7 @@
         <obo:IAO_0000115>Net vertical transfer of methane between a surface and the atmosphere, per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>CH4 flux</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>No ODM2 name.</rdfs:comment>
+        <rdfs:comment>No ODM2 name. Wetland biological mass-flux counterpart is Wetland biological methane emission mass flux (BERVO:0003014, NVS.P07:76LWI9UK, kg{CH4}.m-2.s-1).</rdfs:comment>
         <rdfs:label>Methane flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
@@ -38094,7 +38113,7 @@
         <obo:IAO_0000115>Net vertical transfer of nitrous oxide between a surface and the atmosphere, per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>N2O flux</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>No ODM2 name.</rdfs:comment>
+        <rdfs:comment>No ODM2 name. Terrestrial nitrogen-mass-flux counterpart is Terrestrial nitrous oxide nitrogen emission mass flux (BERVO:0003015, NVS.P07:XDKKUOHY, kg{N}.m-2.s-1).</rdfs:comment>
         <rdfs:label>Nitrous oxide flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
@@ -39415,8 +39434,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002280">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000029"/>
         <obo:IAO_0000115>Fraction of the incoming radiation in the 400 to 700 nm waveband that a canopy absorbs.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5D73T768"/>
         <oboInOwl:hasRelatedSynonym>FAPAR</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fPAR</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>fraction_of_surface_downwelling_photosynthetic_radiative_flux_absorbed_by_vegetation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: FAPAR. AmeriFlux reports it in percent. The EcoSIM per-plant-type Fraction of incoming photosynthetically active radiation absorbed by canopy (BERVO:0000572) sits beneath this term as an additional parent.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:label>Fraction of absorbed photosynthetically active radiation</rdfs:label>
@@ -40406,6 +40427,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002341">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of production of new aboveground plant mass, net of autotrophic respiration, per unit ground area, usually summed over a year.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>ANPP</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
@@ -40424,6 +40446,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002342">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of production of new root and other belowground plant mass, net of autotrophic respiration, per unit ground area, usually summed over a year.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>BNPP</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Belowground plant organ growth: belowground plant organ dry mass production per ground area per year</oboInOwl:hasRelatedSynonym>
@@ -40447,7 +40470,7 @@
         <oboInOwl:hasRelatedSynonym>AG_LIT_PROD_TOT</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Litterfall per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 768. Legacy BADM variable name: AG_LIT_PROD_TOT.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 768. Legacy BADM variable name: AG_LIT_PROD_TOT. Carbon-only flux into both surface and subsurface litter is Carbon mass flux from vegetation to litter (BERVO:0003016, NVS.P07:MGOP5BFS).</rdfs:comment>
         <rdfs:label>Litterfall rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>g.m-2.a-1</bervo:BERVO_has_unit>
@@ -40512,7 +40535,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002347">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Net accumulation of organic carbon in an ecosystem per unit ground area and time, gross primary production less ecosystem respiration, usually summed over a year.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/MAZDFAP6"/>
         <oboInOwl:hasRelatedSynonym>NEP</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>net_ecosystem_production_expressed_as_carbon_per_unit_area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:comment>Legacy BADM variable name: NEP. Estimated biometrically or from eddy covariance fluxes. Close in magnitude and opposite in sign to Net ecosystem exchange (BERVO:0002258) summed over the same period, where carbon leaves the ecosystem only as carbon dioxide.</rdfs:comment>
         <rdfs:label>Net ecosystem production</rdfs:label>
@@ -40576,7 +40601,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002351">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000016"/>
         <obo:IAO_0000115>Depth below the soil surface of the active roots of a plant community, reported as a statistic such as the mean or maximum.</obo:IAO_0000115>
-        <rdfs:comment>AmeriFlux BADM variable name: ROOT_DEPTH. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Distinct from Rootable soil depth (BERVO:0002173), the depth roots could reach before an obstacle.</rdfs:comment>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0414"/>
+        <rdfs:comment>AmeriFlux BADM variable name: ROOT_DEPTH. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Distinct from Rootable soil depth (BERVO:0002173), the depth roots could reach before an obstacle. CF standard name root_depth (NVS.P07:CFSN0414) is narrower in specifying maximum soil depth reached by plant roots for moisture extraction rather than any summary statistic (mean or maximum); it is not recorded as a synonym because ROOT_DEPTH is already a synonym of Rootable soil depth (BERVO:0002173); distinct from individual-plant Plant rooting depth (BERVO:0002418).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Rooting depth</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -40660,10 +40686,11 @@
     <!-- https://w3id.org/bervo/BERVO_0002356 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002356">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003024"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
         <obo:IAO_0000115>Mass of organic carbon in the soil per unit ground area, summed over a stated depth interval.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_C_ORG</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_C_ORG. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval.</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_C_ORG. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BERVO treats the depth interval as dataset metadata (AmeriFlux SOIL_STOCK_PROFILE_MIN/MAX) rather than part of the term, aligning this term hierarchically with the CF soil-column stock terms.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil organic carbon stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -40679,8 +40706,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002357">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
         <obo:IAO_0000115>Mass of nitrogen in all forms in the soil per unit ground area, summed over a stated depth interval.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/98PAWYYW"/>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_N_TOT</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_N_TOT. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>soil_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_N_TOT. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BERVO treats the depth interval as dataset metadata (AmeriFlux SOIL_STOCK_PROFILE_MIN/MAX) rather than part of the term, aligning this term hierarchically with the CF soil-column stock terms.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil total nitrogen stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -40697,7 +40726,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
         <obo:IAO_0000115>Mass of ammonium in the soil per unit ground area, summed over a stated depth interval.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_NH4</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_NH4. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BADM gives the unit as g NH4 m-2, the mass of the ion rather than of its nitrogen.</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_NH4. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BADM gives the unit as g NH4 m-2, the mass of the ion rather than of its nitrogen. Nitrogen-mass counterpart (expressed as N rather than NH4) is Soil ammonium nitrogen stock (BERVO:0003030, NVS.P07:0BQOFLV8).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil ammonium stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -40714,7 +40743,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
         <obo:IAO_0000115>Mass of nitrate in the soil per unit ground area, summed over a stated depth interval.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_NO3</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_NO3. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BADM gives the unit as g NO3 m-2, the mass of the ion rather than of its nitrogen.</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_NO3. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BADM gives the unit as g NO3 m-2, the mass of the ion rather than of its nitrogen. Nitrogen-mass counterpart (expressed as N rather than NO3) is Soil nitrate nitrogen stock (BERVO:0003031, NVS.P07:6VER43BY).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil nitrate stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -43678,9 +43707,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002520">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of nitrogen in plant material per unit ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UD9LI0GN"/>
         <oboInOwl:hasExactSynonym>plant nitrogen pool</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>vegetation_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), after Vegetation biomass (BERVO:0001970), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 451, 455, 468, 501, 528, 1502, 2787. Organ and status go in contexts. The nitrogen counterpart of Vegetation biomass (BERVO:0001970). Distinct from Leaf nitrogen content per unit area (BERVO:0002187), which is per unit leaf area. Vegetation carbon stock (BERVO:0002536) is its carbon counterpart.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 451, 455, 468, 501, 528, 1502, 2787. Organ and status go in contexts. The nitrogen counterpart of Vegetation biomass (BERVO:0001970). Distinct from Leaf nitrogen content per unit area (BERVO:0002187), which is per unit leaf area. Vegetation carbon stock (BERVO:0002536) is its carbon counterpart. CF organ-level nitrogen stocks now have dedicated subclasses (Leaf/Stem/Root nitrogen stock, BERVO:0003025-0003027); organ and status in contexts remain for the TRY variants.</rdfs:comment>
         <rdfs:label>Vegetation nitrogen stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
@@ -43958,9 +43989,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002536">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of carbon in plant material per unit ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DU3JLVHM"/>
         <oboInOwl:hasExactSynonym>plant carbon pool</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>vegetation_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), after Vegetation nitrogen stock (BERVO:0002520), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 1498, 1761, 2017, 2273, 2529. Organ and status go in contexts. The carbon counterpart of Vegetation biomass (BERVO:0001970) and Vegetation nitrogen stock (BERVO:0002520).</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 1498, 1761, 2017, 2273, 2529. Organ and status go in contexts. The carbon counterpart of Vegetation biomass (BERVO:0001970) and Vegetation nitrogen stock (BERVO:0002520). CF organ-level carbon stocks now have dedicated subclasses (Leaf/Stem/Root carbon stock, BERVO:0003019-0003021); organ and status in contexts remain for the TRY variants.</rdfs:comment>
         <rdfs:label>Vegetation carbon stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
@@ -47139,7 +47172,7 @@
         <obo:IAO_0000115>Mass of liquid water contained in canopy foliage per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Crown (canopy) water content per ground area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; the quantity is foliage water only, excluding woody parts (branches and stems); kept as a canopy-specific term because BERVO has no vegetation-level water content per ground area term; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602).</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3396. Computed in TRY as leaf water content * LAI; the quantity is foliage water only, excluding woody parts (branches and stems); kept as a canopy-specific term because BERVO has no vegetation-level water content per ground area term; distinct from EcoSIM&apos;s Canopy water content associated with dry matter (BERVO:0000593) and Total canopy water content stored in dry matter (BERVO:0000602). Distinct from Canopy intercepted water mass content (BERVO:0002999, NVS.P07:CFSN0740), which is intercepted water on outer canopy surfaces rather than internal foliage water.</rdfs:comment>
         <rdfs:label>Canopy water content per ground area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{H2O}.m-2</bervo:BERVO_has_unit>
@@ -52464,6 +52497,690 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002999 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002999">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Mass of intercepted water in all phases (liquid, ice, and snow) retained on vegetation canopy surfaces per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0740"/>
+        <oboInOwl:hasRelatedSynonym>canopy_water_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: canopy_water_amount. Distinct from Canopy water content per ground area (BERVO:0002707, internal foliage water) and EcoSIM Canopy held water content (BERVO:0000579, m3/{grid}). Liquid-water-equivalent thickness counterpart is Canopy intercepted water liquid water equivalent thickness (BERVO:0003000).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Canopy intercepted water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003000 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003000">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Vertical depth of liquid water equivalent to the mass of intercepted water in all phases retained on vegetation canopy surfaces per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0562"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_canopy_water_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_thickness_of_canopy_water_amount. Equivalent to Canopy intercepted water mass content (BERVO:0002999) divided by liquid water density. Distinct from Canopy rainfall interception (BERVO:0002705, cumulative intercepted rainfall depth evaporated from the canopy).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Canopy intercepted water liquid water equivalent thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003001 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003001">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of precipitation reaching the ground directly through spaces in a vegetation canopy or as drip from leaves, twigs, and stems per unit horizontal area and time, excluding snowmelt.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N7"/>
+        <oboInOwl:hasRelatedSynonym>canopy_throughfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: canopy_throughfall_flux. Depth counterpart is Throughfall (BERVO:0001974, mm).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Canopy throughfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003002 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003002">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of atmospheric precipitation in all phases arriving onto vegetation canopy surfaces per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11S6"/>
+        <oboInOwl:hasRelatedSynonym>precipitation_flux_onto_canopy</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: precipitation_flux_onto_canopy.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Precipitation mass flux onto canopy</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003003 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003003">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001883"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Fraction of a horizontal ground area covered by actively photosynthesizing (non-dormant, green) vegetation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/HVC9X2PY"/>
+        <oboInOwl:hasRelatedSynonym>photosynthesizing_vegetation_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: photosynthesizing_vegetation_area_fraction. Follows the CF area_fraction convention (fraction of horizontal grid-cell/ground area, matching green vegetation fraction fg in Gutman &amp; Ignatov, 1998) rather than a fraction of vegetated area alone.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Photosynthesizing vegetation area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003004 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003004">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <obo:IAO_0000115>Rate at which autotrophs synthesize new biomass expressed as carbon mass per unit horizontal area and time, equal to gross primary production minus autotrophic respiration.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5M3131AO"/>
+        <oboInOwl:hasRelatedSynonym>NPP</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>net_primary_productivity_of_biomass_expressed_as_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon. Distinct from EcoSIM Total net primary productivity (BERVO:0000353, g{C}.h-1/{grid}) and Cumulative ecosystem net primary productivity (BERVO:0000007, g{C}/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Net primary production rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000546"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>g{C}.m-2.d-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003005 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003005">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Net downward mass transfer of carbon dioxide expressed as carbon from the atmosphere to the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/AJ3DRJDQ"/>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon. In CF, this total flux also encompasses riverine carbon exported from land to ocean. Positive downward (into the surface), opposite in sign convention to AmeriFlux Net ecosystem exchange (BERVO:0002258, umol.m-2.s-1, positive upward).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Surface net downward carbon dioxide carbon mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003006 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003006">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003005"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Net downward mass flux of carbon dioxide expressed as carbon into land due to all land processes per unit horizontal area and time, encompassing photosynthesis, plant and soil respiration, grazing, crop harvesting, natural fires, and anthropogenic land-use change.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A47"/>
+        <oboInOwl:hasRelatedSynonym>NBP</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_all_land_processes</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_all_land_processes. Distinct from EcoSIM Cumulative net biome production (BERVO:0000019, g{C}/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Net biome production</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000043"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>g{C}.m-2.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003007 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003007">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by plant respiration (aboveground and belowground) per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/067HJZRA"/>
+        <oboInOwl:hasRelatedSynonym>plant respiration carbon flux</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration. Distinct from EcoSIM Cumulative ecosystem autotrophic respiration (BERVO:0000006, g{C}/{grid}) and Total autotrophic respiration (BERVO:0000355, g{C}/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Autotrophic respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003008 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003008">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by heterotrophic organisms (animals and decomposers above and within the soil) per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PPMSXAF8"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_heterotrophic_respiration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_heterotrophic_respiration. Distinct from EcoSIM Heterotrophic respiration as carbon dioxide (BERVO:0000009, g{C}.h-1/{grid}) and Cumulative ecosystem heterotrophic respiration (BERVO:0000008, g{C}/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Heterotrophic respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003009 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003009">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003007"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by plant respiration supporting the synthesis of new biomass per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/65PHTU2D"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_for_biomass_growth</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_for_biomass_growth.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Plant growth respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003010 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003010">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003007"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by plant respiration supporting the maintenance of existing living biomass per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FBG5PV67"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_for_biomass_maintenance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_for_biomass_maintenance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Plant maintenance respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003011 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003011">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003007"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by autotrophic respiration in plant leaves per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/INRMMT8S"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_leaves</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_leaves.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Leaf respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003012 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003012">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003007"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by autotrophic respiration in plant roots per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/16ZV88FT"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_roots</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_roots. Distinct from EcoSIM Root autotrophic respiration (BERVO:0000434, g{C}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Root respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000171"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003013 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003013">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003007"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon released to the atmosphere by autotrophic respiration in plant stems per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7231AYLJ"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_stems</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_stems.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Stem respiration carbon flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003014 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003014">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of methane emitted to the atmosphere from biological production in wetlands per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/76LWI9UK"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_methane_due_to_emission_from_wetland_biological_production</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_methane_due_to_emission_from_wetland_biological_production. Expressed as total CH4 molecular mass per unit area and time; molar total surface counterpart is Methane flux (BERVO:0002205, nmol.m-2.s-1|umol.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Wetland biological methane emission mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_has_unit>kg{CH4}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000732"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003015 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003015">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of nitrous oxide expressed as nitrogen emitted to the atmosphere from vegetation, litter, and soil per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XDKKUOHY"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_nitrous_oxide_expressed_as_nitrogen_out_of_vegetation_and_litter_and_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_nitrous_oxide_expressed_as_nitrogen_out_of_vegetation_and_litter_and_soil. Molar total surface counterpart is Nitrous oxide flux (BERVO:0002206, nmol.m-2.s-1|umol.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Terrestrial nitrous oxide nitrogen emission mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000017"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003016 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003016">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass of carbon transferred from living vegetation into fine litter (in or above the soil) per unit horizontal area and time due to plant mortality and senescence.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/MGOP5BFS"/>
+        <oboInOwl:hasRelatedSynonym>mass_flux_of_carbon_into_litter_from_vegetation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_flux_of_carbon_into_litter_from_vegetation. Distinct from Litterfall rate (BERVO:0002343, aboveground plant material falling to the ground in dry mass or carbon mass) and EcoSIM Total litterfall carbon (BERVO:0000899, g/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Carbon mass flux from vegetation to litter</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003017 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003017">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass of carbon transferred from dead plant litter into the soil carbon pool per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A5"/>
+        <oboInOwl:hasRelatedSynonym>carbon_mass_flux_into_soil_from_litter</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: carbon_mass_flux_into_soil_from_litter.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Carbon mass flux from litter to soil</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003018 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003018">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass of nitrogen transferred from living vegetation into fine litter (in or above the soil) per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Q208CGIT"/>
+        <oboInOwl:hasRelatedSynonym>nitrogen_mass_flux_into_litter_from_vegetation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: nitrogen_mass_flux_into_litter_from_vegetation.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Nitrogen mass flux from vegetation to litter</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003019 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003019">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of carbon stored in living plant leaves per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IBL3SXY3"/>
+        <oboInOwl:hasRelatedSynonym>leaf_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: leaf_mass_content_of_carbon. Distinct from Leaf carbon content per unit area (BERVO:0002186), which is expressed per unit one-sided leaf area rather than ground area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Leaf carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003020 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003020">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of carbon stored in living plant stems per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QHQLM3BE"/>
+        <oboInOwl:hasRelatedSynonym>stem_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stem_mass_content_of_carbon.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Stem carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003021 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003021">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of carbon stored in living plant roots per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UKJ8WY6A"/>
+        <oboInOwl:hasRelatedSynonym>root_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: root_mass_content_of_carbon.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Root carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000171"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003022 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003022">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of carbon stored in dead fine plant litter (both above and within the soil) per unit horizontal ground area, excluding coarse woody debris.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Z8MNYOFO"/>
+        <oboInOwl:hasRelatedSynonym>litter_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: litter_mass_content_of_carbon. Sum of surface and subsurface litter carbon in CF; distinct from Initial surface litter carbon (BERVO:0001642) and Coarse woody debris carbon stock (BERVO:0003023).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Litter carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003023 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003023">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of carbon stored in dead coarse woody organic matter per unit horizontal ground area, excluding fine litter.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QDSSNHQK"/>
+        <oboInOwl:hasRelatedSynonym>wood_debris_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: wood_debris_mass_content_of_carbon. Distinct from Litter carbon stock (BERVO:0003022).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Coarse woody debris carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001304"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003024 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003024">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of carbon stored in the soil column per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QKPDOSQJ"/>
+        <oboInOwl:hasRelatedSynonym>soil_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_mass_content_of_carbon. Encompasses total soil carbon; organic-only subclass is Soil organic carbon stock (BERVO:0002356).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Soil carbon stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003025 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003025">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of nitrogen stored in living plant leaves per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VANF5FEN"/>
+        <oboInOwl:hasRelatedSynonym>leaf_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: leaf_mass_content_of_nitrogen. Distinct from Leaf nitrogen content per unit area (BERVO:0002187), which is expressed per unit one-sided leaf area rather than ground area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Leaf nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003026 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003026">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of nitrogen stored in living plant stems per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PB6R50XR"/>
+        <oboInOwl:hasRelatedSynonym>stem_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stem_mass_content_of_nitrogen.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Stem nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003027 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003027">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of nitrogen stored in living plant roots per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Q0PYW5XC"/>
+        <oboInOwl:hasRelatedSynonym>root_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: root_mass_content_of_nitrogen.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Root nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000171"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003028 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003028">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of nitrogen stored in dead fine plant litter (both above and within the soil) per unit horizontal ground area, excluding coarse woody debris.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TT8F17ZI"/>
+        <oboInOwl:hasRelatedSynonym>litter_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: litter_mass_content_of_nitrogen. Sum of surface and subsurface litter nitrogen in CF; distinct from Initial surface litter nitrogen (BERVO:0001643).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Litter nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003029 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003029">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002357"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of inorganic nitrogen compounds (chiefly ammonium and nitrate) expressed as nitrogen stored in the soil column per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/W1LJC4B0"/>
+        <oboInOwl:hasRelatedSynonym>soil_mass_content_of_inorganic_nitrogen_expressed_as_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_mass_content_of_inorganic_nitrogen_expressed_as_nitrogen. In CF, equal to the sum of Soil ammonium nitrogen stock (BERVO:0003030) and Soil nitrate nitrogen stock (BERVO:0003031).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Soil inorganic nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003030 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003030">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003029"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of inorganic ammonium (NH4+) expressed as nitrogen stored in the soil column per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/0BQOFLV8"/>
+        <oboInOwl:hasRelatedSynonym>soil_mass_content_of_inorganic_ammonium_expressed_as_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_mass_content_of_inorganic_ammonium_expressed_as_nitrogen. Expressed as elemental N mass; NH4-ion mass counterpart is Soil ammonium stock (BERVO:0002358, g{NH4}.m-2).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Soil ammonium nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000113"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003031 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003031">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003029"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of inorganic nitrate (NO3-) expressed as nitrogen stored in the soil column per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6VER43BY"/>
+        <oboInOwl:hasRelatedSynonym>soil_mass_content_of_inorganic_nitrate_expressed_as_nitrogen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_mass_content_of_inorganic_nitrate_expressed_as_nitrogen. Expressed as elemental N mass; NO3-ion mass counterpart is Soil nitrate stock (BERVO:0002359, g{NO3}.m-2).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
+        <rdfs:label>Soil nitrate nitrogen stock</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
     </Class>
     
 
