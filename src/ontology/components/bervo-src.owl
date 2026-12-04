@@ -33387,7 +33387,7 @@
         <oboInOwl:hasRelatedSynonym>TAU</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>wind stress</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Momentum flux&quot;: Momentum flux. ODM2 variable name concept &quot;Wind stress&quot;: Drag or trangential force per unit area exerted on a surface by the adjacent layer of moving air. AmeriFlux FP-Standard base name: TAU. AmeriFlux reports it in kg m-1 s-2, equal to N m-2.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Momentum flux&quot;: Momentum flux. ODM2 variable name concept &quot;Wind stress&quot;: Drag or trangential force per unit area exerted on a surface by the adjacent layer of moving air. AmeriFlux FP-Standard base name: TAU. AmeriFlux reports it in kg m-1 s-2, equal to N m-2. Directional CF vector components are Surface downward eastward wind stress (BERVO:0003117, NVS.P07:CFSN0296) and Surface downward northward wind stress (BERVO:0003118, NVS.P07:CFSN0300).</rdfs:comment>
         <rdfs:label>Momentum flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
         <bervo:BERVO_has_unit>N.m-2</bervo:BERVO_has_unit>
@@ -34292,7 +34292,7 @@
         <obo:IAO_0000115>Vertical distance from a water surface to the bottom of the water body at a point.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/waterDepth"/>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Water depth&quot;: Water depth is the distance between the water surface and the bottom of the water body at a specific location specified by the site location and offset.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Water depth&quot;: Water depth is the distance between the water surface and the bottom of the water body at a specific location specified by the site location and offset. Ocean-specific subclass is Sea floor depth below sea surface (BERVO:0003098, NVS.P07:CFV13N17).</rdfs:comment>
         <rdfs:label>Water depth</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
@@ -54350,6 +54350,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003091 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003091">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002002"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Exponential vertical attenuation rate of downwelling radiative flux per unit depth in seawater.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0064"/>
@@ -54483,11 +54484,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003098 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003098">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001995"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Instantaneous vertical water column depth between the sea surface and the sea floor, including tides and waves.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N17"/>
         <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_sea_surface</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: sea_floor_depth_below_sea_surface.</rdfs:comment>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_sea_surface. Marine specialization of Water depth (BERVO:0001995).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
         <rdfs:label>Sea floor depth below sea surface</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -54856,6 +54858,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003117 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003117">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001940"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Eastward component of downward tangential momentum flux (shear stress) exerted by wind on the underlying surface per unit area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0296"/>
@@ -54864,10 +54867,11 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
         <rdfs:label>Surface downward eastward wind stress</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001451"/>
+        <bervo:BERVO_has_unit>N.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000891"/>
     </Class>
     
 
@@ -54875,6 +54879,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003118 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003118">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001940"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Northward component of downward tangential momentum flux (shear stress) exerted by wind on the underlying surface per unit area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0300"/>
@@ -54883,10 +54888,11 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
         <rdfs:label>Surface downward northward wind stress</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001451"/>
+        <bervo:BERVO_has_unit>N.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000891"/>
     </Class>
     
 
