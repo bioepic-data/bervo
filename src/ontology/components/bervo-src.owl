@@ -53448,12 +53448,11 @@
     <!-- https://w3id.org/bervo/BERVO_0003045 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003045">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001870"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Conductive heat transfer rate through frozen soil or rock per unit cross-sectional area and unit temperature gradient.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IBM1DBIU"/>
         <oboInOwl:hasRelatedSynonym>thermal_conductivity_of_frozen_ground</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: thermal_conductivity_of_frozen_ground.</rdfs:comment>
+        <rdfs:comment>CF standard name: thermal_conductivity_of_frozen_ground. Placed under Cryosphere variable rather than Soil thermal conductivity (BERVO:0001870) because CF ground encompasses both soil and bedrock.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Frozen ground thermal conductivity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000589"/>
@@ -53468,12 +53467,11 @@
     <!-- https://w3id.org/bervo/BERVO_0003046 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003046">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002969"/>
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Heat energy required to raise the temperature of one kilogram of frozen soil or rock by one kelvin.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Z5X836ZU"/>
         <oboInOwl:hasRelatedSynonym>specific_heat_capacity_of_frozen_ground</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: specific_heat_capacity_of_frozen_ground.</rdfs:comment>
+        <rdfs:comment>CF standard name: specific_heat_capacity_of_frozen_ground. Placed under Cryosphere variable rather than Soil specific heat capacity (BERVO:0002969) because CF ground encompasses both soil and bedrock.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Frozen ground specific heat capacity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000147"/>
@@ -74946,8 +74944,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000050">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0000000"/>
-        <obo:IAO_0000115>Variable characterizing frozen water components of the Earth system, including sea ice, glaciers, ice sheets, ice shelves, snow cover, and permafrost.</obo:IAO_0000115>
+        <obo:IAO_0000115>Variable characterizing sea ice, land ice (glaciers, ice caps, ice sheets, and ice shelves), and frozen ground (soil or rock).</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:comment>Snowpack variables are grouped under Snow variable (BERVO:9000027) and permafrost soil variables under Soil variable (BERVO:9000026) / Soil heat variable (BERVO:9000024).</rdfs:comment>
         <rdfs:label>Cryosphere variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
