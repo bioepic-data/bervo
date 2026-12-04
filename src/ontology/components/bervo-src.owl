@@ -33089,8 +33089,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001924">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Dimensionless measure of erythemally weighted solar ultraviolet irradiance at the surface, scaled so that one unit equals 25 mW m-2.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WYB1LR85"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/ultravioletRadiationIndex"/>
         <oboInOwl:hasExactSynonym>ultraviolet index</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>ultraviolet_index</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Ultraviolet Radation Index&quot;: The global solar UV index (UVI) was developed as an easy-to-understand measure of biologically effective UV radiation with a view to promote public awareness of the risks of UV radiation exposure and sun protection. In the initial work done on UVI in Canada, a typical midday summer erythemal irradiance of 250 mW.m-2 was found leading to the (arbitrary) definition of one UV index equal to an erythemally weighted irradiance of 25 mW.m-2. This gives a typical range of UVI 0 to 11+.</rdfs:comment>
         <rdfs:label>UV index</rdfs:label>
@@ -40153,15 +40155,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002323">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
-        <obo:IAO_0000115>Shortwave radiation that would arrive on a horizontal surface at the top of the atmosphere above a site, computed from the solar geometry for the time and location.</obo:IAO_0000115>
+        <obo:IAO_0000115>Shortwave radiation arriving on a horizontal surface at the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0119"/>
         <oboInOwl:hasRelatedSynonym>SW_IN_POT</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>extraterrestrial radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>toa_incoming_shortwave_flux</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>top-of-atmosphere radiation</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 4</rdfs:comment>
-        <rdfs:comment>FLUXNET FULLSET variable: SW_IN_POT. Placed under Incoming radiation, not Incoming shortwave radiation, because it is computed for the top of the atmosphere rather than measured at the land surface; Incoming radiation is the nearest parent that does not place it at the land surface.</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 4; revised by Gemini 4 Neon through Antigravity (Dec 04 2026) for issue #304, slice 8</rdfs:comment>
+        <rdfs:comment>FLUXNET FULLSET variable: SW_IN_POT. CF standard name: toa_incoming_shortwave_flux. In FLUXNET, computed from solar geometry for the site time and location. Placed under Incoming radiation, not Incoming shortwave radiation, because it applies at the top of the atmosphere rather than the land surface; Incoming radiation is the nearest parent that does not place it at the land surface.</rdfs:comment>
         <rdfs:label>Potential incoming shortwave radiation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
-        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
         <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
     </Class>
@@ -56923,6 +56926,931 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001076"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003221 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003221">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of reflected solar shortwave electromagnetic radiation per unit horizontal area leaving the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0092"/>
+        <oboInOwl:hasRelatedSynonym>toa_outgoing_shortwave_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_outgoing_shortwave_flux. Clear-sky counterpart is Top of atmosphere clear-sky outgoing shortwave radiative flux (BERVO:0003222).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere outgoing shortwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003222 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003222">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of reflected solar shortwave electromagnetic radiation per unit horizontal area leaving the top of the atmosphere assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0093"/>
+        <oboInOwl:hasRelatedSynonym>toa_outgoing_shortwave_flux_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_outgoing_shortwave_flux_assuming_clear_sky. All-sky counterpart is Top of atmosphere outgoing shortwave radiative flux (BERVO:0003221).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere clear-sky outgoing shortwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003223 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003223">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of terrestrial thermal longwave electromagnetic radiation per unit horizontal area leaving the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0129"/>
+        <oboInOwl:hasRelatedSynonym>toa_outgoing_longwave_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_outgoing_longwave_flux. Commonly known as outgoing longwave radiation (OLR). Clear-sky counterpart is Top of atmosphere clear-sky outgoing longwave radiative flux (BERVO:0003224).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere outgoing longwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003224 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003224">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of terrestrial thermal longwave electromagnetic radiation per unit horizontal area leaving the top of the atmosphere assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0130"/>
+        <oboInOwl:hasRelatedSynonym>toa_outgoing_longwave_flux_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_outgoing_longwave_flux_assuming_clear_sky. All-sky counterpart is Top of atmosphere outgoing longwave radiative flux (BERVO:0003223).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere clear-sky outgoing longwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003225 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003225">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Net downward total electromagnetic radiative energy flux (incoming shortwave minus outgoing shortwave and outgoing longwave) per unit horizontal area at the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0123"/>
+        <oboInOwl:hasRelatedSynonym>toa_net_downward_radiative_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_net_downward_radiative_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere net downward radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003226 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003226">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Net downward solar shortwave radiative energy flux (incoming minus outgoing shortwave) per unit horizontal area at the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0124"/>
+        <oboInOwl:hasRelatedSynonym>toa_net_downward_shortwave_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_net_downward_shortwave_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere net downward shortwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003227 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003227">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Net downward thermal longwave radiative energy flux per unit horizontal area at the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0784"/>
+        <oboInOwl:hasRelatedSynonym>toa_net_downward_longwave_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_net_downward_longwave_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere net downward longwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003228 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003228">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward flux of solar shortwave electromagnetic radiation per unit horizontal area reaching the Earth&apos;s surface assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0276"/>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_shortwave_flux_in_air_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_downwelling_shortwave_flux_in_air_assuming_clear_sky. All-sky counterpart is Incoming shortwave radiation (BERVO:0001867).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Surface clear-sky downwelling shortwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003229 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003229">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of reflected solar shortwave electromagnetic radiation per unit horizontal area leaving the Earth&apos;s surface assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0217"/>
+        <oboInOwl:hasRelatedSynonym>surface_upwelling_shortwave_flux_in_air_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upwelling_shortwave_flux_in_air_assuming_clear_sky. All-sky counterpart is Outgoing shortwave radiation (BERVO:0001938).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Surface clear-sky upwelling shortwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003230 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003230">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward flux of atmospheric thermal longwave electromagnetic radiation per unit horizontal area reaching the Earth&apos;s surface assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0280"/>
+        <oboInOwl:hasRelatedSynonym>surface_downwelling_longwave_flux_in_air_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_downwelling_longwave_flux_in_air_assuming_clear_sky. All-sky counterpart is Sky longwave radiation (BERVO:0001380).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Surface clear-sky downwelling longwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003231 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003231">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001939"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Upward flux of emitted and reflected thermal longwave electromagnetic radiation per unit horizontal area leaving the Earth&apos;s surface assuming cloud-free (clear-sky) conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0236"/>
+        <oboInOwl:hasRelatedSynonym>surface_upwelling_longwave_flux_in_air_assuming_clear_sky</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upwelling_longwave_flux_in_air_assuming_clear_sky. All-sky counterpart is Outgoing longwave radiation (BERVO:0001936).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Surface clear-sky upwelling longwave radiative flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000029"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003232 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003232">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ratio of outgoing shortwave radiative flux leaving the top of the atmosphere to incoming solar shortwave radiative flux at the top of the atmosphere, integrated across the solar spectrum.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0479"/>
+        <oboInOwl:hasRelatedSynonym>planetary_albedo</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: planetary_albedo. Surface counterpart is Surface albedo (BERVO:0001507).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Planetary albedo</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000263"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003233 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003233">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ratio of radiance reflected at the top of the atmosphere in a specified viewing direction to the incoming solar irradiance from a specified illumination direction, cosine-corrected for solar zenith angle and not integrated over solid angle.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N789"/>
+        <oboInOwl:hasRelatedSynonym>toa_bidirectional_reflectance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_bidirectional_reflectance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere bidirectional reflectance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001080"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003234 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003234">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Change in net downward radiative flux at the top of the atmosphere caused by an external climate forcing agent before stratospheric or tropospheric temperature adjustment.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0121"/>
+        <oboInOwl:hasRelatedSynonym>toa_instantaneous_radiative_forcing</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_instantaneous_radiative_forcing. Stratospherically adjusted counterpart is Top of atmosphere adjusted radiative forcing (BERVO:0003235).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere instantaneous radiative forcing</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003235 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003235">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Change in net downward radiative flux at the top of the atmosphere caused by an external climate forcing agent after allowing stratospheric temperatures to readjust to radiative equilibrium while holding surface and tropospheric temperatures fixed.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0117"/>
+        <oboInOwl:hasRelatedSynonym>toa_adjusted_radiative_forcing</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: toa_adjusted_radiative_forcing. Instantaneous counterpart is Top of atmosphere instantaneous radiative forcing (BERVO:0003234); tropopause counterpart is Tropopause adjusted radiative forcing (BERVO:0003236).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Top of atmosphere adjusted radiative forcing</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003236 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003236">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Change in net downward radiative flux at the tropopause caused by an external climate forcing agent after allowing stratospheric temperatures to readjust to radiative equilibrium while holding surface and tropospheric temperatures fixed.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0097"/>
+        <oboInOwl:hasRelatedSynonym>tropopause_adjusted_radiative_forcing</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tropopause_adjusted_radiative_forcing. Top-of-atmosphere counterpart is Top of atmosphere adjusted radiative forcing (BERVO:0003235).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Tropopause adjusted radiative forcing</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001464"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003237 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003237">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Sum of the specific gravitational potential energy relative to the geoid and the specific centripetal potential energy for an air parcel at a given altitude.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0627"/>
+        <oboInOwl:hasRelatedSynonym>geopotential</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: geopotential. Height counterpart is Geopotential height (BERVO:0003238).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmospheric geopotential</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001467"/>
+        <bervo:BERVO_has_unit>m2.s-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003238 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003238">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Geopotential divided by standard gravitational acceleration (9.80665 m s-2), representing gravity-adjusted height above the geoid.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0628"/>
+        <oboInOwl:hasRelatedSynonym>geopotential_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: geopotential_height. Energy-per-mass counterpart is Atmospheric geopotential (BERVO:0003237).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Geopotential height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003239 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003239">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Potential temperature an air parcel would attain if all of its water vapor were condensed out pseudo-adiabatically and the resulting dry air were brought adiabatically to a reference pressure of 1000 hPa.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/COUQ0FI0"/>
+        <oboInOwl:hasRelatedSynonym>air_equivalent_potential_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_equivalent_potential_temperature. Dry counterpart is Air potential temperature (BERVO:0002949).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Air equivalent potential temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003240 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003240">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Temperature that dry air would need to have the same density as a given parcel of moist air at the same pressure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0060"/>
+        <oboInOwl:hasRelatedSynonym>virtual_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: virtual_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Air virtual temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003241 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003241">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Material (Lagrangian) time derivative of air pressure following a moving air parcel, commonly denoted omega and used as vertical velocity in pressure coordinates (positive downward).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0616"/>
+        <oboInOwl:hasRelatedSynonym>lagrangian_tendency_of_air_pressure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lagrangian_tendency_of_air_pressure. Geometric vertical velocity counterpart is Upward air velocity (BERVO:0002956).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Lagrangian tendency of air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Pa.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000130"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003242 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003242">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertical (upward) component of the curl of the horizontal wind velocity vector relative to the rotating Earth, positive for cyclonic rotation in the Northern Hemisphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5JOLMO70"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_upward_relative_vorticity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_upward_relative_vorticity. Absolute counterpart including planetary vorticity is Atmosphere upward absolute vorticity (BERVO:0003243).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmosphere upward relative vorticity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001466"/>
+        <bervo:BERVO_has_unit>s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003243 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003243">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Sum of the vertical component of relative atmospheric vorticity and the planetary vorticity (Coriolis parameter).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6JPVYO44"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_upward_absolute_vorticity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_upward_absolute_vorticity. Relative counterpart excluding planetary vorticity is Atmosphere upward relative vorticity (BERVO:0003242).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmosphere upward absolute vorticity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001466"/>
+        <bervo:BERVO_has_unit>s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003244 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003244">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Dot product of the three-dimensional absolute vorticity vector with the gradient of potential temperature, divided by air density; conserved for adiabatic frictionless atmospheric flow.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0620"/>
+        <oboInOwl:hasRelatedSynonym>ertel_potential_vorticity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ertel_potential_vorticity. 1 PVU equals 1e-6 K m2 kg-1 s-1.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Ertel potential vorticity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001466"/>
+        <bervo:BERVO_has_unit>K.m2.kg-1.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003245 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003245">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Horizontal divergence of the atmospheric wind velocity vector field, positive where air is spreading apart horizontally.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0684"/>
+        <oboInOwl:hasRelatedSynonym>divergence_of_wind</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: divergence_of_wind.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Wind divergence</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003246 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003246">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002954"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Eastward component of theoretical horizontal wind velocity resulting from an exact balance between the horizontal pressure gradient force and the Coriolis force.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0630"/>
+        <oboInOwl:hasRelatedSynonym>geostrophic_eastward_wind</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: geostrophic_eastward_wind.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Geostrophic eastward wind velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003247 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003247">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002955"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Northward component of theoretical horizontal wind velocity resulting from an exact balance between the horizontal pressure gradient force and the Coriolis force.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0631"/>
+        <oboInOwl:hasRelatedSynonym>geostrophic_northward_wind</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: geostrophic_northward_wind.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Geostrophic northward wind velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003248 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003248">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ambient atmospheric air pressure at the tropopause.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0099"/>
+        <oboInOwl:hasRelatedSynonym>tropopause_air_pressure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tropopause_air_pressure.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Tropopause air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000130"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001464"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003249 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003249">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ambient atmospheric air temperature at the tropopause.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0100"/>
+        <oboInOwl:hasRelatedSynonym>tropopause_air_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tropopause_air_temperature. Not parented under Air temperature (BERVO:0001370) while BERVO:0001370 sits only under Climate force variable (see issue #317).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Tropopause air temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001464"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003250 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003250">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Geometric height above the geoid of the tropopause.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0101"/>
+        <oboInOwl:hasRelatedSynonym>tropopause_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tropopause_altitude.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Tropopause altitude</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001464"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003251 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003251">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated positive buoyancy energy per unit mass available to an ascending air parcel between the level of free convection and the equilibrium level.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7K2ILV7Y"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_convective_available_potential_energy</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_convective_available_potential_energy. Commonly abbreviated CAPE. Negative-buoyancy barrier counterpart is Convective inhibition (BERVO:0003252).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Convective available potential energy</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+        <bervo:BERVO_has_unit>J.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003252 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003252">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated negative buoyancy energy per unit mass that an ascending air parcel must overcome to reach the level of free convection.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/ZFMAMMRI"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_convective_inhibition</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_convective_inhibition. Commonly abbreviated CIN. Positive-buoyancy counterpart is Convective available potential energy (BERVO:0003251).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Convective inhibition</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+        <bervo:BERVO_has_unit>J.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003253 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003253">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Angular oscillation frequency at which a vertically displaced air parcel oscillates in a stably stratified atmosphere due to buoyancy restoring forces.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0737"/>
+        <oboInOwl:hasExactSynonym>Brunt-Väisälä frequency in air</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>brunt_vaisala_frequency_in_air</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>buoyancy frequency</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: brunt_vaisala_frequency_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Brunt-Vaisala frequency in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003254 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003254">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated kinetic energy of atmospheric motion per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0756"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_kinetic_energy_content</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_kinetic_energy_content.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmosphere kinetic energy content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+        <bervo:BERVO_has_unit>J.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003255 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003255">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated dry static energy (enthalpy plus gravitational potential energy) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0011"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_dry_static_energy_content</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_dry_static_energy_content.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmosphere dry static energy content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+        <bervo:BERVO_has_unit>J.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003256 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003256">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated eastward horizontal transport rate of atmospheric dry static energy across a unit meridional distance.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0644"/>
+        <oboInOwl:hasRelatedSynonym>eastward_atmosphere_dry_static_energy_transport_across_unit_distance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: eastward_atmosphere_dry_static_energy_transport_across_unit_distance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Eastward atmosphere dry static energy transport</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003257 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003257">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated northward horizontal transport rate of atmospheric dry static energy across a unit zonal distance.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0501"/>
+        <oboInOwl:hasRelatedSynonym>northward_atmosphere_dry_static_energy_transport_across_unit_distance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: northward_atmosphere_dry_static_energy_transport_across_unit_distance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Northward atmosphere dry static energy transport</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000132"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003258 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003258">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated eastward horizontal mass transport rate of atmospheric water vapor across a unit meridional distance.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0646"/>
+        <oboInOwl:hasRelatedSynonym>eastward_atmosphere_water_vapor_transport_across_unit_distance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: eastward_atmosphere_water_vapor_transport_across_unit_distance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Eastward atmosphere water vapor transport</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-1.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003259 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003259">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated northward horizontal mass transport rate of atmospheric water vapor across a unit zonal distance.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0504"/>
+        <oboInOwl:hasRelatedSynonym>northward_atmosphere_water_vapor_transport_across_unit_distance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: northward_atmosphere_water_vapor_transport_across_unit_distance.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Northward atmosphere water vapor transport</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-1.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003260 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003260">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Total vertically integrated mass of air per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0785"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_of_air_per_unit_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_of_air_per_unit_area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Atmosphere air mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003261 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003261">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of liquid and solid precipitation originating from atmospheric convection reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0714"/>
+        <oboInOwl:hasRelatedSynonym>convective_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_precipitation_flux. Stratiform counterpart is Stratiform precipitation mass flux (BERVO:0003262).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Convective precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003262 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003262">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of liquid and solid precipitation originating from large-scale stratiform clouds reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A15"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_precipitation_flux. Convective counterpart is Convective precipitation mass flux (BERVO:0003261).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Stratiform precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003263 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003263">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002966"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of liquid rain originating from atmospheric convection reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0716"/>
+        <oboInOwl:hasRelatedSynonym>convective_rainfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_rainfall_flux. Stratiform counterpart is Stratiform rainfall mass flux (BERVO:0003264).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Convective rainfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003264 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003264">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002966"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of liquid rain originating from large-scale stratiform clouds reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A17"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_rainfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_rainfall_flux. Convective counterpart is Convective rainfall mass flux (BERVO:0003263).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Stratiform rainfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003265 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003265">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002967"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of solid snow originating from atmospheric convection reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0719"/>
+        <oboInOwl:hasRelatedSynonym>convective_snowfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_snowfall_flux. Stratiform counterpart is Stratiform snowfall mass flux (BERVO:0003266).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Convective snowfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003266 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003266">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002967"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass flux of solid snow originating from large-scale stratiform clouds reaching the surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A20"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_snowfall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_snowfall_flux. Convective counterpart is Convective snowfall mass flux (BERVO:0003265).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Stratiform snowfall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003267 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003267">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by fog near the Earth&apos;s surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/18AFGUED"/>
+        <oboInOwl:hasRelatedSynonym>fog_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: fog_area_fraction. Intentionally not parented under Cloud cover (BERVO:0001905) because CF and operational meteorology treat surface fog separately from cloud-cover area fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Fog area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001465"/>
     </Class>
     
 
@@ -77417,6 +78345,61 @@
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000540"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
         <rdfs:label>Troposphere</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001464 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001464">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000400"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Upper boundary of the troposphere separating the troposphere from the stratosphere, characterized by a marked change in the vertical temperature lapse rate.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Tropopause</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001465 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001465">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <obo:IAO_0000115>Suspension of microscopic liquid water droplets or ice crystals in air near the Earth&apos;s surface that reduces horizontal visibility.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000844"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Fog</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001466 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001466">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Local spinning motion of a fluid, mathematically equal to the curl of the fluid velocity vector field.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Vorticity</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001467 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001467">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Sum of the specific gravitational potential energy relative to the geoid and the specific centripetal potential energy, equal to the work done against effective gravity to raise a unit mass from the geoid to a given height.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
+        <rdfs:label>Geopotential</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
