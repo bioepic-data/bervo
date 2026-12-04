@@ -40156,8 +40156,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002323">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001928"/>
         <obo:IAO_0000115>Shortwave radiation that would arrive on a horizontal surface at the top of the atmosphere above a site, computed from the solar geometry for the time and location.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0119"/>
         <oboInOwl:hasRelatedSynonym>SW_IN_POT</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>extraterrestrial radiation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>toa_incoming_shortwave_flux</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>top-of-atmosphere radiation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 4</rdfs:comment>
         <rdfs:comment>FLUXNET FULLSET variable: SW_IN_POT. Placed under Incoming radiation, not Incoming shortwave radiation, because it is computed for the top of the atmosphere rather than measured at the land surface; Incoming radiation is the nearest parent that does not place it at the land surface.</rdfs:comment>
@@ -56925,25 +56927,6 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001076"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0003220 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003220">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Downward flux of incoming solar shortwave electromagnetic radiation per unit horizontal area at the top of the atmosphere.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0119"/>
-        <oboInOwl:hasRelatedSynonym>toa_incoming_shortwave_flux</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: toa_incoming_shortwave_flux.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
-        <rdfs:label>Top of atmosphere incoming shortwave radiative flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
-        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
     </Class>
     
 
