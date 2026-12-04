@@ -27008,6 +27008,7 @@
         <obo:IAO_0000115>The total volume of liquid water currently present within the entire snowpack including free water and wet snow. This parameter affects snowpack stability, runoff timing, and avalanche risk, representing immediately available water for drainage and refreezing processes.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VcumWatSnow_col</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Mass-per-area counterpart is Surface snow liquid water mass content (BERVO:0003033, NVS.P07:CFV15A4, kg{H2O}.m-2).</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
         <rdfs:label>Water volume in snowpack</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
@@ -32143,7 +32144,7 @@
         <obo:IAO_0000115>Amount of snow intercepted and held on the foliage and branches of a plant canopy, expressed as a water volume in the grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SnowOnCanopy_pft</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-canopy_snow</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-canopy_snow, one value per plant functional type.</rdfs:comment>
+        <rdfs:comment>ATS: surface-canopy_snow, one value per plant functional type. Mass-per-area counterpart is Canopy intercepted snow mass content (BERVO:0003040, NVS.P07:7FTOMMAT, kg{H2O}.m-2).</rdfs:comment>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:label>Canopy held snow content</rdfs:label>
@@ -53223,7 +53224,7 @@
         <obo:IAO_0000115>Mass of unfrozen liquid water retained within the surface snowpack per unit horizontal area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A4"/>
         <oboInOwl:hasRelatedSynonym>liquid_water_content_of_surface_snow</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: liquid_water_content_of_surface_snow.</rdfs:comment>
+        <rdfs:comment>CF standard name: liquid_water_content_of_surface_snow. Distinct from EcoSIM Water volume in snowpack (BERVO:0001574, m3/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Surface snow liquid water mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -53359,7 +53360,7 @@
         <obo:IAO_0000115>Mass of intercepted snow resting on vegetation canopy surfaces per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7FTOMMAT"/>
         <oboInOwl:hasRelatedSynonym>canopy_snow_amount</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: canopy_snow_amount.</rdfs:comment>
+        <rdfs:comment>CF standard name: canopy_snow_amount. Distinct from EcoSIM/ATS Canopy held snow content (BERVO:0001874, m3/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Canopy intercepted snow mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
