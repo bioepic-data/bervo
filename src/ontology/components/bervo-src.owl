@@ -38525,9 +38525,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002227">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of carbon dioxide per amount of dry air, water vapor excluded, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GAXBFKR9"/>
         <oboInOwl:hasRelatedSynonym>CO2_MIXING_RATIO</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>carbon dioxide dry mole fraction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>carbon dioxide mixing ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_carbon_dioxide_in_dry_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: CO2_MIXING_RATIO. AmeriFlux calls this a mixing ratio. It is a mole fraction, not the mass mixing ratio used in meteorology.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Carbon dioxide mole fraction in dry air</rdfs:label>
@@ -38564,9 +38566,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002229">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of methane per amount of dry air, water vapor excluded, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/760D4K7J"/>
         <oboInOwl:hasRelatedSynonym>CH4_MIXING_RATIO</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>methane dry mole fraction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>methane mixing ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_methane_in_dry_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: CH4_MIXING_RATIO. AmeriFlux calls this a mixing ratio. It is a mole fraction, not the mass mixing ratio used in meteorology.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 1</rdfs:comment>
         <rdfs:label>Methane mole fraction in dry air</rdfs:label>
@@ -38603,7 +38607,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002231">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
         <obo:IAO_0000115>Amount of nitrous oxide per amount of dry air, water vapor excluded, in the air at a measurement point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/M8TGRULE"/>
         <oboInOwl:hasRelatedSynonym>N2O_MIXING_RATIO</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_nitrous_oxide_in_dry_air</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>nitrous oxide dry mole fraction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>nitrous oxide mixing ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux FP-Standard base name: N2O_MIXING_RATIO. AmeriFlux calls this a mixing ratio. It is a mole fraction, not the mass mixing ratio used in meteorology.</rdfs:comment>
@@ -55921,6 +55927,1001 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001452"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003170 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003170">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by cloud within a specified vertical layer of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0746"/>
+        <oboInOwl:hasRelatedSynonym>cloud_area_fraction_in_atmosphere_layer</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: cloud_area_fraction_in_atmosphere_layer.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud area fraction in atmosphere layer</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003171 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003171">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by low-level cloud types, typically below about 2 km altitude or above 680 hPa.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/HDDAAAHH"/>
+        <oboInOwl:hasRelatedSynonym>low_type_cloud_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: low_type_cloud_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Low cloud area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003172 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003172">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by mid-level cloud types, typically between about 2 km and 6 km altitude or 680 to 440 hPa.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FFIBGAFG"/>
+        <oboInOwl:hasRelatedSynonym>medium_type_cloud_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: medium_type_cloud_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Medium cloud area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003173 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003173">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by high-level cloud types, typically above about 6 km altitude or below 440 hPa.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/ADHIFDDC"/>
+        <oboInOwl:hasRelatedSynonym>high_type_cloud_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: high_type_cloud_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>High cloud area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003174 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003174">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by clouds formed through atmospheric convection.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0707"/>
+        <oboInOwl:hasRelatedSynonym>convective_cloud_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_cloud_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Convective cloud area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003175 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003175">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of cloud liquid water droplets per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2159"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_cloud_liquid_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_cloud_liquid_water. Commonly known as liquid water path (LWP).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere cloud liquid water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000202"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003176 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003176">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of cloud ice crystals per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2158"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_cloud_ice</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_cloud_ice. Commonly known as ice water path (IWP).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere cloud ice mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000202"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003177 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003177">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of total condensed cloud water (liquid droplets plus ice crystals) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2149"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_cloud_condensed_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_cloud_condensed_water. Sum of Atmosphere cloud liquid water mass content (BERVO:0003175) and Atmosphere cloud ice mass content (BERVO:0003176).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere cloud condensed water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000202"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003178 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003178">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of cloud liquid water droplets per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0533"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_cloud_liquid_water_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_cloud_liquid_water_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud liquid water mass fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>kg.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003179 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003179">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of cloud ice crystals per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0532"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_cloud_ice_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_cloud_ice_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud ice mass fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>kg.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003180 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003180">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of water vapor per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N107"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_water_vapor</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_water_vapor. Also known as total column water vapor or precipitable water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere water vapor mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000202"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003181 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003181">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable to scattering and absorption by cloud particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N184"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_cloud</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_cloud.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003182 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003182">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ambient atmospheric air pressure at the upper boundary (top) of a cloud layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0018"/>
+        <oboInOwl:hasRelatedSynonym>air_pressure_at_cloud_top</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_pressure_at_cloud_top.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud top air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000130"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003183 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003183">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001375"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ambient atmospheric air pressure at the lower boundary (base) of a cloud layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0017"/>
+        <oboInOwl:hasRelatedSynonym>air_pressure_at_cloud_base</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_pressure_at_cloud_base.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud base air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000130"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003184 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003184">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Geometric height above the geoid of the upper boundary (top) of a cloud layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0704"/>
+        <oboInOwl:hasRelatedSynonym>cloud_top_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: cloud_top_altitude.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud top altitude</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003185 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003185">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Geometric height above the geoid of the lower boundary (base) of a cloud layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0747"/>
+        <oboInOwl:hasRelatedSynonym>cloud_base_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: cloud_base_altitude.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud base altitude</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003186 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003186">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001370"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Ambient atmospheric air temperature at the upper boundary (top) of a cloud layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0025"/>
+        <oboInOwl:hasRelatedSynonym>air_temperature_at_cloud_top</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: air_temperature_at_cloud_top.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud top air temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003187 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003187">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean radius of cloud liquid water droplets, equal to the ratio of the third to the second moment of the droplet size distribution.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TK2CWWPU"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_cloud_liquid_water_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_cloud_liquid_water_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud liquid water droplet effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003188 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003188">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Number of cloud liquid water droplets per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A27"/>
+        <oboInOwl:hasRelatedSynonym>number_concentration_of_cloud_liquid_water_particles_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: number_concentration_of_cloud_liquid_water_particles_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud droplet number concentration in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003189 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003189">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Number of aerosol particles per unit volume of air capable of acting as nuclei for cloud droplet condensation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7MOAR9ZU"/>
+        <oboInOwl:hasRelatedSynonym>number_concentration_of_cloud_condensation_nuclei_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: number_concentration_of_cloud_condensation_nuclei_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Cloud condensation nuclei number concentration in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_has_unit>m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003190 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003190">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column due to extinction (scattering plus absorption) by ambient aerosol particles including associated water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BZT50PNT"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_ambient_aerosol_particles. Commonly known as aerosol optical depth (AOD).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Ambient aerosol optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003191 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003191">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable specifically to absorption of radiation by ambient aerosol particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/K733V1TX"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_absorption_optical_thickness_due_to_ambient_aerosol_particles. Absorption component of Ambient aerosol optical thickness (BERVO:0003190).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Ambient aerosol absorption optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003192 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003192">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003190"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable to ambient mineral dust aerosol particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/8EM4NR55"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_dust_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_dust_ambient_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Dust aerosol optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001456"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003193 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003193">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003190"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable to ambient sulfate aerosol particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/J6HSDN4T"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_sulfate_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_sulfate_ambient_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Sulfate aerosol optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003194 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003194">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003190"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable to ambient sea salt aerosol particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5D3PO7YU"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_sea_salt_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_sea_salt_ambient_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Sea salt aerosol optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003195 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003195">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003190"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated optical thickness of the atmospheric column attributable to ambient particulate organic matter aerosol particles.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RFMOUWGK"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_optical_thickness_due_to_particulate_organic_matter_ambient_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_optical_thickness_due_to_particulate_organic_matter_ambient_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Particulate organic matter aerosol optical thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001458"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003196 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003196">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Mass of ambient aerosol particles with aerodynamic diameter of 2.5 micrometers or less per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YUDG9DXK"/>
+        <oboInOwl:hasRelatedSynonym>mass_concentration_of_pm2p5_ambient_aerosol_particles_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_concentration_of_pm2p5_ambient_aerosol_particles_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmospheric PM2.5 ambient aerosol mass concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>ug.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003197 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003197">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Mass of ambient aerosol particles with aerodynamic diameter of 10 micrometers or less per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6O34XRFW"/>
+        <oboInOwl:hasRelatedSynonym>mass_concentration_of_pm10_ambient_aerosol_particles_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_concentration_of_pm10_ambient_aerosol_particles_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmospheric PM10 ambient aerosol mass concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>ug.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003198 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003198">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Number of ambient aerosol particles per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9GPDHML0"/>
+        <oboInOwl:hasRelatedSynonym>number_concentration_of_ambient_aerosol_particles_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: number_concentration_of_ambient_aerosol_particles_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Ambient aerosol particle number concentration in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003199 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003199">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated dry mass of mineral dust aerosol particles per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DPJB8SFZ"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_dust_dry_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_dust_dry_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere dust aerosol mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001456"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003200 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003200">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated dry mass of sulfate aerosol particles per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FZAT6UAR"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_sulfate_dry_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_sulfate_dry_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere sulfate aerosol mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003201 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003201">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated dry mass of elemental carbon (black carbon) aerosol particles per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/V4O6KUO9"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_elemental_carbon_dry_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_elemental_carbon_dry_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere elemental carbon aerosol mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001457"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003202 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003202">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated dry mass of sea salt aerosol particles per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/J0EYP8G7"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_sea_salt_dry_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_sea_salt_dry_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere sea salt aerosol mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003203 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003203">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated dry mass of particulate organic matter aerosol particles per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/LHHVPPON"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_particulate_organic_matter_dry_aerosol_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_particulate_organic_matter_dry_aerosol_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere particulate organic matter aerosol mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003204 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003204">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of carbon monoxide (CO) per amount of dry air, water vapor excluded, in atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/8RT94HBX"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_carbon_monoxide_in_dry_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_carbon_monoxide_in_dry_air. Wet-air counterpart is Carbon monoxide mole fraction in wet air (BERVO:0002234).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Carbon monoxide mole fraction in dry air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001077"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000944"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003205 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003205">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous ammonia (NH3) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N513"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_ammonia_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_ammonia_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Ammonia mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003206 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003206">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous nitric acid (HNO3) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0816"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_nitric_acid_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_nitric_acid_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Nitric acid mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001459"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003207 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003207">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of hydroxyl radicals (OH) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0815"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_hydroxyl_radical_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_hydroxyl_radical_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Hydroxyl radical mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001460"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003208 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003208">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous isoprene (C5H8) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV7N54"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_isoprene_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_isoprene_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Isoprene mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001329"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003209 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003209">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous dimethyl sulfide (DMS) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0813"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_dimethyl_sulfide_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_dimethyl_sulfide_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Dimethyl sulfide mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001452"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003210 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003210">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous formaldehyde (HCHO) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV7N51"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_formaldehyde_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_formaldehyde_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Formaldehyde mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001461"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003211 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003211">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Amount of gaseous hydrogen peroxide (H2O2) per amount of atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N35"/>
+        <oboInOwl:hasRelatedSynonym>mole_fraction_of_hydrogen_peroxide_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mole_fraction_of_hydrogen_peroxide_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Hydrogen peroxide mole fraction in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001078"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>mol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>nmol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001462"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003212 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003212">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated molar amount of ozone (O3) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IDDFFADF"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mole_content_of_ozone</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mole_content_of_ozone. Equivalent-thickness counterpart at STP is Total column ozone equivalent thickness at STP (BERVO:0003213).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere ozone molar column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mol.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001074"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003213 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003213">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Thickness that the total atmospheric column of ozone (O3) would occupy if compressed to pure gas at standard temperature (273.15 K) and pressure (101325 Pa).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0619"/>
+        <oboInOwl:hasRelatedSynonym>equivalent_thickness_at_stp_of_atmosphere_ozone_content</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: equivalent_thickness_at_stp_of_atmosphere_ozone_content. 1 Dobson unit equals 1e-5 m (0.01 mm) at STP. Molar-column counterpart is Atmosphere ozone molar column content (BERVO:0003212).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Total column ozone equivalent thickness at STP</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001074"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003214 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003214">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated molar amount of ozone (O3) per unit horizontal area through the troposphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TTE2HM2Q"/>
+        <oboInOwl:hasRelatedSynonym>troposphere_mole_content_of_ozone</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: troposphere_mole_content_of_ozone. Total-column counterpart is Atmosphere ozone molar column content (BERVO:0003212).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Tropospheric ozone molar column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mol.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001074"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003215 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003215">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated mass of carbon dioxide (CO2) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N23"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_carbon_dioxide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_carbon_dioxide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere carbon dioxide mass column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003216 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003216">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated mass of methane (CH4) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N71"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_methane</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_methane.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere methane mass column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003217 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003217">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated molar amount of nitrogen dioxide (NO2) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/D1FW0HCE"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mole_content_of_nitrogen_dioxide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mole_content_of_nitrogen_dioxide. Tropospheric counterpart is Tropospheric nitrogen dioxide molar column content (BERVO:0003218).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere nitrogen dioxide molar column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mol.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000123"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003218 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003218">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated molar amount of nitrogen dioxide (NO2) per unit horizontal area through the troposphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NVBBWGZJ"/>
+        <oboInOwl:hasRelatedSynonym>troposphere_mole_content_of_nitrogen_dioxide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: troposphere_mole_content_of_nitrogen_dioxide. Total-column counterpart is Atmosphere nitrogen dioxide molar column content (BERVO:0003217).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Tropospheric nitrogen dioxide molar column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mol.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000123"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003219 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003219">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000048"/>
+        <obo:IAO_0000115>Vertically integrated mass of sulfur dioxide (SO2) per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N103"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_sulfur_dioxide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_sulfur_dioxide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Atmosphere sulfur dioxide mass column content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001076"/>
     </Class>
     
 
@@ -76284,6 +77285,115 @@
         <oboInOwl:hasExactSynonym>POP</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Particulate organic phosphorus</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001455 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001455">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000402"/>
+        <obo:IAO_0000115>Suspension of fine solid particles or liquid droplets in a gas, particularly atmospheric air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00010505"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Aerosol</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001456 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001456">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <obo:IAO_0000115>Fine dry solid particles of mineral or organic origin capable of suspension in the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_00002008"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Dust</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001457 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001457">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <obo:IAO_0000115>Light-absorbing carbonaceous particulate matter composed predominantly of graphitic elemental carbon produced by incomplete combustion.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_33415"/>
+        <oboInOwl:hasRelatedSynonym>Black carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Elemental carbon</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001458 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001458">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Dimensionless measure of the attenuation of electromagnetic radiation through an absorbing and scattering medium along a path, equal to the natural logarithm of the ratio of incident to transmitted radiant flux.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Optical depth</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Optical thickness</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001459 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001459">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+        <obo:IAO_0000115>Strong mineral oxoacid of nitrogen with chemical formula HNO3.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_48107"/>
+        <oboInOwl:hasExactSynonym>HNO3</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Nitric acid</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001460 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001460">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+        <obo:IAO_0000115>Neutral reactive oxygen-hydrogen free radical with chemical formula OH.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_29191"/>
+        <oboInOwl:hasExactSynonym>OH radical</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Hydroxyl radical</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001461 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001461">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000590"/>
+        <obo:IAO_0000115>Simplest aliphatic aldehyde with chemical formula HCHO (CH2O).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16842"/>
+        <oboInOwl:hasExactSynonym>HCHO</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Formaldehyde</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001462 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001462">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+        <obo:IAO_0000115>Inorganic peroxide with chemical formula H2O2.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_16240"/>
+        <oboInOwl:hasExactSynonym>H2O2</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
+        <rdfs:label>Hydrogen peroxide</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
