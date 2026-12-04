@@ -55703,11 +55703,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003159 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003159">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of net synthesis of phytoplankton biomass expressed as moles of carbon per unit volume of seawater and time, equal to gross primary production minus autotrophic respiration.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/W7YFSHUY"/>
         <oboInOwl:hasRelatedSynonym>net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_phytoplankton</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_phytoplankton.</rdfs:comment>
+        <rdfs:comment>CF standard name: net_primary_mole_productivity_of_biomass_expressed_as_carbon_by_phytoplankton. Volumetric productivity (mol{C}.m-3.s-1); parent Net primary production rate (BERVO:0003004) is areal.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Marine phytoplankton net primary molar productivity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
