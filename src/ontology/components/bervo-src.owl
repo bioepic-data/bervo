@@ -34449,7 +34449,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002004">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Vertical distance from the sea floor up to a point in the water column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0639"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/heightAboveSeaFloor"/>
+        <oboInOwl:hasRelatedSynonym>height_above_sea_floor</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;height, above sea floor&quot;: Vertical distance from the sea floor to a point.</rdfs:comment>
         <rdfs:label>Height above sea floor</rdfs:label>
@@ -53969,6 +53971,1014 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003072 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003072">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002312"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>In-situ temperature of seawater at a specified depth or location.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0335"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003073 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003073">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003072"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Temperature of seawater near the ocean surface, including water beneath sea ice where present.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0381"/>
+        <oboInOwl:hasRelatedSynonym>SST</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sea_surface_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003074 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003074">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003073"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Temperature of the thin conductive-diffusive surface layer (roughly 10 to 20 micrometers thick) of seawater measured by an infrared radiometer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV9N2"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_skin_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_skin_temperature. Distinct from Sea surface foundation temperature (BERVO:0003075).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface skin temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003075 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003075">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003073"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Temperature of upper-ocean seawater below any diurnal thermal stratification layer, free of diurnal warming or nocturnal cooling.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV9N1"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_foundation_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_foundation_temperature. Distinct from Sea surface skin temperature (BERVO:0003074).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface foundation temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003076 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003076">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003072"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Temperature a parcel of seawater would acquire if brought adiabatically without exchange of mass or heat to a reference pressure (by default sea level pressure).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0329"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_potential_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_potential_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water potential temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003077 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003077">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003072"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>TEOS-10 Conservative Temperature of seawater, proportional to potential enthalpy referenced to sea level pressure and closely conserved under adiabatic mixing.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IFEDAFIE"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_conservative_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_conservative_temperature (TEOS-10).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water conservative temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003078 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003078">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002831"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Dissolved salt content of seawater.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0331"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_salinity. Generic across salinity scales; specific scales are Sea water practical salinity (BERVO:0003079) and Sea water absolute salinity (BERVO:0003080).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003079 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003079">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003078"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Dimensionless salinity of seawater determined from electrical conductivity ratio on the Practical Salinity Scale of 1978 (PSS-78).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IADIHDIJ"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_practical_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_practical_salinity (PSS-78, dimensionless).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water practical salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003080 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003080">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003078"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mass fraction of dissolved material in seawater as defined by TEOS-10, accounting for spatial variations in seawater composition.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/JIBGDIEJ"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_absolute_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_absolute_salinity (TEOS-10, canonical unit g.kg-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water absolute salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>g.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003081 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003081">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003078"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Dissolved salt content of seawater close to the ocean surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0376"/>
+        <oboInOwl:hasRelatedSynonym>SSS</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sea_surface_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_salinity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003082 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003082">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>In-situ mass per unit volume of seawater at its ambient temperature, salinity, and pressure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0393"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_density. Distinct from Sea water potential density (BERVO:0003083) and Sea water sigma-t (BERVO:0003084).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water density</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003083 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003083">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003082"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Density a parcel of seawater would have if moved adiabatically without exchange of mass or heat to a reference pressure (by default sea level pressure).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0395"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_potential_density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_potential_density.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water potential density</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003084 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003084">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Density of seawater at atmospheric surface pressure having the same in-situ temperature and salinity, minus 1000 kg m-3.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0332"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_sigma_t</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_sigma_t.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water sigma-t</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003085 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003085">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Potential density of seawater referenced to a specified pressure (by default sea level pressure), minus 1000 kg m-3.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0333"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_sigma_theta</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_sigma_theta.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water sigma-theta</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
+        <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003086 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003086">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Hydrostatic pressure within seawater due to overlying seawater, sea ice, and atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0330"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_pressure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_pressure.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>dbar</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003087 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003087">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003086"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Hydrostatic pressure exerted by overlying seawater, sea ice, and atmosphere at the sea floor.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N583"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_pressure_at_sea_floor</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_pressure_at_sea_floor.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water pressure at sea floor</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>dbar</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003088 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003088">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Propagation speed of acoustic waves through seawater as a function of temperature, salinity, and pressure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0316"/>
+        <oboInOwl:hasRelatedSynonym>speed_of_sound_in_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: speed_of_sound_in_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Speed of sound in sea water</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000814"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003089 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003089">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002313"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Electrical conductivity of seawater, measuring its ability to conduct an electric current.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0394"/>
+        <oboInOwl:hasRelatedSynonym>sea_water_electrical_conductivity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_electrical_conductivity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water electrical conductivity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000885"/>
+        <bervo:BERVO_has_unit>S.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>uS.cm-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003090 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003090">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002001"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Depth below the ocean surface at which a standard Secchi disk ceases to be visible from above, quantifying seawater optical transparency.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N21"/>
+        <oboInOwl:hasRelatedSynonym>secchi_depth_of_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: secchi_depth_of_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water Secchi depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003091 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003091">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Exponential vertical attenuation rate of downwelling radiative flux per unit depth in seawater.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0064"/>
+        <oboInOwl:hasRelatedSynonym>volume_attenuation_coefficient_of_downwelling_radiative_flux_in_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_attenuation_coefficient_of_downwelling_radiative_flux_in_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water downwelling radiation attenuation coefficient</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000227"/>
+        <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003092 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003092">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Downward radiative energy flux in the photosynthetically active waveband (400 to 700 nm) within seawater per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0680"/>
+        <oboInOwl:hasRelatedSynonym>downwelling_photosynthetic_radiative_flux_in_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: downwelling_photosynthetic_radiative_flux_in_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water downwelling photosynthetically active radiation</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000212"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003093 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003093">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Time-varying vertical height of the ocean surface above the Earth&apos;s geoid.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0374"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_above_geoid</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_above_geoid.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface height above geoid</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003094 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003094">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Time-varying vertical height of the ocean surface above local mean sea level.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GYTUBB9R"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_above_mean_sea_level</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_above_mean_sea_level.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface height above mean sea level</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003095 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003095">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Time-varying vertical height of the ocean surface above a specified mathematical reference ellipsoid.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0777"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_above_reference_ellipsoid</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_above_reference_ellipsoid.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface height above reference ellipsoid</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003096 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003096">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical distance of the sea floor below the Earth&apos;s geoid.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0420"/>
+        <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_geoid</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_geoid.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea floor depth below geoid</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003097 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003097">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical distance of the sea floor below local mean sea level.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/G00MLQLO"/>
+        <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_mean_sea_level</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_mean_sea_level.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea floor depth below mean sea level</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003098 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003098">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Instantaneous vertical water column depth between the sea surface and the sea floor, including tides and waves.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N17"/>
+        <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_sea_surface</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_sea_surface.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea floor depth below sea surface</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003099 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003099">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical thickness of the upper well-mixed layer of the ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0467"/>
+        <oboInOwl:hasRelatedSynonym>mixed layer depth</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ocean_mixed_layer_thickness</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_mixed_layer_thickness. Criterion-specific subclasses are defined by temperature (BERVO:0003100), sigma-t (BERVO:0003101), and sigma-theta (BERVO:0003102).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Ocean mixed layer thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003100 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003100">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003099"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical thickness of the upper ocean mixed layer whose base is determined by a specified temperature difference from the surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0471"/>
+        <oboInOwl:hasRelatedSynonym>ocean_mixed_layer_thickness_defined_by_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_mixed_layer_thickness_defined_by_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Ocean mixed layer thickness defined by temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003101 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003101">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003099"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical thickness of the upper ocean mixed layer whose base is determined by a specified sigma-t density difference from the surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0469"/>
+        <oboInOwl:hasRelatedSynonym>ocean_mixed_layer_thickness_defined_by_sigma_t</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_mixed_layer_thickness_defined_by_sigma_t.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Ocean mixed layer thickness defined by sigma-t</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003102 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003102">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003099"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical thickness of the upper ocean mixed layer whose base is determined by a specified sigma-theta potential density difference from the surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0470"/>
+        <oboInOwl:hasRelatedSynonym>ocean_mixed_layer_thickness_defined_by_sigma_theta</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_mixed_layer_thickness_defined_by_sigma_theta.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Ocean mixed layer thickness defined by sigma-theta</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003103 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003103">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Magnitude of the velocity vector of moving seawater (ocean current speed).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0334"/>
+        <oboInOwl:hasRelatedSynonym>ocean current speed</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sea_water_speed</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_water_speed.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea water speed</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003104 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003104">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Zonal component of seawater current velocity, positive when directed eastward and negative when directed westward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0650"/>
+        <oboInOwl:hasRelatedSynonym>eastward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: eastward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Eastward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003105 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003105">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Meridional component of seawater current velocity, positive when directed northward and negative when directed southward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0494"/>
+        <oboInOwl:hasRelatedSynonym>northward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: northward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Northward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003106 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003106">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical component of seawater current velocity, positive when directed upward and negative when directed downward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0080"/>
+        <oboInOwl:hasRelatedSynonym>upward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: upward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Upward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003107 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003107">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003104"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Zonal component of ocean surface current velocity, positive when directed eastward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0266"/>
+        <oboInOwl:hasRelatedSynonym>surface_eastward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_eastward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Surface eastward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003108 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003108">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003105"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Meridional component of ocean surface current velocity, positive when directed northward.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0242"/>
+        <oboInOwl:hasRelatedSynonym>surface_northward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_northward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Surface northward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003109 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003109">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002000"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean trough-to-crest height of the highest one-third of ocean surface waves.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0385"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_significant_height</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>significant wave height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_significant_height.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave significant height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003110 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003110">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Average time interval between successive ocean surface wave crests passing a fixed point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SUM7H3HM"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_mean_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_mean_period.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave mean period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003111 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003111">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Wave period corresponding to the frequency of maximum variance spectral density (dominant energy peak) of ocean surface waves.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N31"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_period_at_variance_spectral_density_maximum</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_period_at_variance_spectral_density_maximum.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave peak period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003112 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003112">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which ocean surface waves propagate, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0384"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_from_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_from_direction. Opposite directional convention to Sea surface wave to direction (BERVO:0003113).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003113 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003113">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction toward which ocean surface waves propagate, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0386"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_to_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_to_direction. Opposite directional convention to Sea surface wave from direction (BERVO:0003112).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave to direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003114 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003114">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002000"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Greatest individual trough-to-crest vertical height of ocean surface waves observed over a specified interval.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/JNQS0CMX"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_maximum_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_maximum_height.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wave maximum height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003115 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003115">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003109"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Significant height of the high-frequency wind-generated sea wave component of the ocean surface wave spectrum.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0390"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_significant_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_significant_height.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface wind wave significant height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003116 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003116">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003109"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Significant height of the low-frequency swell wave component of the ocean surface wave spectrum.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0378"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_significant_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_significant_height.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea surface swell wave significant height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003117 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003117">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Eastward component of downward tangential momentum flux (shear stress) exerted by wind on the underlying surface per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0296"/>
+        <oboInOwl:hasRelatedSynonym>surface_downward_eastward_stress</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_downward_eastward_stress.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Surface downward eastward wind stress</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001451"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003118 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003118">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Northward component of downward tangential momentum flux (shear stress) exerted by wind on the underlying surface per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0300"/>
+        <oboInOwl:hasRelatedSynonym>surface_downward_northward_stress</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_downward_northward_stress.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Surface downward northward wind stress</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001451"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000184"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003119 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003119">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Net downward heat energy flux entering the ocean across the sea surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0298"/>
+        <oboInOwl:hasRelatedSynonym>surface_downward_heat_flux_in_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_downward_heat_flux_in_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Surface downward heat flux in sea water</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003120 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003120">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Net mass flux of freshwater in all phases entering seawater per unit horizontal area and time from precipitation, evaporation, river inflow, and sea-ice or land-ice melt.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10S1"/>
+        <oboInOwl:hasRelatedSynonym>water_flux_into_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_flux_into_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Freshwater mass flux into sea water</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003121 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003121">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Equivalent salt mass flux per unit horizontal area and time that would produce the same change in sea surface salinity as the freshwater flux out of seawater.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N47"/>
+        <oboInOwl:hasRelatedSynonym>virtual_salt_flux_into_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: virtual_salt_flux_into_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Virtual salt flux into sea water</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003122 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003122">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Fraction of a horizontal grid-cell area covered by sea or ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0419"/>
+        <oboInOwl:hasRelatedSynonym>sea_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Sea area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
     </Class>
     
 
@@ -74283,6 +75293,18 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_8001451 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001451">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Tangential force per unit area acting parallel to a surface or interface, such as wind stress exerted on the ocean or land surface.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Shear stress</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_9000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000000">
@@ -74950,6 +75972,18 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:comment>Snowpack variables are grouped under Snow variable (BERVO:9000027) and permafrost soil variables under Soil variable (BERVO:9000026) / Soil heat variable (BERVO:9000024).</rdfs:comment>
         <rdfs:label>Cryosphere variable</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_9000051 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_9000051">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0000000"/>
+        <obo:IAO_0000115>Variable characterizing physical, chemical, optical, or dynamical properties of the ocean and seawater.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
+        <rdfs:label>Oceanographic variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
 </rdf:RDF>
