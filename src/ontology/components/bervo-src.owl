@@ -24766,7 +24766,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001439">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000022"/>
         <obo:IAO_0000115>The proportion of ground surface area covered by snow, expressed as a dimensionless fraction from zero to one. This parameter affects surface albedo, energy balance, soil insulation, and hydrological processes, making it essential for modeling seasonal snowpack dynamics and ecosystem responses to snow cover.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0251"/>
         <oboInOwl:hasRelatedSynonym>FracSurfAsSnow_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_snow_area_fraction</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SurfSoilDataType.txt</rdfs:comment>
         <rdfs:label>Fraction of snow cover</rdfs:label>
@@ -26124,7 +26126,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001522">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The maximum depth of seasonal thaw in permafrost soils, representing the thickness of the seasonally unfrozen layer. This parameter is critical for modeling permafrost dynamics, root zone availability, biogeochemical processes, and ecosystem functioning in cold climate regions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN2202"/>
         <oboInOwl:hasRelatedSynonym>ActiveLayDepZ_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>permafrost_active_layer_thickness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilPhysDataType.txt</rdfs:comment>
         <rdfs:label>Active layer depth of a permafrost soil</rdfs:label>
@@ -26682,10 +26686,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001556">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
         <obo:IAO_0000115>The thermal state of snow layers within a snowpack, measured in degrees Celsius or Kelvin. This parameter controls snow metamorphism, melting rates, sublimation processes, and ice formation, making it fundamental for predicting snowmelt timing and water resource availability.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A23"/>
         <oboInOwl:hasRelatedSynonym>TCSnow_snvr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TSN</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>snow-temperature</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: snow-temperature [K]. AmeriFlux FP-Standard base name: TSN.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>temperature_in_surface_snow</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>ATS: snow-temperature [K]. AmeriFlux FP-Standard base name: TSN. CF standard name temperature_in_surface_snow (NVS.P07:CFV15A23) refers to bulk temperature within surface snow rather than surface skin temperature.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
         <rdfs:label>Snow temperature</rdfs:label>
@@ -26793,8 +26799,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001563">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
         <obo:IAO_0000115>The mass of snow per unit volume within a snowpack layer, representing compaction state and water equivalent. This parameter controls thermal conductivity, albedo characteristics, metamorphism rates, and mechanical properties affecting avalanche risk and meltwater production timing.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XEVWT81B"/>
         <oboInOwl:hasRelatedSynonym>SnoDens_snvr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>snow-density</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_snow_density</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: snow-density [kg m-3].</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
@@ -26952,12 +26960,14 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001572">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
         <obo:IAO_0000115>The total vertical thickness of snow cover from ground surface to snow surface. This parameter represents water storage potential, insulation capacity, and habitat modification effects, fundamental for hydrological forecasting, avalanche assessment, and ecosystem impact studies.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0222"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/depthSnow"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/snowDepth"/>
         <oboInOwl:hasRelatedSynonym>D_SNOW</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SnowDepth_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>snow-depth</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-snow_depth</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>surface_snow_thickness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: surface-snow_depth and snow-depth [m]. ODM2 variable name concept &quot;Snow depth&quot;: Snow depth. ODM2 variable name concept &quot;Depth, snow&quot;: Depth of snow. AmeriFlux FP-Standard base name: D_SNOW. AmeriFlux reports it in cm.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SnowDataType.txt</rdfs:comment>
@@ -32109,9 +32119,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001873">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
         <obo:IAO_0000115>Depth or volume of liquid water that would result from melting the snowpack or a snowpack component over a unit area or grid cell.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0572"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/snowWaterEquivalent"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_surface_snow_amount</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>snow-water_equivalent</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: snow-water_equivalent [m]. Generic depth form; whole-snowpack and component water equivalents (including EcoSIM volume-per-grid-cell forms) sit under this term. ODM2 variable name concept &quot;Snow water equivalent&quot;: The depth of water if a snow cover is completely melted, expressed in units of depth, on a corresponding horizontal surface area.</rdfs:comment>
+        <rdfs:comment>ATS: snow-water_equivalent [m]. Generic depth form; whole-snowpack and component water equivalents (including EcoSIM volume-per-grid-cell forms) sit under this term. ODM2 variable name concept &quot;Snow water equivalent&quot;: The depth of water if a snow cover is completely melted, expressed in units of depth, on a corresponding horizontal surface area. Mass-per-area counterpart is Surface snow mass content (BERVO:0003032, NVS.P07:CFSN0250, kg{H2O}.m-2).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Hydrogen through Antigravity (Nov 30 2026), broadened for component water equivalents, issue #67</rdfs:comment>
         <rdfs:label>Snow water equivalent</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -32212,7 +32224,7 @@
         <obo:IAO_0000115>Direct conversion of snowpack ice to water vapor lost to the atmosphere, without passing through the liquid phase.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>EVAPS_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-sublimation_snow</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-sublimation_snow, written from EcoSIM EVAPS_col in the ATS-EcoSIM coupling.</rdfs:comment>
+        <rdfs:comment>ATS: surface-sublimation_snow, written from EcoSIM EVAPS_col in the ATS-EcoSIM coupling. Mass-flux counterpart is Surface snow sublimation mass flux (BERVO:0003035, NVS.P07:T49JD242, kg{H2O}.m-2.s-1).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:comment>HydroThermData.F90</rdfs:comment>
         <rdfs:label>Snowpack sublimation</rdfs:label>
@@ -39334,7 +39346,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0570"/>
         <oboInOwl:hasRelatedSynonym>P_SNOW</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>lwe_thickness_of_snowfall_amount</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux FP-Standard base name: P_SNOW. AmeriFlux gives it in mm without saying whether snow depth or water equivalent is meant; it is taken here as water equivalent, as its parent Precipitation amount is, because AmeriFlux reports snow depth separately as D_SNOW (Snowpack depth, BERVO:0001572). Distinct from Snowfall measurement (BERVO:0001422), the snowfall forcing of EcoSIM and ATS as a rate; this term is the water equivalent accumulated over a reporting period. CF snowfall_amount (NVS.P07:CFSN0343) expresses the same snowfall as mass per unit area (kg m-2).</rdfs:comment>
+        <rdfs:comment>AmeriFlux FP-Standard base name: P_SNOW. AmeriFlux gives it in mm without saying whether snow depth or water equivalent is meant; it is taken here as water equivalent, as its parent Precipitation amount is, because AmeriFlux reports snow depth separately as D_SNOW (Snowpack depth, BERVO:0001572). Distinct from Snowfall measurement (BERVO:0001422), the snowfall forcing of EcoSIM and ATS as a rate; this term is the water equivalent accumulated over a reporting period. CF snowfall_amount (NVS.P07:CFSN0343) expresses the same snowfall as mass per unit area (kg m-2). Mass-per-area counterpart is Snowfall mass amount (BERVO:0003041, NVS.P07:CFSN0343, kg{H2O}.m-2).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:label>Snowfall amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -53181,6 +53193,783 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003032 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003032">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Mass of surface snow resting on solid ground or surface ice cover per unit horizontal area, excluding falling snow and snow intercepted on vegetation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0250"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_amount. Liquid-water-equivalent depth counterpart is Snow water equivalent (BERVO:0001873, NVS.P07:CFSN0572, m).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003033 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003033">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Mass of unfrozen liquid water retained within the surface snowpack per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A4"/>
+        <oboInOwl:hasRelatedSynonym>liquid_water_content_of_surface_snow</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: liquid_water_content_of_surface_snow.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow liquid water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003034 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003034">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Mass of surface snow converted from solid ice to liquid water by melting per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0254"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_melt_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_melt_flux. Latent-heat counterpart is Surface snow melt heat flux (BERVO:0003036, W.m-2).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow melt mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003035 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003035">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Mass of surface snow converted directly from solid ice to water vapor and transferred into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/T49JD242"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_sublimation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_sublimation_flux. Distinct from EcoSIM Snowpack sublimation (BERVO:0001878, m3{H2O}.h-1/{grid}). Latent-heat counterpart is Surface snow sublimation heat flux (BERVO:0003037, W.m-2).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow sublimation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003036 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003036">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Latent heat energy flux consumed in melting surface snow at the freezing point per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0255"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_melt_heat_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_melt_heat_flux. Mass-flux counterpart is Surface snow melt mass flux (BERVO:0003034, kg{H2O}.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow melt heat flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003037 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003037">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Latent heat energy flux consumed in sublimating surface snow directly to water vapor per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0221"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_sublimation_heat_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_sublimation_heat_flux. Mass-flux counterpart is Surface snow sublimation mass flux (BERVO:0003035, kg{H2O}.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow sublimation heat flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003038 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003038">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Characteristic linear dimension (radius or diameter) of ice grains composing a snow layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0339"/>
+        <oboInOwl:hasRelatedSynonym>snow_grain_size</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: snow_grain_size.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Snow grain size</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000350"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003039 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003039">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Elapsed time since surface snow accumulated on the ground or surface ice cover.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A2"/>
+        <oboInOwl:hasRelatedSynonym>age_of_surface_snow</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: age_of_surface_snow.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Surface snow age</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001392"/>
+        <bervo:BERVO_has_unit>d</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003040 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003040">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002999"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Mass of intercepted snow resting on vegetation canopy surfaces per unit horizontal ground area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7FTOMMAT"/>
+        <oboInOwl:hasRelatedSynonym>canopy_snow_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: canopy_snow_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Canopy intercepted snow mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003041 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003041">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Cumulative mass of solid snow precipitation arriving at a horizontal surface per unit area over a specified time interval.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0343"/>
+        <rdfs:comment>CF standard name: snowfall_amount (not recorded as a synonym because Snowfall amount is the label of BERVO:0002274, the liquid-water-equivalent depth counterpart in mm, NVS.P07:CFSN0570).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Snowfall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003042 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003042">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Fraction of a horizontal land or grid-cell area underlain by permafrost (soil or rock remaining at or below zero degrees Celsius for two or more consecutive years).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN2203"/>
+        <oboInOwl:hasRelatedSynonym>permafrost_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: permafrost_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Permafrost area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001060"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003043 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003043">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Vertical thickness of the subsurface permafrost layer (soil or rock remaining at or below zero degrees Celsius for two or more consecutive years).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A33"/>
+        <oboInOwl:hasRelatedSynonym>permafrost_layer_thickness</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: permafrost_layer_thickness. Distinct from Active layer depth of a permafrost soil (BERVO:0001522, the seasonally thawing layer above permafrost).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Permafrost layer thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001060"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001060"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003044 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003044">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Mass of unfrozen liquid water contained within a permafrost layer per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A17"/>
+        <oboInOwl:hasRelatedSynonym>liquid_water_content_of_permafrost_layer</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: liquid_water_content_of_permafrost_layer.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Permafrost layer liquid water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001060"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003045 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003045">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001870"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <obo:IAO_0000115>Conductive heat transfer rate through frozen soil or rock per unit cross-sectional area and unit temperature gradient.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IBM1DBIU"/>
+        <oboInOwl:hasRelatedSynonym>thermal_conductivity_of_frozen_ground</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: thermal_conductivity_of_frozen_ground.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Frozen ground thermal conductivity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000589"/>
+        <bervo:BERVO_has_unit>W.m-1.K-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000719"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003046 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003046">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002969"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <obo:IAO_0000115>Heat energy required to raise the temperature of one kilogram of frozen soil or rock by one kelvin.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Z5X836ZU"/>
+        <oboInOwl:hasRelatedSynonym>specific_heat_capacity_of_frozen_ground</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: specific_heat_capacity_of_frozen_ground.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Frozen ground specific heat capacity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000147"/>
+        <bervo:BERVO_has_unit>J.kg-1.K-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000719"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003047 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003047">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Fraction of a horizontal ocean or grid-cell surface area covered by sea ice.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0424"/>
+        <oboInOwl:hasRelatedSynonym>sea ice concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sea_ice_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003048 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Horizontal surface area actually occupied by sea ice within a specified ocean region or grid cell.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0423"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_area. Distinct from Sea ice extent (BERVO:0003049), which sums the full area of grid cells exceeding a sea ice area fraction threshold.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003049 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003049">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Total horizontal area of all ocean grid cells in which the sea ice area fraction equals or exceeds a specified threshold (commonly 15 percent).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0364"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_extent</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_extent. Distinct from Sea ice area (BERVO:0003048).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice extent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003050 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003050">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical thickness of a sea ice layer from its lower submerged base to its upper surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0369"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_thickness</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_thickness. Equal to the sum of Sea ice draft (BERVO:0003054) and Sea ice freeboard (BERVO:0003055).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003051 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003051">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Total three-dimensional volume occupied by sea ice within a specified ocean region or grid cell.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0371"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_volume</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_volume.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice volume</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
+        <bervo:BERVO_has_unit>km3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003052 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003052">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Mass of sea ice per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0422"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_amount. Domain-integrated total counterpart is Sea ice mass (BERVO:0003053, kg).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003053 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003053">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Total mass of sea ice within a specified ocean region or grid cell.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0366"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_mass</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_mass. Per-area counterpart is Sea ice mass content (BERVO:0003052, kg.m-2).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice mass</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>kg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003054 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003054">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical depth of the lower surface of sea ice below the surrounding sea water surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0425"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_draft</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_draft. Together with Sea ice freeboard (BERVO:0003055), sums to Sea ice thickness (BERVO:0003050).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice draft</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003055 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003055">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical height of the upper surface of sea ice above the surrounding sea water surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0365"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_freeboard</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_freeboard. Together with Sea ice draft (BERVO:0003054), sums to Sea ice thickness (BERVO:0003050).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice freeboard</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003056 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003056">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001507"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Ratio of outgoing to incoming shortwave solar irradiance at a sea ice surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N34"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_albedo</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_albedo.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice albedo</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000263"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003057 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003057">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Bulk internal temperature of sea ice, distinct from the sea ice surface skin temperature.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0368"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_temperature. Surface skin temperature counterpart is Sea ice surface temperature (BERVO:0003058).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003058 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003058">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Temperature of the upper exposed surface (skin) of sea ice.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A37"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_surface_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_surface_temperature. Bulk internal counterpart is Sea ice temperature (BERVO:0003057).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice surface temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003059 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003059">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Dissolved salt content of sea ice.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A36"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_salinity. Commonly expressed on the dimensionless Practical Salinity Scale (PSS-78) or as a mass fraction (g/kg, [ppth]).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003060 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003060">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Elapsed time since sea ice initially formed by freezing of seawater.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A1"/>
+        <oboInOwl:hasRelatedSynonym>age_of_sea_ice</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: age_of_sea_ice.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice age</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001392"/>
+        <bervo:BERVO_has_unit>a</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003061 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003061">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Magnitude of the horizontal drift velocity of sea ice.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0367"/>
+        <oboInOwl:hasRelatedSynonym>sea_ice_speed</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_ice_speed.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice speed</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003062 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003062">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Fraction of a horizontal ground or grid-cell area covered by land ice (glaciers, ice caps, ice sheets, and ice shelves).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0576"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003063 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003063">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical thickness of a glacier, ice cap, ice sheet, or ice shelf from its lower base to its upper surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0587"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_thickness</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_thickness.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003064 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003064">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Total mass of land ice (glaciers, ice caps, ice sheets, and ice shelves) within a specified region or grid cell.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VZQCHS2G"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_mass</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_mass.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice mass</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>kg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003065 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003065">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Internal temperature of land ice (glaciers, ice caps, ice sheets, or ice shelves).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0586"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_temperature. Lower-boundary counterpart is Land ice basal temperature (BERVO:0003066).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003066 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003066">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003065"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Temperature of land ice at its lower boundary resting on bedrock or ocean water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/H0ENNJ9V"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_basal_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_basal_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice basal temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003067 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003067">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Net mass of ice gained or lost at the upper surface of land ice per unit horizontal area and time, where positive values indicate accumulation and negative values indicate ablation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/E1OEHVNH"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_surface_specific_mass_balance_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_surface_specific_mass_balance_flux. Basal counterpart is Land ice basal specific mass balance flux (BERVO:0003068).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice surface specific mass balance flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003068 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003068">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Net mass of ice gained or lost at the lower basal boundary of land ice per unit horizontal area and time, where positive values indicate basal freezing and negative values indicate basal melt.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VGGKKZOX"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_basal_specific_mass_balance_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_basal_specific_mass_balance_flux. Surface counterpart is Land ice surface specific mass balance flux (BERVO:0003067).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice basal specific mass balance flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003069 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003069">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical ice thickness equivalent lost from land ice per unit time through iceberg calving into the ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0580"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_calving_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_calving_rate (canonical CF unit m.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice calving rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003070 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003070">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003062"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Fraction of a horizontal grid-cell area covered by grounded ice sheet resting on bedrock rather than floating on ocean water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3DXQHARK"/>
+        <oboInOwl:hasRelatedSynonym>grounded_ice_sheet_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: grounded_ice_sheet_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Grounded ice sheet area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003071 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003071">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003062"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Fraction of a horizontal grid-cell area covered by floating ice shelf attached to a grounded ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/B58LZ0OO"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_shelf_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_shelf_area_fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Floating ice shelf area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
     </Class>
     
 
@@ -73470,6 +74259,30 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_8001449 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001449">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <obo:IAO_0000115>Ice floating in the sea formed by the freezing of seawater, distinct from icebergs calved from land ice.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Sea ice</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001450 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001450">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <obo:IAO_0000115>Glaciers, ice caps, and ice sheets resting on bedrock together with connected floating ice shelves.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Land ice</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_9000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000000">
@@ -74124,6 +74937,18 @@
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:comment>Red edge position (BERVO:0002309), a wavelength derived from the shape of the reflectance spectrum across the red edge, is the one member with a unit.</rdfs:comment>
         <rdfs:label>Spectral vegetation index</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_9000050 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_9000050">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0000000"/>
+        <obo:IAO_0000115>Variable characterizing frozen water components of the Earth system, including sea ice, glaciers, ice sheets, ice shelves, snow cover, and permafrost.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
+        <rdfs:label>Cryosphere variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
 </rdf:RDF>
