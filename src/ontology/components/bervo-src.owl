@@ -55028,11 +55028,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003126 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003126">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001956"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Net downward molar transfer of molecular oxygen (O2) across the air-sea or surface-atmosphere interface per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N66"/>
         <oboInOwl:hasRelatedSynonym>surface_downward_mole_flux_of_molecular_oxygen</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_downward_mole_flux_of_molecular_oxygen.</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_downward_mole_flux_of_molecular_oxygen. Applies across surface-atmosphere interfaces including air-sea exchange.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Surface downward oxygen molar flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
@@ -55210,11 +55211,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003135 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003135">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Downward mass transfer of carbon dioxide expressed as carbon across the surface from the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N65"/>
         <oboInOwl:hasRelatedSynonym>surface_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon. Molar counterpart is Surface downward carbon dioxide molar flux (BERVO:0003136); net-downward CF counterpart including riverine export is Surface net downward carbon dioxide carbon mass flux (BERVO:0003005).</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon. Applies to both air-sea and land-atmosphere CO2 exchange (e.g. CMIP nbp). Molar counterpart is Surface downward carbon dioxide molar flux (BERVO:0003136); net-downward CF counterpart including riverine export is Surface net downward carbon dioxide carbon mass flux (BERVO:0003005).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Surface downward carbon dioxide carbon mass flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
@@ -55229,11 +55231,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003136 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003136">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Downward molar transfer of carbon dioxide across the surface from the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A21"/>
         <oboInOwl:hasRelatedSynonym>surface_downward_mole_flux_of_carbon_dioxide</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_downward_mole_flux_of_carbon_dioxide. Mass counterpart is Surface downward carbon dioxide carbon mass flux (BERVO:0003135); sign-agnostic net vertical counterpart is Carbon dioxide flux (BERVO:0001943).</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_downward_mole_flux_of_carbon_dioxide. Applies across surface-atmosphere interfaces including air-sea exchange. Mass counterpart is Surface downward carbon dioxide carbon mass flux (BERVO:0003135); sign-agnostic net vertical counterpart is Carbon dioxide flux (BERVO:0001943).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Surface downward carbon dioxide molar flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
@@ -55910,7 +55913,7 @@
         <obo:IAO_0000115>Upward molar emission flux of dimethyl sulfide (DMS) from the ocean surface to the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N68"/>
         <oboInOwl:hasRelatedSynonym>surface_upward_mole_flux_of_dimethyl_sulfide</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_upward_mole_flux_of_dimethyl_sulfide.</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_upward_mole_flux_of_dimethyl_sulfide. Scoped under Oceanographic variable because marine biogenic emission is the dominant surface DMS flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 6</rdfs:comment>
         <rdfs:label>Surface upward dimethyl sulfide molar flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
