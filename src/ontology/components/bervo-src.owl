@@ -57159,7 +57159,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003232">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Ratio of outgoing shortwave radiative flux leaving the top of the atmosphere to incoming solar shortwave radiative flux at the top of the atmosphere.</obo:IAO_0000115>
+        <obo:IAO_0000115>Ratio of outgoing shortwave radiative flux leaving the top of the atmosphere to incoming solar shortwave radiative flux at the top of the atmosphere, integrated across the solar spectrum.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0479"/>
         <oboInOwl:hasRelatedSynonym>planetary_albedo</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: planetary_albedo. Surface counterpart is Surface albedo (BERVO:0001507).</rdfs:comment>
@@ -57570,6 +57570,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0737"/>
         <oboInOwl:hasExactSynonym>Brunt-Väisälä frequency in air</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>brunt_vaisala_frequency_in_air</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>buoyancy frequency</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: brunt_vaisala_frequency_in_air.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
         <rdfs:label>Brunt-Vaisala frequency in air</rdfs:label>
@@ -57842,7 +57843,7 @@
         <obo:IAO_0000115>Fraction of horizontal area covered by fog near the Earth&apos;s surface.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/18AFGUED"/>
         <oboInOwl:hasRelatedSynonym>fog_area_fraction</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: fog_area_fraction.</rdfs:comment>
+        <rdfs:comment>CF standard name: fog_area_fraction. Intentionally not parented under Cloud cover (BERVO:0001905) because CF and operational meteorology treat surface fog separately from cloud-cover area fraction.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 8</rdfs:comment>
         <rdfs:label>Fog area fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
