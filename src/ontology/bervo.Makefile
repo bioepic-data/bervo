@@ -17,6 +17,11 @@ BROWSER_DATA = ../../docs/assets/data/bervo-browser.json
 # Build the ODK-managed component from the repo-tracked template.
 # Depends on this makefile too: a --add-prefix change alters the emitted IRIs,
 # so the component must rebuild even when the template itself is unchanged.
+#
+# NVS.P07 CURIEs omit the trailing slash (e.g., NVS.P07:CFSN0023) to avoid
+# trailing slashes in CURIE local IDs. Note that NVS's canonical SKOS rdf:about
+# URI ends with '/', so exact-IRI RDF/SPARQL joins need trailing-slash
+# normalisation; the slash-free IRI resolves via HTTP 301 -> 200 OK (#304, #309).
 $(BERVO_COMPONENT): $(BERVO_TEMPLATE) bervo-annotations.ttl bervo.Makefile | $(COMPONENTSDIR)
 	$(ROBOT) template \
 	  --add-prefix 'BERVO: https://w3id.org/bervo/BERVO_' \
