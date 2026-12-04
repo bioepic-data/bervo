@@ -43711,7 +43711,7 @@
         <oboInOwl:hasExactSynonym>plant nitrogen pool</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>vegetation_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), after Vegetation biomass (BERVO:0001970), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 451, 455, 468, 501, 528, 1502, 2787. Organ and status go in contexts. The nitrogen counterpart of Vegetation biomass (BERVO:0001970). Distinct from Leaf nitrogen content per unit area (BERVO:0002187), which is per unit leaf area. Vegetation carbon stock (BERVO:0002536) is its carbon counterpart.</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 451, 455, 468, 501, 528, 1502, 2787. Organ and status go in contexts. The nitrogen counterpart of Vegetation biomass (BERVO:0001970). Distinct from Leaf nitrogen content per unit area (BERVO:0002187), which is per unit leaf area. Vegetation carbon stock (BERVO:0002536) is its carbon counterpart. CF organ-level nitrogen stocks now have dedicated subclasses (Leaf/Stem/Root nitrogen stock, BERVO:0003025-0003027); organ and status in contexts remain for the TRY variants.</rdfs:comment>
         <rdfs:label>Vegetation nitrogen stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
@@ -43993,7 +43993,7 @@
         <oboInOwl:hasExactSynonym>plant carbon pool</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>vegetation_mass_content_of_carbon</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 02 2026), after Vegetation nitrogen stock (BERVO:0002520), TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 1498, 1761, 2017, 2273, 2529. Organ and status go in contexts. The carbon counterpart of Vegetation biomass (BERVO:0001970) and Vegetation nitrogen stock (BERVO:0002520).</rdfs:comment>
+        <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 1498, 1761, 2017, 2273, 2529. Organ and status go in contexts. The carbon counterpart of Vegetation biomass (BERVO:0001970) and Vegetation nitrogen stock (BERVO:0002520). CF organ-level carbon stocks now have dedicated subclasses (Leaf/Stem/Root carbon stock, BERVO:0003019-0003021); organ and status in contexts remain for the TRY variants.</rdfs:comment>
         <rdfs:label>Vegetation carbon stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
@@ -52919,6 +52919,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003019 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003019">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of carbon stored in living plant leaves per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IBL3SXY3"/>
@@ -52939,6 +52940,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003020 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003020">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of carbon stored in living plant stems per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QHQLM3BE"/>
@@ -52959,6 +52961,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003021 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003021">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002536"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of carbon stored in living plant roots per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UKJ8WY6A"/>
@@ -53039,6 +53042,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003025 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003025">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of nitrogen stored in living plant leaves per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VANF5FEN"/>
@@ -53059,6 +53063,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003026 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003026">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of nitrogen stored in living plant stems per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PB6R50XR"/>
@@ -53079,6 +53084,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003027 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003027">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002520"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of nitrogen stored in living plant roots per unit horizontal ground area.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Q0PYW5XC"/>
