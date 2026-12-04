@@ -15489,7 +15489,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000882">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
         <obo:IAO_0000115>The negative logarithm of hydrogen ion concentration in soil solution, representing soil acidity or alkalinity conditions that affect chemical reactions and biological processes. This soil pH influences nutrient availability, microbial activity, and plant growth in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GAGPRVHP/"/>
         <oboInOwl:hasRelatedSynonym>PH_vr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>soil_water_ph</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilBGCDataType.txt</rdfs:comment>
         <rdfs:label>Soil pH</rdfs:label>
@@ -25371,9 +25373,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001477">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
         <obo:IAO_0000115>The thermal state of soil at specified depths. This parameter controls reaction rates, microbial activity, root growth, and nutrient cycling processes, making it fundamental for modeling all temperature-dependent biological and chemical processes in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0354/"/>
         <oboInOwl:hasRelatedSynonym>TKS_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TKSoil1_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TS</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>soil_temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: temperature [K] on the subsurface domain. EcoSIM TKSoil1_vr is the intermediate time step copy of this variable that receives it in the ATS-EcoSIM coupling. AmeriFlux FP-Standard base name: TS. AmeriFlux reports it in degrees Celsius.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilHeatDataType.txt</rdfs:comment>
@@ -25766,6 +25770,7 @@
     <!-- https://w3id.org/bervo/BERVO_0001501 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001501">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002972"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The maximum rate of water movement through saturated soil in the vertical direction under the influence of gravity. This parameter is fundamental for modeling groundwater recharge, drainage processes, and vertical water redistribution in soil profiles across terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SatHydroCondVert_vr</oboInOwl:hasRelatedSynonym>
@@ -25782,6 +25787,7 @@
     <!-- https://w3id.org/bervo/BERVO_0001502 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001502">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002972"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The maximum rate of water movement through saturated soil in the horizontal direction under hydraulic gradients. This parameter controls lateral water flow, subsurface drainage patterns, and hillslope hydrology processes that redistribute water across landscape positions in watershed systems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SatHydroCondHrzn_vr</oboInOwl:hasRelatedSynonym>
@@ -26153,9 +26159,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001524">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The fraction of soil volume occupied by pore spaces filled with air or water, representing void space in the soil matrix. This parameter controls water storage capacity, gas diffusion rates, root penetration, and is fundamental for modeling soil hydraulic conductivity and aeration in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0351/"/>
         <oboInOwl:hasRelatedSynonym>POROSI_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>POROS_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>porosity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>soil_porosity</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: porosity [-] on the subsurface domain, written into EcoSIM POROS_vr in the ATS-EcoSIM coupling.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilPropertyDataType.txt</rdfs:comment>
@@ -26190,8 +26198,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001526">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The mass of sand-sized particles per unit mass of soil, representing the coarse mineral fraction in soil texture. This parameter affects soil drainage, aeration, water infiltration rates, and is essential for determining hydraulic conductivity and soil physical behavior in hydrological models.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QYA7ZFMF/"/>
         <oboInOwl:hasRelatedSynonym>CSAND_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SOIL_TEX_SAND</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_sand_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>HWSD2: SAND [% weight], 0.05 to 2 mm in the fine earth. AmeriFlux BADM variable name: SOIL_TEX_SAND.</rdfs:comment>
         <rdfs:comment>SoilPropertyDataType.txt</rdfs:comment>
@@ -26209,8 +26219,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001527">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The mass of silt-sized particles per unit mass of soil, representing the intermediate mineral fraction in soil texture. This parameter influences water retention capacity, nutrient holding capacity, and contributes to soil structure formation and erodibility characteristics in agricultural and natural systems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5PJT1ZMA/"/>
         <oboInOwl:hasRelatedSynonym>CSILT_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SOIL_TEX_SILT</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_silt_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>HWSD2: SILT [% weight], 0.002 to 0.05 mm in the fine earth. AmeriFlux BADM variable name: SOIL_TEX_SILT.</rdfs:comment>
         <rdfs:comment>SoilPropertyDataType.txt</rdfs:comment>
@@ -26228,8 +26240,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001528">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The mass of clay-sized particles per unit mass of soil, representing the fine mineral fraction with high surface area. This parameter controls water retention, nutrient adsorption, soil plasticity, and swelling behavior, making it crucial for modeling soil hydraulic properties and chemical reactivity.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/P9XAB8CM/"/>
         <oboInOwl:hasRelatedSynonym>CCLAY_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SOIL_TEX_CLAY</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_clay_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>HWSD2: CLAY [% weight], less than 0.002 mm in the fine earth. AmeriFlux BADM variable name: SOIL_TEX_CLAY.</rdfs:comment>
         <rdfs:comment>SoilPropertyDataType.txt</rdfs:comment>
@@ -26349,10 +26363,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001535">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The mass of dry soil per unit volume including pore spaces, representing soil compaction and structure. This parameter affects porosity, water storage capacity, root penetration resistance, and is fundamental for converting between mass-based and volume-based soil property measurements.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/K88UQGUS/"/>
         <oboInOwl:hasRelatedSynonym>SOIL_CHEM_BD</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SoilBulkDensity_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>bulk_density</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: bulk_density, computed in the ATS-EcoSIM coupling from density_rock and porosity. HWSD2: BULK [g/cm3] in HWSD2_LAYERS and BULK_DENSITY in HWSD2_SMU. AmeriFlux BADM variable name: SOIL_CHEM_BD.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>dry_soil_density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>ATS: bulk_density, computed in the ATS-EcoSIM coupling from density_rock and porosity. HWSD2: BULK [g/cm3] in HWSD2_LAYERS and BULK_DENSITY in HWSD2_SMU. AmeriFlux BADM variable name: SOIL_CHEM_BD. CF soil_density (NVS.P07:R081FSL7/) refers to in-situ natural (wet) soil bulk density rather than oven-dry bulk density.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SoilPropertyDataType.txt</rdfs:comment>
         <rdfs:label>Soil bulk density</rdfs:label>
@@ -28479,7 +28495,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001660">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
         <obo:IAO_0000115>The mass of organic matter per unit mass of soil, representing total organic content from all sources. This parameter controls soil physical properties, nutrient retention capacity, and biological activity in terrestrial ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/HAAN5RSL/"/>
         <oboInOwl:hasRelatedSynonym>CSoilOrgM_vr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_organic_matter_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>SOMDataType.txt</rdfs:comment>
         <rdfs:label>Soil organic matter content</rdfs:label>
@@ -29940,11 +29958,13 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001743">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The volume of water present in soil expressed as a fraction of the total soil volume, representing the three-dimensional water storage capacity and current moisture status of soil systems. This fundamental parameter controls plant water availability, microbial activity, and biogeochemical processes, and is essential for understanding soil hydrology, irrigation management, and ecosystem water balance in terrestrial environments.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSNA042/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/volumetricWaterContent"/>
         <oboInOwl:hasRelatedSynonym>SWC</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>THETW_vr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_condensed_water_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM THETW_vr is a volume fraction of bulk soil. The ATS-EcoSIM coupling currently writes ATS saturation_liquid, a fraction of pore volume, into it; see Soil liquid water saturation. ODM2 variable name concept &quot;Volumetric water content&quot;: Volume of liquid water relative to bulk volume. Used for example to quantify soil moisture. AmeriFlux FP-Standard base name: SWC. AmeriFlux reports it in percent. BADM reports this quantity under a stated condition as SOIL_TEX_WILT, SOIL_TEX_FIELD_CAP and SOIL_TEX_SAT, which are this term with Wilting point, Field capacity or Saturation in contexts, and as PFCURVE_SWC, a point on a water retention curve paired with PFCURVE_MP on Soil water potential. These codes are not synonyms because each is the quantity under a condition.</rdfs:comment>
+        <rdfs:comment>EcoSIM THETW_vr is a volume fraction of bulk soil. The ATS-EcoSIM coupling currently writes ATS saturation_liquid, a fraction of pore volume, into it; see Soil liquid water saturation. ODM2 variable name concept &quot;Volumetric water content&quot;: Volume of liquid water relative to bulk volume. Used for example to quantify soil moisture. AmeriFlux FP-Standard base name: SWC. AmeriFlux reports it in percent. BADM reports this quantity under a stated condition as SOIL_TEX_WILT, SOIL_TEX_FIELD_CAP and SOIL_TEX_SAT, which are this term with Wilting point, Field capacity or Saturation in contexts, and as PFCURVE_SWC, a point on a water retention curve paired with PFCURVE_MP on Soil water potential. These codes are not synonyms because each is the quantity under a condition. CF condensed_water (NVS.P07:CFSNA042/) means liquid and ice whereas EcoSIM THETW_vr, ODM2 volumetric water content, and AmeriFlux SWC are liquid-only, so the P07 mapping is a close match rather than exact; the ice component is Volumetric ice content (BERVO:0001744).</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Volumetric water content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -29960,7 +29980,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001744">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The volume of ice present in soil expressed as a fraction of the total soil volume, representing the frozen water component that occupies pore spaces in cold climate soils. This parameter is crucial for understanding freeze-thaw processes, soil thermal dynamics, and hydrological changes in seasonally frozen soils and permafrost regions where ice content affects soil structure, water movement, and biogeochemical processes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0068/"/>
         <oboInOwl:hasRelatedSynonym>THETI_vr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_frozen_water_in_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Volumetric ice content</rdfs:label>
@@ -30925,6 +30947,7 @@
         <obo:IAO_0000115>The water potential of soil when all pore spaces are completely filled with water, representing the upper limit of soil water energy status. This parameter defines the reference point for soil water potential measurements and is critical for understanding soil water retention characteristics and plant water availability.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>PSISE_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Sign-opposite CF counterpart is soil_suction_at_saturation (NVS.P07:CFSN0353/), expressed as positive tensile stress.</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Soil water potential at saturation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000789"/>
@@ -31805,8 +31828,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001858">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The mass of water present in soil expressed relative to the mass of dry soil, commonly determined by weighing a moist soil sample, drying it to constant mass, and dividing the lost water mass by the dry soil mass.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Y7NOULT3/"/>
         <oboInOwl:hasExactSynonym>gravimetric soil water content</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>soil gravimetric water content</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>mass_ratio_of_moisture_to_dry_soil</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Codex CLI (Jun 4 2026) via John-Marc Chandonia in PR #34</rdfs:comment>
         <rdfs:label>Gravimetric water content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -31912,7 +31937,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001864">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>Fraction of the soil pore volume occupied by liquid water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/7GIUIDHD/"/>
         <oboInOwl:hasRelatedSynonym>saturation_liquid</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_liquid_water_in_soil_pores</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: saturation_liquid [-] on the subsurface domain. In the ATS-EcoSIM coupling this value is written into EcoSIM THETW_vr, which BERVO records as Volumetric water content, a fraction of bulk soil volume rather than of pore volume.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
         <rdfs:label>Soil liquid water saturation</rdfs:label>
@@ -32022,6 +32049,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001870">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
         <obo:IAO_0000115>Rate of heat conduction through bulk soil per unit temperature gradient, integrating the solid, water, ice, and air phases present.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0356/"/>
+        <oboInOwl:hasRelatedSynonym>soil_thermal_conductivity</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>thermal_conductivity</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>ATS: thermal_conductivity [W m-1 K-1] on the subsurface domain.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
@@ -33417,10 +33446,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001946">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Rate of water loss to the atmosphere by evaporation from soil, water, and wet surfaces, per unit area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0527/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/evaporation"/>
         <oboInOwl:hasRelatedSynonym>evaporation rate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>lwe_water_evaporation_rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Evaporation&quot;: Evaporation</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Evaporation&quot;: Evaporation. Mass-flux counterpart is Surface evaporation mass flux (BERVO:0002985, NVS.P07:97T4F10I/).</rdfs:comment>
         <rdfs:label>Evaporation flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
@@ -33439,7 +33470,7 @@
         <oboInOwl:hasRelatedSynonym>ET</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>evapotranspiration rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Evapotranspiration (ET)&quot;: Evapotranspiration (ET) is the sum of evaporation and plant transpiration from the Earth&apos;s land and ocean surface to the atmosphere.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Evapotranspiration (ET)&quot;: Evapotranspiration (ET) is the sum of evaporation and plant transpiration from the Earth&apos;s land and ocean surface to the atmosphere. Mass-flux counterpart is Evapotranspiration mass flux (BERVO:0002988, NVS.P07:OLT1W3WD/).</rdfs:comment>
         <rdfs:label>Evapotranspiration flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
@@ -33480,7 +33511,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/transpiration"/>
         <oboInOwl:hasRelatedSynonym>transpiration rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Transpiration&quot;: Transpiration</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Transpiration&quot;: Transpiration. Mass-flux counterpart is Transpiration mass flux (BERVO:0002989, NVS.P07:CFSN0095/).</rdfs:comment>
         <rdfs:label>Transpiration flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
@@ -34189,8 +34220,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001993">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001837"/>
         <obo:IAO_0000115>Discharge of water in a stream or river channel past a point.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BHMHISG2/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/streamflow"/>
         <oboInOwl:hasRelatedSynonym>stream discharge</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water_volume_transport_in_river_channel</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Streamflow&quot;: The volume of water flowing past a fixed point. Equivalent to discharge.</rdfs:comment>
         <rdfs:label>Streamflow</rdfs:label>
@@ -34402,10 +34435,12 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Vertical distance from the land surface down to the water table at a point.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_06105203"/>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9ZIU7TVP/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/groundwaterDepth"/>
         <oboInOwl:hasExactSynonym>groundwater depth</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>WTD</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>depth to water table</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water_table_depth</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
         <rdfs:comment>ODM2 variable name concept &quot;Groundwater Depth&quot;: Groundwater depth is the distance between the water surface and the ground surface at a specific location specified by the site location and offset. AmeriFlux FP-Standard base name: WTD. AmeriFlux measures from the soil surface and counts positive above it, so its values have the opposite sign to this term&apos;s depth below the surface. AmeriFlux BADM variable name: WTD. The BADM WTD group reports non-continuous water table depths.</rdfs:comment>
         <rdfs:label>Water table depth</rdfs:label>
@@ -34425,7 +34460,7 @@
         <oboInOwl:hasRelatedSynonym>deep drainage</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>deep percolation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Recharge, groundwater&quot;: Groundwater recharge or deep drainage or deep percolation is a hydrologic process where water moves downward from surface water to groundwater. Recharge is the primary method through which water enters an aquifer. This process usually occurs in the vadose zone below plant roots and is often expressed as a flux to the water table surface. Recharge occurs both naturally (through the water cycle) and through anthropogenic processes (i.e., &quot;artificial groundwater recharge&quot;), where rainwater and or reclaimed water is routed to the subsurface.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Recharge, groundwater&quot;: Groundwater recharge or deep drainage or deep percolation is a hydrologic process where water moves downward from surface water to groundwater. Recharge is the primary method through which water enters an aquifer. This process usually occurs in the vadose zone below plant roots and is often expressed as a flux to the water table surface. Recharge occurs both naturally (through the water cycle) and through anthropogenic processes (i.e., &quot;artificial groundwater recharge&quot;), where rainwater and or reclaimed water is routed to the subsurface. Mass-flux counterpart is Groundwater recharge mass flux (BERVO:0002995, NVS.P07:33NXPTKS/).</rdfs:comment>
         <rdfs:label>Groundwater recharge</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>mm.d-1</bervo:BERVO_has_unit>
@@ -34990,7 +35025,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/soilTexture"/>
         <oboInOwl:hasExactSynonym>soil texture</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 5</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Soil texture&quot;: Soil texture is a classification instrument used both in the field and laboratory to determine soil classes based on their physical texture. Soil texture can be determined using qualitative methods such as texture by feel, and quantitative methods such as the hydrometer method. The class is read from the quantities Soil sand content (BERVO:0001526), Soil silt content (BERVO:0001527), and Soil clay content (BERVO:0001528).</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Soil texture&quot;: Soil texture is a classification instrument used both in the field and laboratory to determine soil classes based on their physical texture. Soil texture can be determined using qualitative methods such as texture by feel, and quantitative methods such as the hydrometer method. The class is read from the quantities Soil sand content (BERVO:0001526), Soil silt content (BERVO:0001527), and Soil clay content (BERVO:0001528). CF standard name soil_type (NVS.P07:CFSN0357/) is unstandardised and is mapped to Soil classification (BERVO:0002041), though CF&apos;s example value &quot;clay&quot; is a texture class, so data labelled soil_type may belong on either term.</rdfs:comment>
         <rdfs:label>Soil texture class</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -35005,11 +35040,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002041">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>Class a soil is assigned to in a soil classification system, such as an order of USDA Soil Taxonomy or a reference soil group of the World Reference Base.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0357/"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/soilClassification"/>
         <oboInOwl:hasRelatedSynonym>SOIL_CLASSIFICATION</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>soil taxonomic class</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 5</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Soil classification&quot;: For soil resources, experience has shown that a natural system approach to classification, i.e. grouping soils by their intrinsic property (soil morphology), behaviour, or genesis, results in classes that can be interpreted for many diverse uses. Differing concepts of pedogenesis, and differences in the significance of morphological features to various land uses can affect the classification approach. The classification system is recorded with the data. HWSD2: NSC_MU_SOURCE1 and NSC_MU_SOURCE2 hold a class from a national soil classification. AmeriFlux BADM variable name: SOIL_CLASSIFICATION.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Soil classification&quot;: For soil resources, experience has shown that a natural system approach to classification, i.e. grouping soils by their intrinsic property (soil morphology), behaviour, or genesis, results in classes that can be interpreted for many diverse uses. Differing concepts of pedogenesis, and differences in the significance of morphological features to various land uses can affect the classification approach. The classification system is recorded with the data. HWSD2: NSC_MU_SOURCE1 and NSC_MU_SOURCE2 hold a class from a national soil classification. AmeriFlux BADM variable name: SOIL_CLASSIFICATION. CF standard name soil_type (NVS.P07:CFSN0357/) is unstandardised and may carry either a taxonomic class or a texture class (see also Soil texture class, BERVO:0002040); soil_type is not recorded as a synonym because Soil type is the label of BERVO:8000497.</rdfs:comment>
         <rdfs:label>Soil classification</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -39310,7 +39346,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002276">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Depth of water that leaves an area over the land surface or through the soil in a period rather than infiltrating or evaporating.</obo:IAO_0000115>
-        <rdfs:comment>AmeriFlux FP-Standard base name: RUNOFF. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. AmeriFlux does not say whether surface runoff or total runoff is meant. Distinct from Total surface runoff (BERVO:0000316) and Soil surface runoff water (BERVO:0001816), EcoSIM volumes per grid cell; this term is a depth over a reporting period.</rdfs:comment>
+        <rdfs:comment>AmeriFlux FP-Standard base name: RUNOFF. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. AmeriFlux does not say whether surface runoff or total runoff is meant. Distinct from Total surface runoff (BERVO:0000316) and Soil surface runoff water (BERVO:0001816), EcoSIM volumes per grid cell; this term is a depth over a reporting period. CF runoff_amount (NVS.P07:CFSN0415/) expresses total runoff as mass per unit area (kg m-2).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:label>Runoff depth</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -40606,8 +40642,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002355">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>Thickness of the organic horizon at the top of a soil profile, measured from the top of the litter layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/25SUENIW/"/>
         <oboInOwl:hasExactSynonym>O horizon thickness</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>SOIL_DEPTH_ORG</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>thickness_of_soil_surface_organic_layer</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM variable name: SOIL_DEPTH_ORG.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Organic horizon thickness</rdfs:label>
@@ -51841,6 +51879,591 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002969 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002969">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <obo:IAO_0000115>Heat energy required to raise the temperature of one kilogram of bulk soil by one kelvin.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0355/"/>
+        <oboInOwl:hasRelatedSynonym>soil_thermal_capacity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_thermal_capacity. Distinct from EcoSIM Soil heat capacity (BERVO:0001482, MJ.K-1/{grid}, grid-cell total) and Soil solid heat capacity (BERVO:0001521, solid fraction only, grid-cell total).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil specific heat capacity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000147"/>
+        <bervo:BERVO_has_unit>J.kg-1.K-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002970 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002970">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001507"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Ratio of outgoing to incoming shortwave solar irradiance at a soil surface assuming no snow cover.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0345/"/>
+        <oboInOwl:hasRelatedSynonym>soil_albedo</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_albedo. Distinct from parent Surface albedo (BERVO:0001507, NVS.P07:CFSN0328/) in applying specifically to a soil surface assuming no snow cover.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil albedo</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000263"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002971 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002971">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002831"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Dissolved salt content of soil pore water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WO8GKMFX/"/>
+        <oboInOwl:hasRelatedSynonym>soil_water_salinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_water_salinity. Commonly expressed on the dimensionless Practical Salinity Scale or as a mass fraction (g/kg, [ppth]).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil water salinity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000427"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000222"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002972 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002972">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Darcy hydraulic conductivity of soil when all pore spaces are completely saturated with water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0348/"/>
+        <oboInOwl:hasRelatedSynonym>soil_hydraulic_conductivity_at_saturation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: soil_hydraulic_conductivity_at_saturation. Directional EcoSIM subclasses are Soil vertical saturated hydraulic conductivity (BERVO:0001501) and Soil horizontal saturated hydraulic conductivity (BERVO:0001502).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil saturated hydraulic conductivity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000813"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002973 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002973">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Mass of gravel-sized mineral particles per unit mass of soil.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BX9QJR9J/"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_gravel_in_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_gravel_in_soil. Gravel particle-size thresholds follow the Udden-Wentworth scale cited by CF (2 to 64 mm diameter on that scale). Distinct from Soil coarse fraction (BERVO:0002038, all particles &gt;2 mm on a mass or volume basis) and Rock fraction (BERVO:0001529, volumetric fraction of rock fragments).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil gravel content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.Mg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002974 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002974">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Maximum shear stress along a tangential plane that soil can withstand before mechanical failure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/LLJZQQZR/"/>
+        <oboInOwl:hasRelatedSynonym>shear_strength_of_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: shear_strength_of_soil.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil shear strength</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002975 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002975">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Maximum axial compressive stress that an unconfined soil sample can withstand before failure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5DLI2III/"/>
+        <oboInOwl:hasRelatedSynonym>compressive_strength_of_unconfined_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: compressive_strength_of_unconfined_soil.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Unconfined soil compressive strength</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002976 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002976">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Volume of liquid water per unit bulk volume of soil after excess gravitational water has drained and downward drainage has become negligible.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSNA044/"/>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_condensed_water_in_soil_at_field_capacity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_at_field_capacity. CF defines condensed_water as liquid and ice, whereas parent Volumetric water content (BERVO:0001743) is liquid-only; at field capacity the soil water is unfrozen in practice. Distinct from EcoSIM Water contents at field capacity (BERVO:0001499, m3/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Volumetric soil water content at field capacity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000795"/>
+        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002977 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002977">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Volume of liquid water per unit bulk volume of soil at the permanent wilting point, below which plants can no longer extract water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSNA045/"/>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_condensed_water_in_soil_at_wilting_point</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_at_wilting_point. CF defines condensed_water as liquid and ice, whereas parent Volumetric water content (BERVO:0001743) is liquid-only; at the permanent wilting point the soil water is unfrozen in practice. Distinct from EcoSIM Water contents at wilting point (BERVO:0001500, m3/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Volumetric soil water content at wilting point</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000796"/>
+        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002978 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002978">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Volume of water per unit bulk volume of soil when all pore spaces are completely filled with water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/G54IR8IP/"/>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_water_in_soil_at_saturation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation. Numerically equivalent in normal usage to Soil porosity (BERVO:0001524, CF soil_porosity, NVS.P07:CFSN0351/), but defined as a water content rather than a void fraction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Volumetric soil water content at saturation</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000429"/>
+        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002980 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002980">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Total mass of water in all phases stored across the full vertical depth of a soil column per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TSZDW8IB/"/>
+        <oboInOwl:hasRelatedSynonym>mass_content_of_water_in_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_content_of_water_in_soil. Distinct from EcoSIM Total soil water content (BERVO:0000301, m3/{grid}) and the time-step-scoped Soil water mass at the beginning/end of time step (BERVO:0001822, BERVO:0001823, kg.m-2). Layer-specific counterpart is Soil layer water mass content (BERVO:0002981); liquid-water-equivalent thickness counterpart is Soil moisture liquid water equivalent thickness (BERVO:0002984).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil column water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002981 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002981">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Mass of water in all phases stored within a specified soil layer per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WLG5JE8B/"/>
+        <oboInOwl:hasRelatedSynonym>mass_content_of_water_in_soil_layer</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_content_of_water_in_soil_layer. Full-column counterpart is Soil column water mass content (BERVO:0002980).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil layer water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002982 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002982">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002981"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Mass of unfrozen liquid water stored within a specified soil layer per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0603/"/>
+        <oboInOwl:hasRelatedSynonym>liquid_water_content_of_soil_layer</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: liquid_water_content_of_soil_layer.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil layer liquid water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002983 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002983">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002981"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Mass of frozen water (ice) stored within a specified soil layer per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0626/"/>
+        <oboInOwl:hasRelatedSynonym>frozen_water_content_of_soil_layer</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: frozen_water_content_of_soil_layer.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil layer frozen water mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002984 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002984">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Vertical depth of liquid water equivalent to the total mass of water in all phases stored in the soil column per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0571/"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_soil_moisture_content</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_thickness_of_soil_moisture_content. Equivalent to Soil column water mass content (BERVO:0002980) divided by liquid water density.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil moisture liquid water equivalent thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002985 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002985">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of water, in liquid or solid phase, converted to vapor at the surface and transferred into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/97T4F10I/"/>
+        <oboInOwl:hasRelatedSynonym>surface_water_evaporation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_water_evaporation_flux. In CF, &quot;surface&quot; means the lower boundary of the atmosphere, so this covers total evaporation at the surface rather than evaporation of open surface water bodies; CF explicitly excludes transpiration from vegetation, distinguishing this term from Evapotranspiration mass flux (BERVO:0002988). Depth-rate counterpart is Evaporation flux (BERVO:0001946, mm.h-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Surface evaporation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002986 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002986">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002985"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of water evaporated directly from soil into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0053/"/>
+        <oboInOwl:hasRelatedSynonym>water_evaporation_flux_from_soil</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_evaporation_flux_from_soil. Distinct from EcoSIM Bare ground evaporation (BERVO:0001875, m3{H2O}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Soil evaporation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002987 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002987">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002985"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of intercepted water evaporated from vegetation canopy surfaces into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0051/"/>
+        <oboInOwl:hasRelatedSynonym>water_evaporation_flux_from_canopy</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_evaporation_flux_from_canopy.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Canopy evaporation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002988 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002988">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Combined mass of water transferred into the atmosphere by evaporation from land and canopy surfaces and transpiration from vegetation per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OLT1W3WD/"/>
+        <oboInOwl:hasRelatedSynonym>water_evapotranspiration_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_evapotranspiration_flux. Depth-rate counterpart is Evapotranspiration flux (BERVO:0001947, mm.h-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Evapotranspiration mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002989 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002989">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of water lost to the atmosphere through plant stomata per unit horizontal ground area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0095/"/>
+        <oboInOwl:hasRelatedSynonym>transpiration_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: transpiration_flux. Depth-rate counterpart is Transpiration flux (BERVO:0001949, mm.h-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Transpiration mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002990 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002990">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Mass of water that would evaporate from a surface with an unlimited water supply under prevailing meteorological conditions per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0059/"/>
+        <oboInOwl:hasRelatedSynonym>water_potential_evaporation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_potential_evaporation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Potential evaporation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000888"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002991 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002991">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Mass of liquid water draining from land per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0416/"/>
+        <oboInOwl:hasRelatedSynonym>runoff_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: runoff_flux. In CF, unqualified runoff_flux refers to the sum of surface runoff and subsurface drainage; component subclasses are Surface runoff mass flux (BERVO:0002992) and Subsurface runoff mass flux (BERVO:0002993).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Runoff mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002992 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002992">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002991"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Mass of liquid water draining over the land surface per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0249/"/>
+        <oboInOwl:hasRelatedSynonym>surface_runoff_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_runoff_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Surface runoff mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000013"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002993 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002993">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002991"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Mass of liquid water draining laterally or vertically through the subsurface soil and regolith per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0326/"/>
+        <oboInOwl:hasRelatedSynonym>subsurface_runoff_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: subsurface_runoff_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Subsurface runoff mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000721"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000026"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002994 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002994">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Mass of subsurface water in all phases stored below the water table per unit horizontal area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/85RDTYWR/"/>
+        <oboInOwl:hasRelatedSynonym>groundwater_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: groundwater_amount. In CF, &quot;ground&quot; encompasses both rock and soil, so this includes water stored in bedrock aquifers as well as soil.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Groundwater mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000719"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000799"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002995 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002995">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Downward mass flux of liquid water moving from the unsaturated zone into the saturated groundwater zone per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/33NXPTKS/"/>
+        <oboInOwl:hasRelatedSynonym>downward_liquid_water_mass_flux_into_groundwater</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: downward_liquid_water_mass_flux_into_groundwater. Depth-rate counterpart is Groundwater recharge (BERVO:0002006, mm.d-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Groundwater recharge mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000799"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002996 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002996">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Volume of water stored within a river channel reach or network segment.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SYLZJDPO/"/>
+        <oboInOwl:hasRelatedSynonym>water_volume_contained_in_river_channel</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_volume_contained_in_river_channel.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>River channel water volume</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
+        <bervo:BERVO_has_unit>m3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002997 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002997">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Overall resistance of a vegetated canopy to water vapor transfer to the atmosphere, incorporating stomatal resistance, leaf boundary layer resistance, and canopy structure.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TXGHQXIF/"/>
+        <oboInOwl:hasRelatedSynonym>canopy_resistance_to_evapotranspiration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: canopy_resistance_to_evapotranspiration. Distinct from Canopy stomatal resistance (BERVO:0000525, stomatal component alone) and Canopy boundary layer resistance (BERVO:0000527, above-canopy aerodynamic resistance).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Canopy resistance to evapotranspiration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000540"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000004"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_has_unit>s.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0002998 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0002998">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001743"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Volume of liquid water per unit bulk volume of soil at or above which evapotranspiration proceeds at the potential rate controlled by ambient meteorological conditions.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSNA043/"/>
+        <oboInOwl:hasRelatedSynonym>volume_fraction_of_condensed_water_in_soil_at_critical_point</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_at_critical_point. CF defines condensed_water as liquid and ice, whereas parent Volumetric water content (BERVO:0001743) is liquid-only; at the soil moisture critical point for unstressed evapotranspiration the soil water is unfrozen in practice.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:label>Volumetric soil water content at critical point</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001448"/>
+        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
 
@@ -72112,6 +72735,19 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 02 2026), TRY alignment for issue #27</rdfs:comment>
         <rdfs:comment>Placed under Plant part as the closest available parent in BERVO; represents the juvenile filamentous or thalloid stage of a bryophyte gametophyte.</rdfs:comment>
         <rdfs:label>Protonema</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001448 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001448">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000202"/>
+        <obo:IAO_0000115>Water content of a soil at or above which evapotranspiration proceeds at the potential rate controlled by ambient meteorological conditions, and below which soil water availability limits evapotranspiration.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
+        <rdfs:comment>Hydrological soil moisture threshold used in land-surface and evapotranspiration models (CF standard name volume_fraction_of_condensed_water_in_soil_at_critical_point, NVS.P07:CFSNA043/). Distinct from a thermodynamic liquid-vapor critical point.</rdfs:comment>
+        <rdfs:label>Soil moisture critical point</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
