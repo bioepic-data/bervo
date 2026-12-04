@@ -37742,7 +37742,7 @@
         <oboInOwl:hasExactSynonym>area-based leaf carbon content</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf carbon (C) content per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 570.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 570. Distinct from Leaf carbon stock (BERVO:0003019, NVS.P07:IBL3SXY3), which carries the same unit string (g{C}.m-2) but is expressed per unit horizontal ground area rather than one-sided leaf area.</rdfs:comment>
         <rdfs:label>Leaf carbon content per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{C}.m-2</bervo:BERVO_has_unit>
@@ -37761,7 +37761,7 @@
         <oboInOwl:hasExactSynonym>area-based leaf nitrogen content</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Leaf nitrogen (N) content per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 50.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 50. Distinct from Leaf nitrogen stock (BERVO:0003025, NVS.P07:VANF5FEN), which carries the same unit string (g{N}.m-2) but is expressed per unit horizontal ground area rather than one-sided leaf area.</rdfs:comment>
         <rdfs:label>Leaf nitrogen content per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{N}.m-2</bervo:BERVO_has_unit>
@@ -38095,7 +38095,7 @@
         <obo:IAO_0000115>Net vertical transfer of methane between a surface and the atmosphere, per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>CH4 flux</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>No ODM2 name.</rdfs:comment>
+        <rdfs:comment>No ODM2 name. Wetland biological mass-flux counterpart is Wetland biological methane emission mass flux (BERVO:0003014, NVS.P07:76LWI9UK, kg{CH4}.m-2.s-1).</rdfs:comment>
         <rdfs:label>Methane flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
@@ -38113,7 +38113,7 @@
         <obo:IAO_0000115>Net vertical transfer of nitrous oxide between a surface and the atmosphere, per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>N2O flux</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), ESS-DIVE survey alignment for issue #171</rdfs:comment>
-        <rdfs:comment>No ODM2 name.</rdfs:comment>
+        <rdfs:comment>No ODM2 name. Terrestrial nitrogen-mass-flux counterpart is Terrestrial nitrous oxide nitrogen emission mass flux (BERVO:0003015, NVS.P07:XDKKUOHY, kg{N}.m-2.s-1).</rdfs:comment>
         <rdfs:label>Nitrous oxide flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
@@ -52512,7 +52512,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
         <rdfs:label>Canopy intercepted water mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
-        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -52551,7 +52551,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
         <rdfs:label>Canopy throughfall mass flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
@@ -52571,7 +52571,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
         <rdfs:label>Precipitation mass flux onto canopy</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
@@ -52829,7 +52829,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
         <rdfs:label>Wetland biological methane emission mass flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{CH4}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000732"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
