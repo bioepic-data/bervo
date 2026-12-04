@@ -40602,7 +40602,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000016"/>
         <obo:IAO_0000115>Depth below the soil surface of the active roots of a plant community, reported as a statistic such as the mean or maximum.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0414"/>
-        <rdfs:comment>AmeriFlux BADM variable name: ROOT_DEPTH. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Distinct from Rootable soil depth (BERVO:0002173), the depth roots could reach before an obstacle. CF standard name root_depth (NVS.P07:CFSN0414, maximum soil depth reached by plant roots for moisture extraction) is not recorded as a synonym because ROOT_DEPTH is already a synonym of Rootable soil depth (BERVO:0002173); distinct from individual-plant Plant rooting depth (BERVO:0002418).</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: ROOT_DEPTH. The code is not recorded as a synonym because it is also the label, symbol or synonym of another BERVO term. Distinct from Rootable soil depth (BERVO:0002173), the depth roots could reach before an obstacle. CF standard name root_depth (NVS.P07:CFSN0414) is narrower in specifying maximum soil depth reached by plant roots for moisture extraction rather than any summary statistic (mean or maximum); it is not recorded as a synonym because ROOT_DEPTH is already a synonym of Rootable soil depth (BERVO:0002173); distinct from individual-plant Plant rooting depth (BERVO:0002418).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Rooting depth</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -40690,7 +40690,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
         <obo:IAO_0000115>Mass of organic carbon in the soil per unit ground area, summed over a stated depth interval.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_C_ORG</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_C_ORG. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval.</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_C_ORG. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BERVO treats the depth interval as dataset metadata (AmeriFlux SOIL_STOCK_PROFILE_MIN/MAX) rather than part of the term, aligning this term hierarchically with the CF soil-column stock terms.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil organic carbon stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -40709,7 +40709,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/98PAWYYW"/>
         <oboInOwl:hasRelatedSynonym>SOIL_STOCK_N_TOT</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>soil_mass_content_of_nitrogen</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_N_TOT. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval.</rdfs:comment>
+        <rdfs:comment>AmeriFlux BADM variable name: SOIL_STOCK_N_TOT. SOIL_STOCK_PROFILE_MIN and SOIL_STOCK_PROFILE_MAX record the depth interval. BERVO treats the depth interval as dataset metadata (AmeriFlux SOIL_STOCK_PROFILE_MIN/MAX) rather than part of the term, aligning this term hierarchically with the CF soil-column stock terms.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Soil total nitrogen stock</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -52587,7 +52587,7 @@
         <obo:IAO_0000115>Fraction of a horizontal ground area covered by actively photosynthesizing (non-dormant, green) vegetation.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/HVC9X2PY"/>
         <oboInOwl:hasRelatedSynonym>photosynthesizing_vegetation_area_fraction</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: photosynthesizing_vegetation_area_fraction.</rdfs:comment>
+        <rdfs:comment>CF standard name: photosynthesizing_vegetation_area_fraction. Follows the CF area_fraction convention (fraction of horizontal grid-cell/ground area, matching green vegetation fraction fg in Gutman &amp; Ignatov, 1998) rather than a fraction of vegetated area alone.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 3</rdfs:comment>
         <rdfs:label>Photosynthesizing vegetation area fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
