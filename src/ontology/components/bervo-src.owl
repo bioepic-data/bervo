@@ -60426,8 +60426,8 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>Ratio of the volume of condensed (liquid and solid) water in soil pores to the total volume of soil pore space, equivalent to degree of soil saturation.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0826"/>
-        <oboInOwl:hasExactSynonym>degree of soil saturation</oboInOwl:hasExactSynonym>
-        <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_pores. Distinct from bulk volumetric soil water content (water volume divided by total soil volume).</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>degree of soil saturation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_pores. Represents combined liquid plus ice pore saturation — the sum of Soil liquid water saturation (BERVO:0001864) and Soil ice saturation (BERVO:0001865) — and is distinct from bulk volumetric soil water content.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil pore condensed water volume fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -60976,7 +60976,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003434 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003434">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
         <obo:IAO_0000115>Mass of carbon per unit area vertically integrated within a specified soil layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OM7GWZ13"/>
         <rdfs:comment>CF standard name: carbon_mass_content_of_soil_layer. Full-column carbon stock counterpart is Soil carbon stock (BERVO:0003024).</rdfs:comment>
@@ -61073,7 +61073,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil carbon-13 mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
-        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{13C}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001063"/>
@@ -61091,7 +61091,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil carbon-14 mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
-        <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{14C}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001425"/>
