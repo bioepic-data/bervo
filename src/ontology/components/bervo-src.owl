@@ -58560,6 +58560,7 @@
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000906"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
     </Class>
     
 
@@ -58578,6 +58579,7 @@
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000906"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
     </Class>
     
 
@@ -58734,12 +58736,13 @@
         <obo:IAO_0000115>Binary indicator equal to 1 where a grid cell or location is illuminated by direct sunlight and 0 where in shadow or night.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N591"/>
         <oboInOwl:hasRelatedSynonym>sunlit_binary_mask</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: sunlit_binary_mask.</rdfs:comment>
+        <rdfs:comment>CF standard name: sunlit_binary_mask. Distinct from Nighttime flag (BERVO:0002326), which flags whether a temporal averaging period falls at night judged by potential incoming shortwave radiation rather than providing a spatial illumination mask.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
         <rdfs:label>Sunlit binary mask</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
     </Class>
     
 
