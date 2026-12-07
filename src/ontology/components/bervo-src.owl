@@ -59813,8 +59813,10 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
         <obo:IAO_0000115>Dimensionless index of soil organic matter chemical stability derived from diffuse reflectance infrared Fourier transform spectroscopy as the ratio of recalcitrant (aromatic and carboxylic) to labile (aliphatic and polysaccharide) peak areas.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Method-specific spectroscopic stability index derived from DRIFTS peak areas (typically aromatic/carboxylic bands around 1600-1720 cm-1 divided by aliphatic/polysaccharide bands around 2850-2920 and 1030-1160 cm-1); exact band boundaries vary by protocol and should be recorded in dataset metadata.</rdfs:comment>
         <rdfs:label>DRIFTS stability index</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
@@ -59860,8 +59862,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003371">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Electric potential difference between electrodes deployed in sediment relative to a reference electrode, reflecting redox and biogeochemical gradients.</obo:IAO_0000115>
+        <obo:IAO_0000115>Open-circuit electric potential difference measured between two electrodes positioned at different depths or locations in sediment, reflecting vertical or lateral biogeochemical and redox gradients.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from single-electrode redox potential (Eh) referenced to a standard reference half-cell (cf. Soil redox potential BERVO:0002857, Water redox potential BERVO:0002830); typically recorded alongside zero-resistance ammetry (ZRA) sediment gradient surveys.</rdfs:comment>
         <rdfs:label>Sediment electrochemical potential</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000822"/>
         <bervo:BERVO_has_unit>mV</bervo:BERVO_has_unit>
@@ -59939,7 +59942,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003376">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved arsenic in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of arsenic dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/arsenicDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved arsenic concentration</rdfs:label>
@@ -59956,7 +59959,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003377">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved barium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of barium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/bariumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved barium concentration</rdfs:label>
@@ -59973,7 +59976,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003378">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved boron in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of boron dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/boronDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved boron concentration</rdfs:label>
@@ -59990,7 +59993,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003379">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved cadmium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of cadmium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/cadmiumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved cadmium concentration</rdfs:label>
@@ -60007,7 +60010,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003380">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved chromium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of chromium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/chromiumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved chromium concentration</rdfs:label>
@@ -60024,7 +60027,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003381">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved cobalt in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of cobalt dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/cobaltDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved cobalt concentration</rdfs:label>
@@ -60041,7 +60044,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003382">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved copper in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of copper dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/copperDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved copper concentration</rdfs:label>
@@ -60058,7 +60061,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003383">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved lead in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of lead dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/leadDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved lead concentration</rdfs:label>
@@ -60075,7 +60078,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003384">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved lithium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of lithium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/lithiumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved lithium concentration</rdfs:label>
@@ -60092,7 +60095,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003385">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved molybdenum in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of molybdenum dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/molybdenumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved molybdenum concentration</rdfs:label>
@@ -60109,7 +60112,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003386">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved nickel in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of nickel dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/nickelDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved nickel concentration</rdfs:label>
@@ -60126,7 +60129,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003387">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved strontium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of strontium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/strontiumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved strontium concentration</rdfs:label>
@@ -60143,7 +60146,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003388">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved titanium in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of titanium dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/titaniumDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved titanium concentration</rdfs:label>
@@ -60160,7 +60163,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003389">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Concentration of dissolved zinc in filtered water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Amount of zinc dissolved per unit volume of filtered water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/zincDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Dissolved zinc concentration</rdfs:label>
@@ -60181,6 +60184,7 @@
         <oboInOwl:hasExactSynonym>NPOC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>NPOC concentration</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>For filtered, acidified, gas-sparged water samples, NPOC is operationally equivalent to Dissolved organic carbon concentration (BERVO:0001670) when purgeable volatile organic carbon is negligible.</rdfs:comment>
         <rdfs:label>Non-purgeable organic carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
@@ -60197,11 +60201,11 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
         <obo:IAO_0000115>Nominal pore diameter of the membrane filter used to separate dissolved from particulate fractions of a water sample.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Sample-handling parameter recording the nominal membrane filter pore diameter used to define the operational dissolved/particulate cut-off for companion water-quality analyte columns.</rdfs:comment>
         <rdfs:label>Sample filter pore size</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000350"/>
         <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
 
@@ -60276,8 +60280,8 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
         <obo:IAO_0000115>Calendar year in which the most recent fire occurred at a site.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Related to Time since fire (BERVO:0002135) and Date of fire (BERVO:0001835), expressing the most recent fire event as a calendar year.</rdfs:comment>
         <rdfs:label>Year of last fire</rdfs:label>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000240"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
