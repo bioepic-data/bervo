@@ -61196,7 +61196,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Change in mass of water per unit area stored on the vegetation canopy over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5W1IRDGM"/>
-        <rdfs:comment>CF standard name: change_over_time_in_canopy_water_amount. Combined state counterpart is Canopy and surface water mass content (BERVO:0003445).</rdfs:comment>
+        <rdfs:comment>CF standard name: change_over_time_in_canopy_water_amount. State counterpart is Canopy intercepted water mass content (BERVO:0002999, NVS.P07:CFSN0740).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
         <rdfs:label>Change over time in canopy water mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -61214,7 +61214,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Mass of water per unit area evaporated from the vegetation canopy over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0049"/>
-        <rdfs:comment>CF standard name: water_evaporation_amount_from_canopy. Instantaneous tendency counterpart is Canopy water mass tendency due to intercepted precipitation evaporation (BERVO:0003448).</rdfs:comment>
+        <rdfs:comment>CF standard name: water_evaporation_amount_from_canopy. Rate counterpart is Canopy evaporation mass flux (BERVO:0002987, NVS.P07:CFSN0051); instantaneous tendency counterpart is Canopy water mass tendency due to intercepted precipitation evaporation (BERVO:0003448).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
         <rdfs:label>Canopy water evaporation mass amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -61464,7 +61464,8 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Mass of nitrogen per unit area stored in coarse and fine dead woody debris.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GA6K2IBR"/>
-        <rdfs:comment>CF standard name: wood_debris_mass_content_of_nitrogen. Litter counterpart is Litter nitrogen stock (BERVO:0003028).</rdfs:comment>
+        <oboInOwl:hasExactSynonym>coarse woody debris nitrogen stock</oboInOwl:hasExactSynonym>
+        <rdfs:comment>CF standard name: wood_debris_mass_content_of_nitrogen. Carbon counterpart is Coarse woody debris carbon stock (BERVO:0003023, NVS.P07:QDSSNHQK).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
         <rdfs:label>Wood debris nitrogen mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -61874,12 +61875,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003482 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003482">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Total mass of the stable isotope carbon-13 per unit area stored across vegetation, litter, soil, and forestry and agricultural products.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FGJFMKY8"/>
-        <rdfs:comment>CF standard name: mass_content_of_13C_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Radiocarbon counterpart is Terrestrial land and product pool carbon-14 mass content (BERVO:0003483).</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_content_of_13C_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Total-carbon counterpart is Total terrestrial ecosystem and product pool carbon mass content (BERVO:0003299); radiocarbon counterpart is Total terrestrial ecosystem and product pool carbon-14 mass content (BERVO:0003483).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
-        <rdfs:label>Terrestrial land and product pool carbon-13 mass content</rdfs:label>
+        <rdfs:label>Total terrestrial ecosystem and product pool carbon-13 mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>kg{13C}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -61894,12 +61895,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003483 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003483">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Total mass of the radioisotope carbon-14 per unit area stored across vegetation, litter, soil, and forestry and agricultural products.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9NTZ29GY"/>
-        <rdfs:comment>CF standard name: mass_content_of_14C_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Stable-isotope counterpart is Terrestrial land and product pool carbon-13 mass content (BERVO:0003482).</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_content_of_14C_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Total-carbon counterpart is Total terrestrial ecosystem and product pool carbon mass content (BERVO:0003299); stable-isotope counterpart is Total terrestrial ecosystem and product pool carbon-13 mass content (BERVO:0003482).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
-        <rdfs:label>Terrestrial land and product pool carbon-14 mass content</rdfs:label>
+        <rdfs:label>Total terrestrial ecosystem and product pool carbon-14 mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>kg{14C}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
