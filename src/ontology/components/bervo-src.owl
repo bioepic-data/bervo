@@ -61175,6 +61175,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003445">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>Combined mass of liquid and frozen water per unit area stored on the vegetation canopy and on the underlying land surface.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0738"/>
         <rdfs:comment>CF standard name: canopy_and_surface_water_amount. Temporal-change canopy counterpart is Change over time in canopy water mass content (BERVO:0003446).</rdfs:comment>
@@ -61288,6 +61289,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003451">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in leaves.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/11WSJRTK"/>
         <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_leaves. Total NPP counterpart is Net primary production rate (BERVO:0003004).</rdfs:comment>
@@ -61308,6 +61310,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003452">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in roots.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/EH4D6MT4"/>
         <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_roots. Total NPP counterpart is Net primary production rate (BERVO:0003004).</rdfs:comment>
@@ -61328,6 +61331,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003453">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in stems.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/342IZKMV"/>
         <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_stems. Total NPP counterpart is Net primary production rate (BERVO:0003004).</rdfs:comment>
@@ -61348,6 +61352,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003454">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
         <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in wood.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NCI7OEMC"/>
         <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_wood. Total NPP counterpart is Net primary production rate (BERVO:0003004).</rdfs:comment>
@@ -61368,7 +61373,8 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003455">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001961"/>
-        <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in living plant tissues other than leaves, roots, stems, or wood.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003004"/>
+        <obo:IAO_0000115>Rate of net primary production of biomass, expressed as mass of carbon per unit area per unit time, accumulated in living plant parts other than leaves, roots, stems, or other separately named components.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/99NA57YY"/>
         <rdfs:comment>CF standard name: net_primary_productivity_of_biomass_expressed_as_carbon_accumulated_in_miscellaneous_living_matter. Total NPP counterpart is Net primary production rate (BERVO:0003004).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
@@ -61490,6 +61496,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000296"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61508,6 +61515,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61526,6 +61534,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61544,6 +61553,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61562,6 +61572,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61580,6 +61591,7 @@
         <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
     </Class>
     
@@ -61597,6 +61609,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
     </Class>
@@ -61616,6 +61629,7 @@
         <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
     </Class>
     
@@ -61743,6 +61757,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003475 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003475">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003008"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Upward surface mass flux of carbon per unit area per unit time emitted to the atmosphere due to heterotrophic respiration in dead plant litter.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CBL1J5J8"/>
@@ -61763,6 +61778,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003476 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003476">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003008"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Upward surface mass flux of carbon per unit area per unit time emitted to the atmosphere due to heterotrophic respiration in soil.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QGOOLVIF"/>
@@ -61784,7 +61800,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003477">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
-        <obo:IAO_0000115>Upward surface mass flux of carbon dioxide, expressed as carbon per unit area per unit time, emitted due to autotrophic plant respiration in living tissues other than leaves, roots, or stems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upward surface mass flux of carbon dioxide, expressed as carbon per unit area per unit time, emitted due to autotrophic plant respiration in living plant parts other than leaves, roots, stems, or other separately named components.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/H398WTKV"/>
         <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_plant_respiration_in_miscellaneous_living_matter.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 12</rdfs:comment>
