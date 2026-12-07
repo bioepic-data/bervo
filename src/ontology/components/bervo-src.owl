@@ -59685,11 +59685,11 @@
     <!-- https://w3id.org/bervo/BERVO_0003361 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003361">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0000000"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000052"/>
         <obo:IAO_0000115>Relative deviation in per mil of the radiocarbon (carbon-14) activity of a sample from the oxalic acid modern reference standard, corrected for isotopic fractionation and radioactive decay.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>D14C</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>Delta 14C</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Carbon-14 is radioactive rather than stable, so this variable is placed under Variable rather than Stable isotope variable.</rdfs:comment>
+        <rdfs:comment>Carbon-14 is radioactive rather than stable, so this variable is placed under Radioisotope variable rather than Stable isotope variable.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Delta carbon-14</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001067"/>
@@ -59758,7 +59758,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003365 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003365">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002867"/>
         <obo:IAO_0000115>Mass of organic carbon per unit mass of soil in the free light fraction obtained by density fractionation.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Free light fraction organic carbon content</rdfs:label>
@@ -59775,7 +59775,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003366 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003366">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002867"/>
         <obo:IAO_0000115>Mass of organic carbon per unit mass of soil in the occluded light fraction obtained by density fractionation.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Occluded light fraction organic carbon content</rdfs:label>
@@ -59792,9 +59792,10 @@
     <!-- https://w3id.org/bervo/BERVO_0003367 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003367">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
-        <obo:IAO_0000115>Mass of organic carbon per unit mass of soil in the mineral-associated heavy fraction obtained by density fractionation.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002866"/>
+        <obo:IAO_0000115>Mass of organic carbon per unit mass of dry soil in the high-density heavy (sink) fraction isolated by physical density fractionation, representing an operational measure of mineral-associated organic carbon.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Specific to density-fractionation protocols (e.g., sodium polytungstate at 1.6-1.85 g cm-3); use Soil mineral-associated organic carbon content (BERVO:0002866) when size- or general-fractionation MAOC is reported.</rdfs:comment>
         <rdfs:label>Heavy fraction organic carbon content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
@@ -60240,7 +60241,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003394 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003394">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001995"/>
         <obo:IAO_0000115>Vertical depth of water in a stream channel from the water surface to the streambed.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Stream depth</rdfs:label>
@@ -80852,7 +80853,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001469 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001469">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
         <obo:IAO_0000115>Unprotected particulate organic matter fraction of soil that floats in a dense liquid during density fractionation without prior aggregate disruption.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>fLF</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
@@ -80865,7 +80866,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001470 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001470">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
         <obo:IAO_0000115>Aggregate-protected particulate organic matter fraction of soil that floats in a dense liquid after physical dispersion of soil aggregates.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>oLF</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
@@ -80878,7 +80879,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001471 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001471">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001415"/>
         <obo:IAO_0000115>Mineral-associated organic matter fraction of soil that sinks in a dense liquid during density fractionation.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Heavy fraction</rdfs:label>
@@ -80890,7 +80891,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001472 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001472">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000540"/>
         <obo:IAO_0000115>Opposition of a material or circuit element to the passage of an electric current, equal to the ratio of applied voltage to current.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Electrical resistance</rdfs:label>
@@ -81632,6 +81633,18 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 5</rdfs:comment>
         <rdfs:comment>Pre-existing ODM2 water and marine terms (such as Sigma-t BERVO:0002003, Height above sea floor BERVO:0002004, Wave height BERVO:0002000, Water temperature BERVO:0002312, and Water salinity BERVO:0002831) remain under Hydrology variable (BERVO:9000041) or Water quality variable (BERVO:9000043), with ocean-specific CF terms grouped here.</rdfs:comment>
         <rdfs:label>Oceanographic variable</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_9000052 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_9000052">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0000000"/>
+        <obo:IAO_0000115>Variable characterizing the abundance, activity, delta value, or decay-derived age of a radioactive isotope in an environmental sample.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Radioisotope variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
 </rdf:RDF>
