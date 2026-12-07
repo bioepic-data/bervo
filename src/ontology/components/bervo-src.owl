@@ -59899,12 +59899,12 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000042"/>
         <obo:IAO_0000115>Electrical resistance at the interface between a geophysical survey electrode and the surrounding soil or rock.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>measurement_ofs is intentionally left empty because contact resistance is a property of the electrode-subsurface interface and BERVO does not define an Electrode concept.</rdfs:comment>
         <rdfs:label>Electrode contact resistance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001472"/>
         <bervo:BERVO_has_unit>Ohm</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001477"/>
     </Class>
     
 
@@ -80954,6 +80954,19 @@
         <oboInOwl:hasExactSynonym>ZRA</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Zero-resistance ammetry</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001477 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001477">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000306"/>
+        <obo:IAO_0000115>Electrical conductor used to make electrical contact with a non-metallic part of a circuit, such as soil, sediment, rock, or an aqueous solution, for measuring electric potential or injecting electric current.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHMO_0002344"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), ESS-DIVE 20-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Electrode</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
