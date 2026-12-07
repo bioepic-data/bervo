@@ -59390,8 +59390,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003345">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the low-frequency inverse-barometer response of the ocean surface to atmospheric pressure variations.</obo:IAO_0000115>
+        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the low-frequency inverted-barometer response of the ocean surface to atmospheric pressure variations with periods longer than 20 days.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N42"/>
+        <oboInOwl:hasRelatedSynonym>inverted barometer effect</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>sea_surface_height_correction_due_to_air_pressure_at_low_frequency</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: sea_surface_height_correction_due_to_air_pressure_at_low_frequency. High-frequency dynamic-atmosphere counterpart is Sea surface height correction due to high-frequency air pressure and wind (BERVO:0003346).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
@@ -59409,7 +59410,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003346">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the high-frequency dynamic ocean response to atmospheric pressure and wind forcing.</obo:IAO_0000115>
+        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the high-frequency dynamic ocean response to atmospheric pressure and wind forcing with periods shorter than 20 days.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N41"/>
         <oboInOwl:hasRelatedSynonym>sea_surface_height_correction_due_to_air_pressure_and_wind_at_high_frequency</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: sea_surface_height_correction_due_to_air_pressure_and_wind_at_high_frequency. Low-frequency inverse-barometer counterpart is Sea surface height correction due to low-frequency air pressure (BERVO:0003345).</rdfs:comment>
@@ -59428,7 +59429,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003347">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Change in globally averaged sea surface height relative to a reference epoch, combining steric and ocean-mass contributions.</obo:IAO_0000115>
+        <obo:IAO_0000115>Change in the volume of the world ocean expressed as equivalent global average sea level change relative to an arbitrary reference level, arising from change in ocean water mass or density and from change in the volume of the ocean basins.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0632"/>
         <oboInOwl:hasRelatedSynonym>global_average_sea_level_change</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: global_average_sea_level_change. Steric component is Global average steric sea level change (BERVO:0003348); thermosteric component is Global average thermosteric sea level change (BERVO:0003349).</rdfs:comment>
