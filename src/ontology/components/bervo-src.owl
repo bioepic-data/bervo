@@ -12108,10 +12108,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000683">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>The vertical distance of a land surface point above a reference datum such as mean sea level, representing elevation in meters or feet across terrestrial landscapes. This parameter is fundamental for understanding atmospheric pressure variations, temperature gradients, precipitation patterns, and biodiversity distributions along elevational gradients in mountain and highland ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0291"/>
         <oboInOwl:hasRelatedSynonym>ALTZ_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LOCATION_ELEV</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>elevation</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CHESS: Elevation, Elevation_m, Topographical_Elevation. AmeriFlux BADM variable name: LOCATION_ELEV.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>surface_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CHESS: Elevation, Elevation_m, Topographical_Elevation. AmeriFlux BADM variable name: LOCATION_ELEV. CF standard name: surface_altitude.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>How does this differ from the concept term?</rdfs:comment>
         <rdfs:comment>LandSurfDataType.txt</rdfs:comment>
@@ -58539,24 +58541,6 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0003301 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003301">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
-        <obo:IAO_0000115>Geometric height of the Earth&apos;s surface (the lower boundary of the atmosphere) above the geoid.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0291"/>
-        <oboInOwl:hasRelatedSynonym>surface_altitude</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_altitude. Related legacy EcoSIM elevation terms are Altitude of landscape (BERVO:0000670), Altitude of grid cell (BERVO:0000676), and Measurement of altitude (BERVO:0000683).</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
-        <rdfs:label>Surface altitude</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
-        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
     </Class>
     
 
