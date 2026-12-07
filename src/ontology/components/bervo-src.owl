@@ -60424,7 +60424,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003404">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
-        <obo:IAO_0000115>Ratio of the volume of condensed (liquid and solid) water in soil pores to the total volume of soil pore space, equivalent to degree of soil saturation.</obo:IAO_0000115>
+        <obo:IAO_0000115>Ratio of the volume of condensed (liquid and solid) water in soil pores to the total volume of soil pore space, equivalent to the degree of soil saturation by condensed water (liquid plus ice).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0826"/>
         <oboInOwl:hasRelatedSynonym>degree of soil saturation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: volume_fraction_of_condensed_water_in_soil_pores. Represents combined liquid plus ice pore saturation — the sum of Soil liquid water saturation (BERVO:0001864) and Soil ice saturation (BERVO:0001865) — and is distinct from bulk volumetric soil water content.</rdfs:comment>
@@ -60481,7 +60481,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>Vertical thickness of a layer of liquid water having the same mass per unit area as the total moisture (all phases) in a specified soil layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0568"/>
-        <rdfs:comment>CF standard name: lwe_thickness_of_moisture_content_of_soil_layer. Frozen-phase counterpart is Soil layer frozen water liquid water equivalent thickness (BERVO:0003408).</rdfs:comment>
+        <rdfs:comment>CF standard name: lwe_thickness_of_moisture_content_of_soil_layer. Frozen-phase counterpart is Soil layer frozen water liquid water equivalent thickness (BERVO:0003408); full-column counterpart is Soil moisture liquid water equivalent thickness (BERVO:0002984).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil layer moisture liquid water equivalent thickness</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -60536,12 +60536,12 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>Ratio of the mass of water to the total mass of wet soil within the soil layer defined by rooting depth.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DXVM6END"/>
-        <rdfs:comment>CF standard name: mass_fraction_of_water_in_soil_layer_defined_by_root_depth. Areal mass-content counterpart is Root zone soil water mass content (BERVO:0003409).</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_fraction_of_water_in_soil_layer_defined_by_root_depth. Areal mass-content counterpart is Root zone soil water mass content (BERVO:0003409). CF canonical unit is dimensionless (1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Root zone soil water mass fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000171"/>
-        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -60575,11 +60575,11 @@
         <obo:IAO_0000115>Minimum gravimetric mass ratio of water to oven-dry soil at which a soil transitions from brittle to plastic behavior (the lower Atterberg plastic limit).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5L1T2OVM"/>
         <oboInOwl:hasExactSynonym>Atterberg plastic limit</oboInOwl:hasExactSynonym>
-        <rdfs:comment>CF standard name: minimum_mass_ratio_of_water_to_dry_soil_for_soil_plastic_behavior. Upper Atterberg counterpart is Soil liquid limit (BERVO:0003413).</rdfs:comment>
+        <rdfs:comment>CF standard name: minimum_mass_ratio_of_water_to_dry_soil_for_soil_plastic_behavior. Upper Atterberg counterpart is Soil liquid limit (BERVO:0003413). CF canonical unit is dimensionless (1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil plastic limit</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
-        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -60594,11 +60594,11 @@
         <obo:IAO_0000115>Minimum gravimetric mass ratio of water to oven-dry soil at which a soil transitions from plastic behavior to viscous flow (the Atterberg liquid limit).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/ZVTMSND1"/>
         <oboInOwl:hasExactSynonym>Atterberg liquid limit</oboInOwl:hasExactSynonym>
-        <rdfs:comment>CF standard name: minimum_mass_ratio_of_water_to_dry_soil_for_soil_viscous_flow. Lower Atterberg counterpart is Soil plastic limit (BERVO:0003412).</rdfs:comment>
+        <rdfs:comment>CF standard name: minimum_mass_ratio_of_water_to_dry_soil_for_soil_viscous_flow. Lower Atterberg counterpart is Soil plastic limit (BERVO:0003412). CF canonical unit is dimensionless (1).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Soil liquid limit</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
-        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kg{H2O}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -60632,7 +60632,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0415"/>
         <rdfs:comment>CF standard name: runoff_amount. Component counterparts are Surface runoff mass amount (BERVO:0003416) and Subsurface runoff mass amount (BERVO:0003417).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
-        <rdfs:label>Total runoff mass amount</rdfs:label>
+        <rdfs:label>Runoff mass amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -60685,7 +60685,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Mass of liquid water per unit area leaving the land as quickflow runoff excluding slow groundwater baseflow over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0776"/>
-        <rdfs:comment>CF standard name: runoff_amount_excluding_baseflow. Total-runoff counterpart is Total runoff mass amount (BERVO:0003415).</rdfs:comment>
+        <rdfs:comment>CF standard name: runoff_amount_excluding_baseflow. Total-runoff counterpart is Runoff mass amount (BERVO:0003415).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Runoff mass amount excluding baseflow</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
@@ -60707,11 +60707,10 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Drainage mass amount through base of soil column</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000026"/>
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000026"/>
     </Class>
     
 
@@ -60743,10 +60742,11 @@
         <rdfs:comment>CF standard name: change_over_time_in_groundwater_amount. State counterpart is Groundwater mass content (BERVO:0002994).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Change over time in groundwater mass content</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000719"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000799"/>
     </Class>
     
@@ -60761,7 +60761,7 @@
         <rdfs:comment>CF standard name: change_over_time_in_river_water_amount.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
         <rdfs:label>Change over time in river water mass content</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
@@ -61044,7 +61044,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003438">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
-        <obo:IAO_0000115>First-order fractional decay rate constant describing the rate at which carbon in a modelled soil carbon pool is decomposed.</obo:IAO_0000115>
+        <obo:IAO_0000115>First-order fractional decay rate constant, defined as 1/(turnover time), describing the rate at which carbon in a modelled soil carbon pool is decomposed.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SX7WWXXE"/>
         <rdfs:comment>CF standard name: soil_pool_carbon_decay_rate.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 11</rdfs:comment>
