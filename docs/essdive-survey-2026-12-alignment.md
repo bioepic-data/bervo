@@ -42,7 +42,7 @@ Most variables across the 20 datasets already mapped cleanly to existing BERVO t
 
 ## New concepts and grouping classes added
 
-Nine supporting concepts (`BERVO:8001468`–`BERVO:8001476`) and one grouping class (`BERVO:9000052`) were added:
+Ten supporting concepts (`BERVO:8001468`–`BERVO:8001477`) and one grouping class (`BERVO:9000052`) were added:
 
 | BERVO term | ID | Parent | Cross-reference |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Nine supporting concepts (`BERVO:8001468`–`BERVO:8001476`) and one grouping cl
 | Time-domain reflectometry | `BERVO:8001474` | Method | |
 | Diffuse reflectance infrared Fourier transform spectroscopy | `BERVO:8001475` | Method | `CHMO:0000645` |
 | Zero-resistance ammetry | `BERVO:8001476` | Method | |
+| Electrode | `BERVO:8001477` | Instrument | `CHMO:0002344` |
 | Radioisotope variable | `BERVO:9000052` | Variable | |
 
 ## New variables added
@@ -133,5 +134,4 @@ Plus two water-quality operational/carbon variables from dataset `#12`:
 - **Radiocarbon (`Delta carbon-14`) sits under `Radioisotope variable`.** Following the decision recorded in [Alignment with an ESS-DIVE survey](essdive-survey-alignment.md), carbon-14 is radioactive rather than stable, so `Radioisotope variable` (`BERVO:9000052`) was added as a dedicated grouping class under `Variable`, with `Delta carbon-14` (`BERVO:0003361`) as its first child.
 - **Method-agnostic variable labels (and one genuinely method-defined index).** Following BERVO's method-agnostic principle (issue #78), ERT survey columns (`meas v v`, `meas c ma`, `r ohm`) are named `Subsurface electric potential`, `Subsurface electric current`, and `Subsurface electrical resistance` rather than `Measured ...`, while `Electrical resistivity tomography` (`BERVO:8001473`), `Time-domain reflectometry` (`BERVO:8001474`), `Diffuse reflectance infrared Fourier transform spectroscopy` (`BERVO:8001475`), and `Zero-resistance ammetry` (`BERVO:8001476`) are added as `Method` concepts for dataset metadata. `DRIFTS stability index` (`BERVO:0003368`) is explicitly defined as a DRIFTS-specific spectroscopic peak-area ratio.
 - **Mass concentration units (`ug.L-1`) for trace elements.** While major water-quality ions in BERVO use molar units (`umol.L-1`), dissolved trace metals are conventionally reported in mass concentration (`ug.L-1`) across ESS-DIVE and water-quality datasets, so the 14 trace-element variables use `ug.L-1`.
-- **Intentionally empty `measurement_ofs` on `Electrode contact resistance` (`BERVO:0003373`).** Unlike its three ERT siblings (`measurement_ofs: Subsurface`), contact resistance is a property of the electrode–subsurface interface and BERVO has no `Electrode` concept, so `measurement_ofs` is deliberately left empty.
 - **Unmapped survey columns:** Taxon-specific percent cover columns (`#4`), QC flags (`f oos`, `f mad`, `f oob` in `#5`), dGPS dilution-of-precision diagnostics (`pdop`, `hdop` in `#15`), qualitative field notes (`observation of iron seeps`, `observation of natural beaver structures` in `#9`), and dataset/sample identifiers were left unmapped as dataset metadata or diagnostics.
