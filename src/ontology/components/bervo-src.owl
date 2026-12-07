@@ -34336,11 +34336,13 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001997">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Elevation of a water surface relative to a stated datum.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF15N1"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/waterLevel"/>
         <oboInOwl:hasRelatedSynonym>stage</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>water surface elevation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water_surface_height_above_reference_datum</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Water level&quot;: Water level relative to datum. The datum may be local or global such as NGVD 1929 and should be specified in the method description for associated data values. The datum, local or global such as NGVD 1929, is recorded with the data.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Water level&quot;: Water level relative to datum. The datum may be local or global such as NGVD 1929 and should be specified in the method description for associated data values. The datum, local or global such as NGVD 1929, is recorded with the data. CF standard name: water_surface_height_above_reference_datum.</rdfs:comment>
         <rdfs:label>Water level</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
@@ -59476,26 +59478,6 @@
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0003350 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003350">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
-        <obo:IAO_0000115>Vertical elevation of the upper surface of a liquid water body (such as a sea, lake, or river) above a specified reference datum.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF15N1"/>
-        <oboInOwl:hasRelatedSynonym>water_surface_height_above_reference_datum</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: water_surface_height_above_reference_datum. Ocean geoid/MSL/ellipsoid counterparts are BERVO:0003093, BERVO:0003094, and BERVO:0003095.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
-        <rdfs:label>Water surface height above reference datum</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000724"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
 
