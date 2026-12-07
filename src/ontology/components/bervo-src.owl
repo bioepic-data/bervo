@@ -12108,10 +12108,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000683">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>The vertical distance of a land surface point above a reference datum such as mean sea level, representing elevation in meters or feet across terrestrial landscapes. This parameter is fundamental for understanding atmospheric pressure variations, temperature gradients, precipitation patterns, and biodiversity distributions along elevational gradients in mountain and highland ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0291"/>
         <oboInOwl:hasRelatedSynonym>ALTZ_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LOCATION_ELEV</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>elevation</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CHESS: Elevation, Elevation_m, Topographical_Elevation. AmeriFlux BADM variable name: LOCATION_ELEV.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>surface_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CHESS: Elevation, Elevation_m, Topographical_Elevation. AmeriFlux BADM variable name: LOCATION_ELEV. CF standard name: surface_altitude.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>How does this differ from the concept term?</rdfs:comment>
         <rdfs:comment>LandSurfDataType.txt</rdfs:comment>
@@ -12130,9 +12132,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000684">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>The angle of inclination of land surface relative to horizontal, expressed in degrees, affecting water flow, erosion, and solar radiation receipt. This topographic slope influences surface runoff velocity, soil stability, microclimate conditions, and vegetation establishment patterns in terrestrial ecosystem models.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GZCFTK5R"/>
         <oboInOwl:hasRelatedSynonym>SL_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ground_slope_angle</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-slope_magnitude</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-slope_magnitude [-], the dimensionless magnitude of the surface gradient rather than an angle.</rdfs:comment>
+        <rdfs:comment>ATS: surface-slope_magnitude [-], the dimensionless magnitude of the surface gradient rather than an angle. CF standard name: ground_slope_angle.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>How does this differ from the concept term?</rdfs:comment>
         <rdfs:comment>LandSurfDataType.txt</rdfs:comment>
@@ -12150,10 +12154,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000685">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
         <obo:IAO_0000115>The compass direction that a land surface faces, expressed in degrees from north, determining solar radiation exposure and microclimate conditions. This topographic aspect affects temperature distribution, moisture patterns, vegetation growth, and ecosystem dynamics through differential solar heating and drying effects.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/0Z6W11MB"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/aspect"/>
         <oboInOwl:hasRelatedSynonym>ASP_col</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ground_slope_direction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>surface-aspect</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: surface-aspect. ODM2 variable name concept &quot;Aspect&quot;: Aspect identifies the downslope direction of the maximum rate of change in value from each raster DEM cell to its neighbors.</rdfs:comment>
+        <rdfs:comment>ATS: surface-aspect. ODM2 variable name concept &quot;Aspect&quot;: Aspect identifies the downslope direction of the maximum rate of change in value from each raster DEM cell to its neighbors. CF standard name: ground_slope_direction.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>LandSurfDataType.txt</rdfs:comment>
         <rdfs:label>Aspect</rdfs:label>
@@ -17128,7 +17134,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000973">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000013"/>
         <obo:IAO_0000115>The total surface area encompassed by a landscape unit or grid cell in Earth system models. This parameter defines the spatial extent of terrestrial ecosystems being modeled and is fundamental for scaling ecosystem processes, calculating mass and energy fluxes, and linking plot-scale measurements to larger spatial scales in environmental and climate modeling applications.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N9"/>
         <oboInOwl:hasRelatedSynonym>TAREA</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>cell_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: cell_area.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>GridDataType.txt</rdfs:comment>
         <rdfs:label>Total area of landscape</rdfs:label>
@@ -36529,8 +36538,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002120">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
         <obo:IAO_0000115>Area of land surface burned by fire over a given period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CEDABECC"/>
         <oboInOwl:hasExactSynonym>burnt area</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>area burned</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>burned_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: burned_area.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 6 2026), fire terms for issue #134</rdfs:comment>
         <rdfs:label>Burned area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
@@ -36547,7 +36559,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002121">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
         <obo:IAO_0000115>Fraction of a given land area, such as a grid cell or region, burned by fire over a given period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GACJJFFJ"/>
+        <oboInOwl:hasRelatedSynonym>burned_area_fraction</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>fraction burned</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: burned_area_fraction.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 6 2026), fire terms for issue #134</rdfs:comment>
         <rdfs:label>Burned area fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -53500,6 +53515,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003047 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003047">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003306"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Fraction of a horizontal ocean or grid-cell surface area covered by sea ice.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0424"/>
@@ -53971,6 +53987,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003071">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003062"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003306"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Fraction of a horizontal grid-cell area covered by floating ice shelf attached to a grounded ice sheet.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/B58LZ0OO"/>
@@ -57851,6 +57868,881 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001465"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003268 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003268">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Horizontal area occupied by actively burning fire within a grid cell or region.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OH2X3OCY"/>
+        <oboInOwl:hasRelatedSynonym>fire_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: fire_area. Distinct from cumulative Burned area (BERVO:0002120) and single-event Fire size (BERVO:0002122).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Active fire area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003269 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003269">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of radiative energy emitted by a biomass fire, equal to the product of fire radiative irradiance and active fire area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/4ZGWF4W5"/>
+        <oboInOwl:hasRelatedSynonym>fire_radiative_power</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: fire_radiative_power.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Fire radiative power</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000886"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>W</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000111"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003270 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003270">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Effective radiative temperature of an active fire area combining contributions from flaming and smoldering biomass combustion.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/MULBI69H"/>
+        <oboInOwl:hasRelatedSynonym>fire_temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: fire_temperature.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Fire temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003271 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003271">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Dimensionless numerical rating of fire intensity from the Canadian Forest Fire Weather Index (FWI) System integrating fuel moisture codes and wind speed.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/ECFAHXEC"/>
+        <oboInOwl:hasRelatedSynonym>canadian_fire_weather_index</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: canadian_fire_weather_index.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Canadian fire weather index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003272 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003272">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Dimensionless fire danger index derived from air temperature, relative humidity, wind speed, and a drought factor based on the Fosberg Fire Weather Index.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6B3KYNGV"/>
+        <oboInOwl:hasRelatedSynonym>modified_fosberg_fire_weather_index</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: modified_fosberg_fire_weather_index.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Modified Fosberg fire weather index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003273 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003273">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Dimensionless fire danger index from the U.S. National Fire Danger Rating System (NFDRS) combining energy release component and burning index.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WMDR89AT"/>
+        <oboInOwl:hasRelatedSynonym>nfdrs_severe_fire_danger_index</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: nfdrs_severe_fire_danger_index.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>NFDRS severe fire danger index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003274 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003274">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate at which biomass is consumed by fire, expressed as the mass of carbon the biomass contains, per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0735"/>
+        <oboInOwl:hasRelatedSynonym>biomass_burning_carbon_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: biomass_burning_carbon_flux. Represents biomass consumption expressed as carbon rather than atmospheric CO2 emission (see BERVO:0003275 for CO2 emission from fires).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Biomass burning carbon mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003275 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003275">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted from fires across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KK9M17IS"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_fires. EcoSIM grid-total counterpart is Total carbon dioxide flux from fire (BERVO:0001051).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003276 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003276">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003275"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted from naturally ignited fires across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IZDB6QA8"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_natural_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_natural_fires.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from natural fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001252"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003277 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003277">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003275"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted from fires excluding fires associated with anthropogenic land use change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A53"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_fires_excluding_anthropogenic_land_use_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_fires_excluding_anthropogenic_land_use_change.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from fires excluding land use change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003278 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003278">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003275"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted specifically from burning live vegetation across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/M3QQW0R6"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_vegetation_in_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_vegetation_in_fires.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from vegetation in fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003279 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003279">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003275"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted specifically from burning surface litter across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RIL57ZQ0"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_litter_in_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_litter_in_fires.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from litter in fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000055"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003280 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003280">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of methane (CH4) emitted from fires across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BU0DQDLA"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_methane_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_methane_due_to_emission_from_fires. EcoSIM grid-total counterpart is Total methane flux from fire (BERVO:0001052).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward methane mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{CH4}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003281 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003281">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Upward mass flux of nitrogen compounds expressed as nitrogen emitted from fires across the surface into the atmosphere per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GI95T1NL"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_nitrogen_compounds_expressed_as_nitrogen_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_nitrogen_compounds_expressed_as_nitrogen_due_to_emission_from_fires. EcoSIM fire nitrogen flux counterparts include BERVO:0001054, BERVO:0001055, BERVO:0000361, and BERVO:0000362.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward nitrogen mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003282 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003282">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of change of atmospheric column carbon monoxide (CO) mass per unit horizontal area due to emission from fires.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Y7JI36YT"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_atmosphere_mass_content_of_carbon_monoxide_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_atmosphere_mass_content_of_carbon_monoxide_due_to_emission_from_fires. Total-mass fire emission counterpart is Fire carbon monoxide emission (BERVO:0002130).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Atmosphere carbon monoxide emission mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000944"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003283 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003283">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of change of atmospheric column ammonia (NH3) mass per unit horizontal area due to emission from fires.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WZ1Q2P59"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_atmosphere_mass_content_of_ammonia_due_to_emission_from_fires.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Atmosphere ammonia emission mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003284 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003284">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of change of atmospheric column sulfur dioxide (SO2) mass per unit horizontal area due to emission from fires.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/E95GG179"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_atmosphere_mass_content_of_sulfur_dioxide_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_atmosphere_mass_content_of_sulfur_dioxide_due_to_emission_from_fires.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Atmosphere sulfur dioxide emission mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001076"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003285 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003285">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of change of atmospheric column elemental carbon dry aerosol mass per unit horizontal area due to emission from fires.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YAYRZN2F"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_atmosphere_mass_content_of_elemental_carbon_dry_aerosol_particles_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_atmosphere_mass_content_of_elemental_carbon_dry_aerosol_particles_due_to_emission_from_fires. Related total-mass PM2.5 emission term is Fire fine particulate matter emission (BERVO:0002129).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Atmosphere elemental carbon aerosol emission mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001457"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003286 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003286">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000005"/>
+        <obo:IAO_0000115>Rate of change of atmospheric column particulate organic matter dry aerosol mass per unit horizontal area due to emission from fires.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9AGEA7SQ"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_atmosphere_mass_content_of_particulate_organic_matter_dry_aerosol_particles_due_to_emission_from_fires</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_atmosphere_mass_content_of_particulate_organic_matter_dry_aerosol_particles_due_to_emission_from_fires. Related total-mass PM2.5 emission term is Fire fine particulate matter emission (BERVO:0002129).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Atmosphere particulate organic matter aerosol emission mass flux from fires</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
+        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003287 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003287">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted into the atmosphere across the surface due to anthropogenic land use or land cover change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/GOLXU441"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_anthropogenic_land_use_or_land_cover_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_anthropogenic_land_use_or_land_cover_change. Related net-upward term scoped to land use change (without land cover change) is BERVO:0003288.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from anthropogenic land use or land cover change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003288 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003288">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Net upward mass flux of carbon dioxide expressed as carbon into the atmosphere across the surface due to anthropogenic land use change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A49"/>
+        <oboInOwl:hasRelatedSynonym>surface_net_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_anthropogenic_land_use_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_net_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_anthropogenic_land_use_change. Related gross-upward term scoped to anthropogenic land use or land cover change is BERVO:0003287.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface net upward carbon dioxide carbon mass flux from anthropogenic land use change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003289 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003289">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted directly into the atmosphere due to anthropogenic land use or land cover change excluding delayed emissions from forestry and agricultural product pools per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/A642WYJ1"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_anthropogenic_land_use_or_land_cover_change_excluding_forestry_and_agricultural_products</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_anthropogenic_land_use_or_land_cover_change_excluding_forestry_and_agricultural_products.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from anthropogenic land use or land cover change excluding product pools</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003290 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003290">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003005"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Net downward mass flux of carbon dioxide expressed as carbon across the land surface due to all land processes excluding anthropogenic land use change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A48"/>
+        <oboInOwl:hasRelatedSynonym>surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_all_land_processes_excluding_anthropogenic_land_use_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_net_downward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_all_land_processes_excluding_anthropogenic_land_use_change. Per CF, Net biome production (BERVO:0003006) equals this quantity minus BERVO:0003288.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface net downward carbon dioxide carbon mass flux excluding anthropogenic land use change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003291 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003291">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted into the atmosphere across the surface as a result of crop harvesting per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A52"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_crop_harvesting</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_crop_harvesting.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from crop harvesting</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000003"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001162"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003292 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003292">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001943"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward mass flux of carbon dioxide expressed as carbon emitted into the atmosphere across the surface as a result of herbivore grazing per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV16A54"/>
+        <oboInOwl:hasRelatedSynonym>surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_grazing</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_upward_mass_flux_of_carbon_dioxide_expressed_as_carbon_due_to_emission_from_grazing.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface upward carbon dioxide carbon mass flux from grazing</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001235"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003293 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003293">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass flux of carbon transferred from vegetation into harvested forestry and agricultural product pools due to anthropogenic land use or land cover change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/U24SZCOC"/>
+        <oboInOwl:hasRelatedSynonym>carbon_mass_flux_into_forestry_and_agricultural_products_due_to_anthropogenic_land_use_or_land_cover_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: carbon_mass_flux_into_forestry_and_agricultural_products_due_to_anthropogenic_land_use_or_land_cover_change.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Carbon mass flux into forestry and agricultural products from land use or land cover change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003294 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003294">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass flux of carbon transferred from vegetation into litter and soil pools due to anthropogenic land use or land cover change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SZPJGD34"/>
+        <oboInOwl:hasRelatedSynonym>carbon_mass_flux_into_litter_and_soil_due_to_anthropogenic_land_use_or_land_cover_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: carbon_mass_flux_into_litter_and_soil_due_to_anthropogenic_land_use_or_land_cover_change.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Carbon mass flux into litter and soil from land use or land cover change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003295 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003295">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass flux of carbon transferred from crops into harvested forestry and agricultural product pools due to crop harvesting per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/JY28LLT8"/>
+        <oboInOwl:hasRelatedSynonym>mass_flux_of_carbon_into_forestry_and_agricultural_products_due_to_crop_harvesting</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_flux_of_carbon_into_forestry_and_agricultural_products_due_to_crop_harvesting. Related EcoSIM term is Ecosystem harvest (BERVO:0000013).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Carbon mass flux into forestry and agricultural products from crop harvesting</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000003"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001162"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003296 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003296">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass flux of nitrogen transferred from vegetation into harvested forestry and agricultural product pools due to anthropogenic land use or land cover change per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/N1DP5O1H"/>
+        <oboInOwl:hasRelatedSynonym>nitrogen_mass_flux_into_forestry_and_agricultural_products_due_to_anthropogenic_land_use_or_land_cover_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: nitrogen_mass_flux_into_forestry_and_agricultural_products_due_to_anthropogenic_land_use_or_land_cover_change.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Nitrogen mass flux into forestry and agricultural products from land use or land cover change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003297 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003297">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Mass of carbon stored in harvested forestry and agricultural product pools per unit horizontal land area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/8PSGY4EL"/>
+        <oboInOwl:hasRelatedSynonym>carbon_mass_content_of_forestry_and_agricultural_products</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: carbon_mass_content_of_forestry_and_agricultural_products. Related per-area terrestrial C/N stock family is BERVO:0003019-BERVO:0003031.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Forestry and agricultural products carbon mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003298 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003298">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Mass of nitrogen stored in harvested forestry and agricultural product pools per unit horizontal land area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3556GE6R"/>
+        <oboInOwl:hasRelatedSynonym>nitrogen_mass_content_of_forestry_and_agricultural_products</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: nitrogen_mass_content_of_forestry_and_agricultural_products. Related per-area terrestrial C/N stock family is BERVO:0003019-BERVO:0003031.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Forestry and agricultural products nitrogen mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000530"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003299 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003299">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Total mass of carbon stored across vegetation, litter, soil, and harvested forestry and agricultural product pools per unit horizontal land area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/G2R5WGQW"/>
+        <oboInOwl:hasRelatedSynonym>mass_content_of_carbon_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_content_of_carbon_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Related per-area terrestrial C/N stock family is BERVO:0003019-BERVO:0003031.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Total terrestrial ecosystem and product pool carbon mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>kg{C}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003300 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003300">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Total mass of nitrogen stored across vegetation, litter, soil, and harvested forestry and agricultural product pools per unit horizontal land area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UEYPUZ0R"/>
+        <oboInOwl:hasRelatedSynonym>mass_content_of_nitrogen_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_content_of_nitrogen_in_vegetation_and_litter_and_soil_and_forestry_and_agricultural_products. Related per-area terrestrial C/N stock family is BERVO:0003019-BERVO:0003031.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Total terrestrial ecosystem and product pool nitrogen mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>kg{N}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003302 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003302">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000042"/>
+        <obo:IAO_0000115>Geometric height of the upper surface of solid bedrock above the geoid, beneath any overlying soil, sediment, ice, or water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0732"/>
+        <oboInOwl:hasRelatedSynonym>bedrock_altitude</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: bedrock_altitude.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Bedrock altitude</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000906"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003303 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003303">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000042"/>
+        <obo:IAO_0000115>Change in geometric height of the bedrock surface relative to the geoid resulting from vertical crustal movement during isostatic adjustment.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0733"/>
+        <oboInOwl:hasRelatedSynonym>bedrock_altitude_change_due_to_isostatic_adjustment</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: bedrock_altitude_change_due_to_isostatic_adjustment.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Bedrock altitude change due to isostatic adjustment</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000906"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000099"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003304 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003304">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
+        <obo:IAO_0000115>Fraction of a horizontal grid-cell area occupied by land.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0618"/>
+        <oboInOwl:hasRelatedSynonym>land_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_area_fraction. Ocean counterpart is Sea area fraction (BERVO:0003122).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Land area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003305 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003305">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Fraction of horizontal area free of cloud cover through the whole atmospheric column, as seen from the surface or the top of the atmosphere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OBDP98IE"/>
+        <oboInOwl:hasRelatedSynonym>clear_sky_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: clear_sky_area_fraction. Complement of Cloud cover (BERVO:0001905).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Clear sky area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003306 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003306">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Fraction of horizontal area covered by floating ice of any origin, including frozen sea water, frozen lake water, floating ice shelves, and calved land ice (icebergs).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VQHW0V0R"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_area_fraction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_area_fraction. Ice-shelf subset is Floating ice shelf area fraction (BERVO:0003071).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Floating ice area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003307 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003307">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002048"/>
+        <obo:IAO_0000115>Categorical land cover class assigned to a surface area using the FAO Land Cover Classification System (LCCS).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAJABJF"/>
+        <oboInOwl:hasRelatedSynonym>land_cover_lccs</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_cover_lccs.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>LCCS land cover type</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003308 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003308">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000003"/>
+        <obo:IAO_0000115>Binary indicator equal to 1 where a grid cell or location is classified as land and 0 elsewhere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0574"/>
+        <oboInOwl:hasRelatedSynonym>land_binary_mask</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_binary_mask. Sea counterpart is Sea binary mask (BERVO:0003309).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Land binary mask</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003309 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003309">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000003"/>
+        <obo:IAO_0000115>Binary indicator equal to 1 where a grid cell or location is classified as sea or ocean and 0 elsewhere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NK7W2T5M"/>
+        <oboInOwl:hasRelatedSynonym>sea_binary_mask</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_binary_mask. Land counterpart is Land binary mask (BERVO:0003308).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Sea binary mask</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003310 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003310">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000003"/>
+        <obo:IAO_0000115>Binary indicator equal to 1 where cloud is present at a grid cell or location and 0 where cloud-free.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/J2ZAL3RP"/>
+        <oboInOwl:hasRelatedSynonym>cloud_binary_mask</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: cloud_binary_mask.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Cloud binary mask</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003311 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003311">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000003"/>
+        <obo:IAO_0000115>Binary indicator equal to 1 where snow lies on the surface at a grid cell or location and 0 where snow-free.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/EEFIEJID"/>
+        <oboInOwl:hasRelatedSynonym>surface_snow_binary_mask</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_snow_binary_mask.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Surface snow binary mask</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003312 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003312">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000003"/>
+        <obo:IAO_0000115>Binary indicator equal to 1 where a grid cell or location is illuminated by direct sunlight and 0 where in shadow or night.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N591"/>
+        <oboInOwl:hasRelatedSynonym>sunlit_binary_mask</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sunlit_binary_mask. Distinct from Nighttime flag (BERVO:0002326), which flags whether a temporal averaging period falls at night judged by potential incoming shortwave radiation rather than providing a spatial illumination mask.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 9</rdfs:comment>
+        <rdfs:label>Sunlit binary mask</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
     </Class>
     
 
