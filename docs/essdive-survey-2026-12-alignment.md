@@ -40,21 +40,22 @@ Most variables across the 20 datasets already mapped cleanly to existing BERVO t
 - **Major water-quality analytes (`#12`):** dissolved Ca, Mg, Na, K, Cl, SO₄, F, Br, Al, Mn, Fe, SiO₂, NO₃, NO₂, PO₄, DIC, DOC, DO, water redox potential (`BERVO:0002830`), and water electrical conductivity (`BERVO:0002313`).
 - **Existing concepts reused:** `Electric current` (`BERVO:8000821`), `Voltage` (`BERVO:8000822`), `Relative permittivity` (`BERVO:8000818`), `Carbon-14` (`BERVO:8001425`), `Carbon-13` (`BERVO:8001063`), `Nitrogen-15` (`BERVO:8000632`), `Deuterium` (`BERVO:8000631`), `Oxygen-18` (`BERVO:8000633`), and the 13 trace-metal element concepts (`Arsenic` through `Zinc`, all except `Lithium`).
 
-## New concepts added
+## New concepts and grouping classes added
 
-Nine supporting concepts (`BERVO:8001468`–`BERVO:8001476`) were added:
+Nine supporting concepts (`BERVO:8001468`–`BERVO:8001476`) and one grouping class (`BERVO:9000052`) were added:
 
 | BERVO term | ID | Parent | Cross-reference |
 | --- | --- | --- | --- |
 | Lithium | `BERVO:8001468` | Element | `CHEBI:30145` |
-| Free light fraction | `BERVO:8001469` | Chemical pool | |
-| Occluded light fraction | `BERVO:8001470` | Chemical pool | |
-| Heavy fraction | `BERVO:8001471` | Chemical pool | |
-| Electrical resistance | `BERVO:8001472` | Physical property | |
+| Free light fraction | `BERVO:8001469` | Particulate organic matter | |
+| Occluded light fraction | `BERVO:8001470` | Particulate organic matter | |
+| Heavy fraction | `BERVO:8001471` | Mineral-associated organic matter | |
+| Electrical resistance | `BERVO:8001472` | Resistance | |
 | Electrical resistivity tomography | `BERVO:8001473` | Method | |
 | Time-domain reflectometry | `BERVO:8001474` | Method | |
 | Diffuse reflectance infrared Fourier transform spectroscopy | `BERVO:8001475` | Method | `CHMO:0000645` |
 | Zero-resistance ammetry | `BERVO:8001476` | Method | |
+| Radioisotope variable | `BERVO:9000052` | Variable | |
 
 ## New variables added
 
@@ -65,18 +66,18 @@ Thirty-seven variable terms (`BERVO:0003360`–`BERVO:0003396`) were added acros
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
 | `d_excess` (`#18`) | Deuterium excess (`BERVO:0003360`) | Stable isotope variable | `[ppth]` |
-| `14c`, `doc 14c`, `co2 14c`, `ch4 14c` (`#8`) | Delta carbon-14 (`BERVO:0003361`) | Variable | `[ppth]` |
-| `13c` (atom % 13C, `#1`) | Carbon-13 atom percent (`BERVO:0003362`) | Stable isotope variable | `%` |
-| `15n` (atom % 15N, `#1`) | Nitrogen-15 atom percent (`BERVO:0003363`) | Stable isotope variable | `%` |
+| `14c`, `doc 14c`, `co2 14c`, `ch4 14c` (`#8`) | Delta carbon-14 (`BERVO:0003361`) | Radioisotope variable | `[ppth]` |
+| `13c` (atom % 13C, `#1`) | Carbon-13 atom percent (`BERVO:0003362`) | Stable isotope variable | `1` |
+| `15n` (atom % 15N, `#1`) | Nitrogen-15 atom percent (`BERVO:0003363`) | Stable isotope variable | `1` |
 | `flf d13c`, `olf d13c`, `hf d13c`, bulk SOC `d13c` (`#13`) | Soil organic carbon delta carbon-13 (`BERVO:0003364`) | Delta carbon-13 | `[ppth]` |
 
 ### 2. SOM density fractions, DRIFTS, and microbial rates
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `flf c` (`#13`) | Free light fraction organic carbon content (`BERVO:0003365`) | Soil organic matter variable | `mg{C}.g-1\|%` |
-| `olf c` (`#13`) | Occluded light fraction organic carbon content (`BERVO:0003366`) | Soil organic matter variable | `mg{C}.g-1\|%` |
-| `hf c` (`#13`) | Heavy fraction organic carbon content (`BERVO:0003367`) | Soil organic matter variable | `mg{C}.g-1\|%` |
+| `flf c` (`#13`) | Free light fraction organic carbon content (`BERVO:0003365`) | Soil particulate organic carbon content | `g{C}.kg-1` |
+| `olf c` (`#13`) | Occluded light fraction organic carbon content (`BERVO:0003366`) | Soil particulate organic carbon content | `g{C}.kg-1` |
+| `hf c` (`#13`) | Heavy fraction organic carbon content (`BERVO:0003367`) | Soil mineral-associated organic carbon content | `g{C}.kg-1` |
 | `dsi` (`#13`) | DRIFTS stability index (`BERVO:0003368`) | Soil organic matter variable | `1` |
 | `n fixation` (`#1`) | Soil nitrogen fixation rate (`BERVO:0003369`) | Soil biogeochemistry variable | `nmol{N}.g-1.h-1` |
 
@@ -123,12 +124,13 @@ Plus two water-quality operational/carbon variables from dataset `#12`:
 | --- | --- | --- | --- |
 | `streamflow presence absence` (`#9`) | Streamflow presence (`BERVO:0003392`) | Hydrology variable | `NA` |
 | `stream or ponded area width measurement` (`#9`) | Stream width (`BERVO:0003393`) | Hydrology variable | `m` |
-| `stream or ponded area depth measurement` (`#9`) | Stream depth (`BERVO:0003394`) | Hydrology variable | `m` |
+| `stream or ponded area depth measurement` (`#9`) | Stream depth (`BERVO:0003394`) | Water depth | `m` |
 | `snow` (last day of snow cover, `#7`) | Last day of snow cover (`BERVO:0003395`) | Snow variable | `1` |
 | `ylf` (year of last fire, `#16`) | Year of last fire (`BERVO:0003396`) | Fire variable | `NA` |
 
 ## Points to note
 
-- **Radiocarbon (`Delta carbon-14`) is not under `Stable isotope variable`.** Following the decision recorded in [Alignment with an ESS-DIVE survey](essdive-survey-alignment.md), carbon-14 is radioactive rather than stable, so `Delta carbon-14` (`BERVO:0003361`) sits under `Variable` rather than `Stable isotope variable`.
-- **Method-agnostic variable labels.** Following BERVO's method-agnostic principle (issue #78), ERT survey columns (`meas v v`, `meas c ma`, `r ohm`) are named `Subsurface electric potential`, `Subsurface electric current`, and `Subsurface electrical resistance` rather than `Measured ...`, while `Electrical resistivity tomography` (`BERVO:8001473`), `Time-domain reflectometry` (`BERVO:8001474`), `Diffuse reflectance infrared Fourier transform spectroscopy` (`BERVO:8001475`), and `Zero-resistance ammetry` (`BERVO:8001476`) are added as `Method` concepts for dataset metadata.
+- **Radiocarbon (`Delta carbon-14`) sits under `Radioisotope variable`.** Following the decision recorded in [Alignment with an ESS-DIVE survey](essdive-survey-alignment.md), carbon-14 is radioactive rather than stable, so `Radioisotope variable` (`BERVO:9000052`) was added as a dedicated grouping class under `Variable`, with `Delta carbon-14` (`BERVO:0003361`) as its first child.
+- **Method-agnostic variable labels (and one genuinely method-defined index).** Following BERVO's method-agnostic principle (issue #78), ERT survey columns (`meas v v`, `meas c ma`, `r ohm`) are named `Subsurface electric potential`, `Subsurface electric current`, and `Subsurface electrical resistance` rather than `Measured ...`, while `Electrical resistivity tomography` (`BERVO:8001473`), `Time-domain reflectometry` (`BERVO:8001474`), `Diffuse reflectance infrared Fourier transform spectroscopy` (`BERVO:8001475`), and `Zero-resistance ammetry` (`BERVO:8001476`) are added as `Method` concepts for dataset metadata. `DRIFTS stability index` (`BERVO:0003368`) is explicitly defined as a DRIFTS-specific spectroscopic peak-area ratio.
+- **Mass concentration units (`ug.L-1`) for trace elements.** While major water-quality ions in BERVO use molar units (`umol.L-1`), dissolved trace metals are conventionally reported in mass concentration (`ug.L-1`) across ESS-DIVE and water-quality datasets, so the 14 trace-element variables use `ug.L-1`.
 - **Unmapped survey columns:** Taxon-specific percent cover columns (`#4`), QC flags (`f oos`, `f mad`, `f oob` in `#5`), dGPS dilution-of-precision diagnostics (`pdop`, `hdop` in `#15`), qualitative field notes (`observation of iron seeps`, `observation of natural beaver structures` in `#9`), and dataset/sample identifiers were left unmapped as dataset metadata or diagnostics.
