@@ -34336,11 +34336,13 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001997">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Elevation of a water surface relative to a stated datum.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF15N1"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/waterLevel"/>
         <oboInOwl:hasRelatedSynonym>stage</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>water surface elevation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water_surface_height_above_reference_datum</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Sep 24 2026), ODM2 variable name alignment for issue #66, slice 4</rdfs:comment>
-        <rdfs:comment>ODM2 variable name concept &quot;Water level&quot;: Water level relative to datum. The datum may be local or global such as NGVD 1929 and should be specified in the method description for associated data values. The datum, local or global such as NGVD 1929, is recorded with the data.</rdfs:comment>
+        <rdfs:comment>ODM2 variable name concept &quot;Water level&quot;: Water level relative to datum. The datum may be local or global such as NGVD 1929 and should be specified in the method description for associated data values. The datum, local or global such as NGVD 1929, is recorded with the data. CF standard name: water_surface_height_above_reference_datum.</rdfs:comment>
         <rdfs:label>Water level</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
@@ -58743,6 +58745,920 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003313 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003313">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002000"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Arithmetic mean crest-to-trough height of surface gravity waves on the ocean over an observation period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IRPTM00V"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_mean_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_mean_height. Significant-height counterpart is Sea surface wave significant height (BERVO:0003109); maximum-height counterpart is Sea surface wave maximum height (BERVO:0003114).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave mean height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003314 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003314">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean wave period of the highest one-third of surface gravity waves on the ocean over an observation period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/HEKWBIH1"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_significant_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_significant_period. Mean-period counterpart is Sea surface wave mean period (BERVO:0003110); peak-period counterpart is Sea surface wave peak period (BERVO:0003111).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave significant period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003315 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003315">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003110"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean sea surface wave period computed as the ratio of the zeroth to the first frequency moment (m0/m1) of the wave variance spectral density.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N73"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_mean_period_from_variance_spectral_density_first_frequency_moment</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_mean_period_from_variance_spectral_density_first_frequency_moment. Second-moment (zero-upcrossing) counterpart is Sea surface wave mean period from second spectral frequency moment (BERVO:0003316).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave mean period from first spectral frequency moment</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003316 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003316">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003110"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean sea surface wave period computed as the square root of the ratio of the zeroth to the second frequency moment (sqrt(m0/m2)) of the wave variance spectral density, commonly used as the spectral zero-upcrossing period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N75"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_mean_period_from_variance_spectral_density_second_frequency_moment. First-moment counterpart is Sea surface wave mean period from first spectral frequency moment (BERVO:0003315).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave mean period from second spectral frequency moment</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003317 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003317">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003112"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which sea surface waves at the peak of the variance spectral density are propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/I8P5MQ0F"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_from_direction_at_variance_spectral_density_maximum</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_from_direction_at_variance_spectral_density_maximum. Mean from-direction counterpart is Sea surface wave from direction (BERVO:0003112).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave peak from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003318 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003318">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>One-sided directional width of sea surface waves, approximating half the root mean square angular spread about the mean wave propagation direction.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/P9IY6NIQ"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_directional_spread</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_directional_spread.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave directional spread</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003319 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003319">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean squared slope of the sea surface due to surface waves across a sea state, characterizing wave-induced sea surface roughness.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/Y7OPS9U4"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_mean_square_slope</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_mean_square_slope.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave mean square slope</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000031"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003320 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003320">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Variance of sea surface elevation per unit wave frequency interval as a function of wave frequency.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0387"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_variance_spectral_density</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_variance_spectral_density.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave variance spectral density</rdfs:label>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m2.s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003321 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003321">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Maximum vertical elevation of a sea surface wave crest above the calm sea surface (still water level) during an observation period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UFJCG1TB"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_maximum_crest_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_maximum_crest_height. Trough counterpart is Sea surface wave maximum trough depth (BERVO:0003322).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave maximum crest height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003322 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003322">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Maximum vertical depression of a sea surface wave trough below the calm sea surface (still water level) during an observation period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IWJNFWBF"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_maximum_trough_depth</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_maximum_trough_depth. Crest counterpart is Sea surface wave maximum crest height (BERVO:0003321).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave maximum trough depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003323 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003323">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Component along the grid x-axis of the net Lagrangian wave-induced horizontal drift velocity (Stokes drift) of water particles at the sea surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OW7KJRXV"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_stokes_drift_x_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_stokes_drift_x_velocity. Orthogonal y-component is Sea surface wave Stokes drift y velocity (BERVO:0003324).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave Stokes drift x velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003324 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003324">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Component along the grid y-axis of the net Lagrangian wave-induced horizontal drift velocity (Stokes drift) of water particles at the sea surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UPGWHKDY"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wave_stokes_drift_y_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wave_stokes_drift_y_velocity. Orthogonal x-component is Sea surface wave Stokes drift x velocity (BERVO:0003323).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wave Stokes drift y velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003325 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003325">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003110"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003326"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean oscillation period of locally wind-generated surface gravity waves on the ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/EXD6ILFA"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_mean_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_mean_period. General wind-wave period counterpart is Sea surface wind wave period (BERVO:0003326).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wind wave mean period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003326 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003326">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Oscillation period of locally wind-generated surface gravity waves on the ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0389"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_period. Mean-period counterpart is Sea surface wind wave mean period (BERVO:0003325).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wind wave period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003327 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003327">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003112"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which locally wind-generated sea surface waves are propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SXTKCAH2"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_from_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_from_direction. Opposite-convention counterpart is Sea surface wind wave to direction (BERVO:0003328).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wind wave from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003328 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003328">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003113"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction toward which locally wind-generated sea surface waves are propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0391"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_to_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_to_direction. Opposite-convention counterpart is Sea surface wind wave from direction (BERVO:0003327).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wind wave to direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003329 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003329">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003318"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>One-sided directional width of locally wind-generated sea surface waves, approximating half the root mean square angular spread about the mean wave propagation direction.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PRXS8T3Y"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_wind_wave_directional_spread</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_wind_wave_directional_spread.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface wind wave directional spread</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003330 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003330">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003110"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003331"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean oscillation period of ocean swell waves generated by distant wind systems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/8WMKETJA"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_mean_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_mean_period. General swell-period counterpart is Sea surface swell wave period (BERVO:0003331).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface swell wave mean period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003331 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003331">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Oscillation period of ocean swell waves generated by distant wind systems.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0377"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_period. Mean-period counterpart is Sea surface swell wave mean period (BERVO:0003330).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface swell wave period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003332 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003332">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003112"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which ocean swell waves are propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/USFDMNK3"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_from_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_from_direction. Opposite-convention counterpart is Sea surface swell wave to direction (BERVO:0003333).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface swell wave from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003333 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003333">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003113"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction toward which ocean swell waves are propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0379"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_to_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_to_direction. Opposite-convention counterpart is Sea surface swell wave from direction (BERVO:0003332).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface swell wave to direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003334 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003334">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003318"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>One-sided directional width of ocean swell waves, approximating half the root mean square angular spread about the mean wave propagation direction.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FVNLHC0H"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_swell_wave_directional_spread</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_swell_wave_directional_spread.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface swell wave directional spread</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003335 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003335">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003116"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Significant wave height of the most energetic (primary) ocean swell wave partition.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/62Q37UQE"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_primary_swell_wave_significant_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_primary_swell_wave_significant_height. Secondary-partition counterpart is Sea surface secondary swell wave significant height (BERVO:0003338).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface primary swell wave significant height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003336 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003336">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003330"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean oscillation period of the most energetic (primary) ocean swell wave partition.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/60QCHKZK"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_primary_swell_wave_mean_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_primary_swell_wave_mean_period. Secondary-partition counterpart is Sea surface secondary swell wave mean period (BERVO:0003339).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface primary swell wave mean period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003337 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003337">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003332"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which the most energetic (primary) ocean swell wave partition is propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PZU87D8A"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_primary_swell_wave_from_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_primary_swell_wave_from_direction. Secondary-partition counterpart is Sea surface secondary swell wave from direction (BERVO:0003340).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface primary swell wave from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003338 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003338">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003116"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Significant wave height of the second most energetic (secondary) ocean swell wave partition.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WHOJ1OG4"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_secondary_swell_wave_significant_height</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_secondary_swell_wave_significant_height. Primary-partition counterpart is Sea surface primary swell wave significant height (BERVO:0003335).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface secondary swell wave significant height</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003339 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003339">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003330"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Mean oscillation period of the second most energetic (secondary) ocean swell wave partition.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3X5X86V6"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_secondary_swell_wave_mean_period</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_secondary_swell_wave_mean_period. Primary-partition counterpart is Sea surface primary swell wave mean period (BERVO:0003336).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface secondary swell wave mean period</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>s</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003340 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003340">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003332"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Compass direction from which the second most energetic (secondary) ocean swell wave partition is propagating, measured clockwise from true north.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XR5G1631"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_secondary_swell_wave_from_direction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_secondary_swell_wave_from_direction. Primary-partition counterpart is Sea surface primary swell wave from direction (BERVO:0003337).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface secondary swell wave from direction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000255"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>deg</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003341 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003341">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Amplitude of periodic sea surface height variation caused by the geocentric ocean tide (including ocean loading tide).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N37"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_amplitude_due_to_geocentric_ocean_tide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_amplitude_due_to_geocentric_ocean_tide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height amplitude due to geocentric ocean tide</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003342 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003342">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Amplitude of periodic sea surface height variation corresponding to the theoretical equilibrium ocean tide response to lunisolar tidal potential.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N36"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_amplitude_due_to_equilibrium_ocean_tide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_amplitude_due_to_equilibrium_ocean_tide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height amplitude due to equilibrium ocean tide</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003343 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003343">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Amplitude of sea surface height variation caused by the centrifugal potential perturbation associated with Earth polar motion (pole tide).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N39"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_amplitude_due_to_pole_tide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_amplitude_due_to_pole_tide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height amplitude due to pole tide</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003344 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003344">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Amplitude of periodic vertical displacement of the sea surface arising from the solid Earth tidal deformation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N35"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_amplitude_due_to_earth_tide</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_amplitude_due_to_earth_tide.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height amplitude due to solid Earth tide</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003345 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003345">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the low-frequency inverted-barometer response of the ocean surface to atmospheric pressure variations with periods longer than 20 days.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N42"/>
+        <oboInOwl:hasRelatedSynonym>inverted barometer effect</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_correction_due_to_air_pressure_at_low_frequency</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_correction_due_to_air_pressure_at_low_frequency. High-frequency dynamic-atmosphere counterpart is Sea surface height correction due to high-frequency air pressure and wind (BERVO:0003346).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height correction due to low-frequency air pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003346 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003346">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Adjustment applied to sea surface height to account for the high-frequency dynamic ocean response to atmospheric pressure and wind forcing with periods shorter than 20 days.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N41"/>
+        <oboInOwl:hasRelatedSynonym>sea_surface_height_correction_due_to_air_pressure_and_wind_at_high_frequency</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_surface_height_correction_due_to_air_pressure_and_wind_at_high_frequency. Low-frequency inverse-barometer counterpart is Sea surface height correction due to low-frequency air pressure (BERVO:0003345).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea surface height correction due to high-frequency air pressure and wind</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003347 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003347">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Change in the volume of the world ocean expressed as equivalent global average sea level change relative to an arbitrary reference level, arising from change in ocean water mass or density and from change in the volume of the ocean basins.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0632"/>
+        <oboInOwl:hasRelatedSynonym>global_average_sea_level_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: global_average_sea_level_change. Steric component is Global average steric sea level change (BERVO:0003348); thermosteric component is Global average thermosteric sea level change (BERVO:0003349).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Global average sea level change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003348 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003348">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003347"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Change in the volume of the world ocean arising from change in sea water density due to temperature (thermosteric) and salinity (halosteric) change, expressed as equivalent global average sea level change relative to an arbitrary reference level.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N205"/>
+        <oboInOwl:hasRelatedSynonym>global_average_steric_sea_level_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: global_average_steric_sea_level_change. Thermosteric component is Global average thermosteric sea level change (BERVO:0003349); total sea level change is Global average sea level change (BERVO:0003347).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Global average steric sea level change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003349 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003349">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003348"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Change in the volume of the world ocean arising from thermal expansion or contraction of sea water due to ocean temperature change alone, expressed as equivalent global average sea level change relative to an arbitrary reference level.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0633"/>
+        <oboInOwl:hasRelatedSynonym>global_average_thermosteric_sea_level_change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: global_average_thermosteric_sea_level_change. Total steric counterpart is Global average steric sea level change (BERVO:0003348).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Global average thermosteric sea level change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003351 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003351">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003104"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Depth-averaged (barotropic) eastward component of horizontal ocean current velocity.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0730"/>
+        <oboInOwl:hasRelatedSynonym>barotropic_eastward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: barotropic_eastward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Barotropic eastward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003352 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003352">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003105"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Depth-averaged (barotropic) northward component of horizontal ocean current velocity.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0731"/>
+        <oboInOwl:hasRelatedSynonym>barotropic_northward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: barotropic_northward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Barotropic northward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003353 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003353">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003107"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Eastward component of sea surface horizontal current velocity in geostrophic balance between the horizontal sea-surface pressure gradient and the Coriolis force.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8NS2"/>
+        <oboInOwl:hasRelatedSynonym>surface_geostrophic_eastward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_geostrophic_eastward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Surface geostrophic eastward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003354 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003354">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003108"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Northward component of sea surface horizontal current velocity in geostrophic balance between the horizontal sea-surface pressure gradient and the Coriolis force.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8NS4"/>
+        <oboInOwl:hasRelatedSynonym>surface_geostrophic_northward_sea_water_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: surface_geostrophic_northward_sea_water_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Surface geostrophic northward sea water velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003355 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003355">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Horizontal mass transport streamfunction of the depth-integrated (barotropic) ocean circulation.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N539"/>
+        <oboInOwl:hasRelatedSynonym>ocean_barotropic_mass_streamfunction</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_barotropic_mass_streamfunction.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Ocean barotropic mass streamfunction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>kg.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003356 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003356">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical distance from a specified geopotential datum down to the ocean floor.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/TY6BSI8K"/>
+        <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_geopotential_datum</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_geopotential_datum. Related bathymetry counterparts are BERVO:0003096 (below geoid), BERVO:0003097 (below mean sea level), and BERVO:0003098 (below sea surface).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea floor depth below geopotential datum</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003357 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003357">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical distance from a reference ellipsoid down to the ocean floor.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/JJ56NSBF"/>
+        <oboInOwl:hasRelatedSynonym>sea_floor_depth_below_reference_ellipsoid</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: sea_floor_depth_below_reference_ellipsoid. Related bathymetry counterparts are BERVO:0003096 (below geoid), BERVO:0003097 (below mean sea level), and BERVO:0003098 (below sea surface).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Sea floor depth below reference ellipsoid</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000903"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003358 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003358">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Dimensionless Charnock proportionality constant relating sea surface aerodynamic roughness length for momentum to friction velocity squared divided by gravitational acceleration.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OSR9FYTK"/>
+        <oboInOwl:hasRelatedSynonym>charnock_coefficient_for_surface_roughness_length_for_momentum_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: charnock_coefficient_for_surface_roughness_length_for_momentum_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Charnock coefficient for surface roughness length for momentum in air</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000227"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003359 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003359">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical component of the curl of the horizontal ocean current velocity vector relative to the rotating Earth.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3H8T3GRY"/>
+        <oboInOwl:hasRelatedSynonym>ocean_relative_vorticity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: ocean_relative_vorticity. Atmospheric counterpart is Atmosphere upward relative vorticity (BERVO:0003242).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 07 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 10</rdfs:comment>
+        <rdfs:label>Ocean relative vorticity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001466"/>
+        <bervo:BERVO_has_unit>s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
     </Class>
     
 
