@@ -217,11 +217,11 @@ written in a lab notebook with no context about how it was obtained.
   (`BERVO:8000483`, `COMO:0000462`) exist as `Concept` terms available for
   qualifier/dataset use (not yet referenced on any row in `bervo-src.csv`). A variable
   restricts the method only when its definition genuinely defines a method-specific
-  quantity (no current BERVO variable does this); `Measured wind speed` (`BERVO:0001372`,
-  named to distinguish the variable from the `Wind speed` concept `BERVO:8000278`) and
-  the four `Measurement of …` variables (`BERVO:0000683`, `BERVO:0000684`,
-  `BERVO:0001066`, `BERVO:0001350`) are label disambiguations/legacy names rather than
-  method-restricted terms or a pattern to copy.
+  quantity (such as `DRIFTS stability index` `BERVO:0003368`); `Measured wind speed`
+  (`BERVO:0001372`, named to distinguish the variable from the `Wind speed` concept
+  `BERVO:8000278`) and the four `Measurement of …` variables (`BERVO:0000683`,
+  `BERVO:0000684`, `BERVO:0001066`, `BERVO:0001350`) are label disambiguations/legacy
+  names rather than method-restricted terms or a pattern to copy.
 
 ## ID allocation
 
