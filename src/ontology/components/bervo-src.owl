@@ -62619,6 +62619,442 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0003521 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003521">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Temperature of an individual leaf blade or needle surface.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>leaf surface temperature</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Tleaf</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003522 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003522">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Difference between saturation water vapor pressure at leaf temperature inside the intercellular airspaces and ambient water vapor pressure at the leaf surface or cuvette air.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>VPDL</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>VPDleaf</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>leaf vapor pressure deficit</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from atmospheric Vapor pressure deficit (BERVO:0001913), which evaluates saturation vapor pressure at ambient air temperature rather than leaf temperature.</rdfs:comment>
+        <rdfs:label>Leaf-to-air vapor pressure deficit</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000507"/>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003523 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003523">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Molar conductance to water vapor diffusion across the laminar air boundary layer adjacent to a leaf surface per unit leaf area.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>gbw</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf boundary layer conductance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001299"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000004"/>
+        <bervo:BERVO_has_unit>mmol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003524 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003524">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Dimensionless ratio of adaxial (upper surface) to abaxial (lower surface) stomatal conductance or stomatal density of a leaf.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>adaxial to abaxial stomatal ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>stomatal ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf stomatal ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000201"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003525 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003525">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Ratio of leaf net carbon dioxide assimilation rate to leaf stomatal conductance to water vapor.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>WUEi</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>iWUE</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Defined as A / g_sw, distinct from transpiration-based Photosynthetic water use efficiency (BERVO:0002482, A / E).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Intrinsic water use efficiency</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>umol{CO2}.mol-1{H2O}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003526 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003526">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Operating rate of photosynthetic linear electron transport through photosystem II at measurement irradiance and temperature.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>ETR</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Represents actual electron transport rate (J or fluorometric ETR) under ambient or chamber light, distinct from light-saturated capacity Leaf maximum electron transport rate per unit area (BERVO:0002390, Jmax).</rdfs:comment>
+        <rdfs:label>Photosynthetic electron transport rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>umol{electron}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{electron}.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003527 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003527">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Initial slope of the response of photosynthetic electron transport rate to absorbed or incident photosynthetic photon flux density under light-limited conditions.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Electron-transport counterpart to CO2-assimilation Leaf photosynthetic quantum yield (BERVO:0002597).</rdfs:comment>
+        <rdfs:label>Leaf electron transport quantum yield</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>mol{electron}.mol-1{photon}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000212"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003528 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003528">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Intercellular or ambient carbon dioxide mole fraction or partial pressure at which leaf photosynthetic carbon dioxide uptake equals combined photorespiratory and day-respiratory carbon dioxide release, yielding zero net assimilation.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Gamma</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Gas-phase leaf trait Gamma, distinct from Leaf photorespiratory carbon dioxide compensation point (BERVO:0003529, Gamma*, excluding mitochondrial day respiration) and EcoSIM aqueous Carbon dioxide compensation point (BERVO:0000542, umol.L-1).</rdfs:comment>
+        <rdfs:label>Leaf carbon dioxide compensation point</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003529 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003529">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Intercellular or chloroplastic carbon dioxide mole fraction or partial pressure at which Rubisco photosynthetic carbon fixation equals photorespiratory carbon dioxide release in the absence of non-photorespiratory mitochondrial respiration.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Gamma star</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Gamma*</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Commonly denoted Gamma*; when normalized to 25 degrees Celsius (Gamma*25), Standard ambient temperature (BERVO:8000249) applies as a context.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf photorespiratory carbon dioxide compensation point</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003530 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003530">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Dimensionless fraction of incident photosynthetically active radiation (400 to 700 nanometers) absorbed by a leaf blade or needle.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>leaf PAR absorptance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Leaf-scale counterpart to Canopy photosynthetically active radiation absorptivity (BERVO:0000520).</rdfs:comment>
+        <rdfs:label>Leaf photosynthetically active radiation absorptance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000543"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000212"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003531 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003531">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Leaf temperature at which light-saturated net photosynthetic carbon dioxide assimilation rate reaches its maximum.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Topt</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ToptA</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf photosynthetic optimum temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003532 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003532">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Leaf temperature at which the maximum Rubisco carboxylation rate per unit leaf area reaches its peak on a peaked Arrhenius temperature-response curve.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>ToptV</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf maximum carboxylation rate optimum temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001431"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003533 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003533">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Leaf temperature at which the maximum photosynthetic electron transport rate per unit leaf area reaches its peak on a peaked Arrhenius temperature-response curve.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>ToptJ</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf maximum electron transport rate optimum temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003534 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003534">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Temperature breadth parameter quantifying the thermal spread around the optimum temperature over which leaf net photosynthetic rate declines to 1/e of its maximum in a Gaussian temperature-response function.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Omega</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>photosynthetic thermal breadth</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Temperature interval (Omega); a 1 degree Celsius interval equals 1 K in UCUM.</rdfs:comment>
+        <rdfs:label>Leaf photosynthetic temperature response curve width</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000361"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003535 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003535">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Ratio of leaf maximum photosynthetic electron transport rate (Jmax) to leaf maximum Rubisco carboxylation rate (Vcmax), typically evaluated at a common reference temperature such as 25 degrees Celsius.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>JV ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Jmax to Vcmax ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf maximum electron transport to carboxylation rate ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{electron}.umol-1{CO2}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003536 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003536">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Net rate of photosynthetic carbon dioxide uptake per unit oven-dry mass of photosynthetic plant tissue, including non-vascular bryophyte shoots, capitula, or photosynthetic stems.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Organ-general counterpart to Leaf net photosynthetic rate per unit dry mass (BERVO:0002385) and Plant tissue respiration rate per unit dry mass (BERVO:0002519).</rdfs:comment>
+        <rdfs:label>Plant tissue net photosynthetic rate per unit dry mass</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
+        <bervo:BERVO_has_unit>nmol{CO2}.g-1{dry_mass}.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{CO2}.g-1{dry_mass}.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003537 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003537">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Oven-dry mass of a plant stem or moss shoot segment divided by its length.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>shoot mass per unit length</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Reciprocal of Stem specific length (BERVO:0002442, m.g-1).</rdfs:comment>
+        <rdfs:label>Stem mass per unit length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>g.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mg.cm-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003538 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003538">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Length of a conifer needle fascicle from the base of the fascicle sheath to the needle tips.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Fascicle length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001485"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001485"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003539 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003539">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Cross-sectional diameter of an intact bundle of conifer needles held together in a fascicle.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Fascicle diameter</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000444"/>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001485"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001485"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003540 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003540">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000006"/>
+        <obo:IAO_0000115>Linear velocity or volumetric flux per unit sapwood area at which xylem water moves axially through sapwood.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>sap flux velocity</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>xylem sap velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Expressed as velocity (cm.h-1, m.s-1, numerically equal to cm3.cm-2.h-1), distinct dimensionally from molar Sap flux density (BERVO:0002319, mmol{H2O}.m-2.s-1) and whole-plant Sap flow (BERVO:0001951, kg.h-1/{plant}).</rdfs:comment>
+        <rdfs:label>Sap velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>cm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001303"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003541 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003541">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002342"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000016"/>
+        <obo:IAO_0000115>Rate of new fine-root biomass or carbon production per unit ground area per year, excluding coarse roots and rhizomes.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>fine root production</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>fine root productivity</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Fine root net primary production</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000546"/>
+        <bervo:BERVO_has_unit>g.m-2.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.m-2.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001186"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000296"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003542 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003542">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000049"/>
+        <obo:IAO_0000115>Dimensionless spectral reflectance index defined as reflectance near 678 nanometers minus reflectance near 500 nanometers divided by near-infrared reflectance near 750 nanometers, sensitive to the carotenoid-to-chlorophyll ratio during leaf senescence.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PSRI</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Plant senescence reflectance index</rdfs:label>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003543 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003543">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Proportional change in individual tree or shrub crown volume between two survey intervals, equal to final minus initial crown volume divided by initial crown volume.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>proportional crown volume change</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Crown volume relative change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
