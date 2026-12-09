@@ -62162,10 +62162,11 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003496">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
         <obo:IAO_0000115>Mass rate at which carbon in carbon dioxide produced by the combustion of fossil fuels is emitted to the atmosphere from a source, road segment, or administrative reporting unit.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>FFCO2 emission rate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>FFCO2 carbon emission rate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>fossil fuel CO2 carbon emission rate</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Represents source- or inventory-unit emission rate (e.g., Hestia road-segment or county totals in t{C}.a-1), distinct from per-area land-use carbon flux BERVO:0003287 (kg{C}.m-2.s-1).</rdfs:comment>
-        <rdfs:label>Fossil fuel carbon dioxide emission rate</rdfs:label>
+        <rdfs:comment>Expressed on an elemental-carbon mass basis (t{C}.a-1 or kg{C}.s-1, where 1 g C corresponds to 44/12 g CO2), matching the &apos;carbon dioxide carbon mass&apos; convention of BERVO:0003005 and BERVO:0003287 for source- or segment-integrated inventories such as Hestia.</rdfs:comment>
+        <rdfs:label>Fossil fuel carbon dioxide carbon mass emission rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000923"/>
         <bervo:BERVO_has_unit>kg{C}.s-1</bervo:BERVO_has_unit>
