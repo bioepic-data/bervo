@@ -62046,6 +62046,134 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0003490 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003490">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000052"/>
+        <obo:IAO_0000115>Dimensionless ratio of the carbon-14 to carbon-12 activity of a sample to that of the modern oxalic acid reference standard normalized for carbon-13 fractionation to minus 25 per mil, without correction for radioactive decay between sample collection and measurement.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>fraction modern</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>F14C</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from decay-corrected Delta carbon-14 (BERVO:0003361, in [ppth]); values of 1 correspond to modern pre-bomb standard activity.</rdfs:comment>
+        <rdfs:label>Fraction modern radiocarbon</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001425"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003491 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003491">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000052"/>
+        <obo:IAO_0000115>Radiometric age in years before present (1950 CE) calculated from fraction modern radiocarbon using the 5,568-year Libby carbon-14 half-life and carbon-13 fractionation normalization to minus 25 per mil prior to calendar calibration.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>radiocarbon age</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Conventional radiocarbon age</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001392"/>
+        <bervo:BERVO_has_unit>a</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001425"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003492 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003492">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Dimensionless fraction of total soil surface carbon dioxide efflux derived from heterotrophic microbial decomposition of litter and soil organic matter rather than root and rhizosphere respiration.</obo:IAO_0000115>
+        <rdfs:comment>Complementary to Autotrophic fraction of soil respiration (BERVO:0003493); absolute flux counterparts include Soil respiration (BERVO:0001965) and Soil heterotrophic respiration carbon mass flux (BERVO:0003476).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Heterotrophic fraction of soil respiration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003493 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003493">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Dimensionless fraction of total soil surface carbon dioxide efflux derived from live roots and associated rhizosphere organisms rather than heterotrophic decomposition of bulk soil organic matter.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>root fraction of soil respiration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Complementary to Heterotrophic fraction of soil respiration (BERVO:0003492); absolute flux counterpart is Root respiration carbon flux (BERVO:0003012).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Autotrophic fraction of soil respiration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003494 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003494">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
+        <obo:IAO_0000115>Molar flux of methane released across a water, wetland, or saturated soil surface to the atmosphere via rising gas bubbles per unit area and time.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Ebullitive methane flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001482"/>
+        <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003495 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003495">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
+        <obo:IAO_0000115>Molar flux of methane transported across a soil, sediment, or water surface to the atmosphere by molecular and turbulent diffusion excluding bubble ebullition per unit area and time.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Diffusive methane flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001483"/>
+        <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003496 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003496">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000000"/>
+        <obo:IAO_0000115>Mass rate at which carbon in carbon dioxide produced by the combustion of fossil fuels is emitted to the atmosphere from a source, road segment, or administrative reporting unit.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>FFCO2 emission rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Represents source- or inventory-unit emission rate (e.g., Hestia road-segment or county totals in t{C}.a-1), distinct from per-area land-use carbon flux BERVO:0003287 (kg{C}.m-2.s-1).</rdfs:comment>
+        <rdfs:label>Fossil fuel carbon dioxide emission rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000923"/>
+        <bervo:BERVO_has_unit>kg{C}.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>t{C}.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001495"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
