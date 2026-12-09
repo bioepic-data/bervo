@@ -62174,6 +62174,205 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0003497 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003497">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of free aqueous carbon dioxide dissolved per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/carbonDioxideDissolved"/>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Measures dissolved CO2 (conventionally CO2(aq) plus H2CO3), distinct from Dissolved inorganic carbon concentration (BERVO:0002192), which sums dissolved CO2, bicarbonate, and carbonate.</rdfs:comment>
+        <rdfs:label>Dissolved carbon dioxide concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003498 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003498">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Exponential decay rate parameter describing the decrease in colored dissolved organic matter Napierian absorption coefficient with increasing wavelength over a specified spectral interval.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>CDOM spectral slope</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Commonly fitted over 275-295 nm (S275-295) or 350-400 nm (S350-400); the ratio S275-295 / S350-400 is Spectral slope ratio (BERVO:0002204).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Colored dissolved organic matter spectral slope</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000921"/>
+        <bervo:BERVO_has_unit>nm-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000920"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003499 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003499">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Dimensionless ratio of colored dissolved organic matter ultraviolet absorbance or absorption coefficient at 250 nanometers to that at 365 nanometers, inversely related to average aromaticity and apparent molecular weight.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>absorbance ratio E2 to E3</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>E2/E3 ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>E2:E3</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Colored dissolved organic matter E2 to E3 ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000236"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000920"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003500 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003500">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Fluorescence intensity of dissolved organic matter at a specified excitation-emission pair or parallel factor component normalized by dissolved organic carbon mass concentration.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>specific dissolved organic matter fluorescence</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Carbon-normalized dissolved organic matter fluorescence</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000505"/>
+        <bervo:BERVO_has_unit>{RSU}.L.mg-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000097"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000920"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003501 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003501">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Average formal oxidation state of carbon atoms in an organic molecule or organic matter assemblage calculated from elemental stoichiometry, ranging from minus 4 for methane to plus 4 for carbon dioxide.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>NOSC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Calculated from molecular stoichiometry as 4 - (4C + H - 3N - 2O - 2S)/C for neutral formulas (LaRowe and Van Cappellen 2011); applicable to both aqueous DOM and sediment or soil organic matter extracts.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Nominal oxidation state of carbon</rdfs:label>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003502 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003502">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Dimensionless stoichiometric index estimating carbon-carbon double-bond density in an organic molecular formula under the conservative assumption that all oxygen, nitrogen, sulfur, and phosphorus heteroatoms form pi bonds.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Koch and Dittmar (2006, 2016) aromaticity index; see Modified aromaticity index (BERVO:0003503) for the formulation assuming half of oxygen is in carbonyl or carboxyl pi bonds, and Aridity index (BERVO:0003549) for the climatic P/PET index that shares the abbreviation AI.</rdfs:comment>
+        <rdfs:label>Aromaticity index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003503 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003503">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Dimensionless stoichiometric index estimating aromatic and condensed-aromatic character of an organic molecular formula under the assumption that half of the oxygen atoms participate in carbonyl or carboxyl double bonds.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>AI_mod</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>AImod</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Koch and Dittmar (2006, 2016) modified aromaticity index (AI_mod &gt;= 0.5 indicates aromatic structures and AI_mod &gt;= 0.67 indicates condensed aromatic structures).</rdfs:comment>
+        <rdfs:label>Modified aromaticity index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000488"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003504 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003504">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total number of rings plus pi bonds in an organic molecule calculated from its elemental composition.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>degree of unsaturation</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>DBE</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Double bond equivalent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003505 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003505">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Gibbs free energy change of the organic carbon oxidation half-reaction per mole of carbon, estimated from nominal oxidation state of carbon to quantify thermodynamic favorability of microbial respiration.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Reported under biochemical (pH 7) or standard (pH 0) reference states following LaRowe and Van Cappellen (2011) and Song et al. (2020).</rdfs:comment>
+        <rdfs:label>Carbon oxidation Gibbs free energy</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000288"/>
+        <bervo:BERVO_has_unit>kJ.mol-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003506 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003506">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Molar ratio of oxygen atoms to carbon atoms in an organic molecule or organic matter sample.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>O:C molar ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Organic matter oxygen to carbon molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001479"/>
+        <bervo:BERVO_has_unit>mol{O}.mol-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003507 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003507">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Molar ratio of hydrogen atoms to carbon atoms in an organic molecule or organic matter sample.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>H:C molar ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Organic matter hydrogen to carbon molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001480"/>
+        <bervo:BERVO_has_unit>mol{H}.mol-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
