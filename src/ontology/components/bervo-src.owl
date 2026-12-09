@@ -62721,15 +62721,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003526">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Operating rate of photosynthetic linear electron transport through photosystem II at measurement irradiance and temperature.</obo:IAO_0000115>
+        <obo:IAO_0000115>Operating rate of photosynthetic linear electron transport through photosystem II per unit photosynthetic surface area at measurement irradiance and temperature.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>ETR</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Represents actual electron transport rate (J or fluorometric ETR) under ambient or chamber light, distinct from light-saturated capacity Leaf maximum electron transport rate per unit area (BERVO:0002390, Jmax).</rdfs:comment>
+        <rdfs:comment>Represents actual area-normalized electron transport rate (J or fluorometric ETR) under ambient or chamber light, distinct from light-saturated capacity Leaf maximum electron transport rate per unit area (BERVO:0002390, Jmax); fluorometric ETR columns that omit m-2 from the unit label still derive from incident PPFD per unit area.</rdfs:comment>
         <rdfs:label>Photosynthetic electron transport rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
         <bervo:BERVO_has_unit>umol{electron}.m-2.s-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>umol{electron}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
