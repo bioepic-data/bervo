@@ -3311,9 +3311,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000175">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>The atmospheric carbon dioxide concentration at which photosynthetic carbon dioxide uptake equals carbon dioxide release from photorespiration and mitochondrial respiration in C4 plants. This parameter defines the lower limit for net carbon dioxide assimilation and is fundamental for modeling C4 plant responses to varying atmospheric carbon dioxide concentrations.</obo:IAO_0000115>
+        <obo:IAO_0000115>Aqueous dissolved carbon dioxide concentration in leaf cellular water at which photosynthetic carbon dioxide fixation equals combined photorespiratory and mitochondrial respiratory carbon dioxide release in C4 plants.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>COMP4</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), from the EcoSIM source</rdfs:comment>
+        <rdfs:comment>EcoSIM parameter COMP4 (umol.L-1) represents dissolved aqueous CO2 in leaf cellular water; for the gas-phase leaf trait counterpart in umol.mol-1 or Pa, see Leaf carbon dioxide compensation point (BERVO:0003528).</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
         <rdfs:label>C4 carbon dioxide compensation point</rdfs:label>
         <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
@@ -9411,10 +9412,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000542">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>The atmospheric carbon dioxide concentration at which photosynthetic carbon dioxide uptake exactly balances respiratory carbon dioxide release, resulting in zero net carbon exchange. This critical physiological threshold determines the minimum carbon dioxide concentration required for net carbon gain and varies with temperature and plant species.</obo:IAO_0000115>
+        <obo:IAO_0000115>Aqueous dissolved carbon dioxide concentration in leaf cellular water at which photosynthetic carbon dioxide uptake balances respiratory carbon dioxide release, resulting in zero net carbon exchange.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CO2CompenPoint_node</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), from the EcoSIM source</rdfs:comment>
+        <rdfs:comment>EcoSIM variable CO2CompenPoint_node (umol.L-1) represents dissolved aqueous CO2 in leaf cellular water; for the gas-phase leaf trait counterpart in umol.mol-1 or Pa, see Leaf carbon dioxide compensation point (BERVO:0003528).</rdfs:comment>
         <rdfs:label>Carbon dioxide compensation point</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
