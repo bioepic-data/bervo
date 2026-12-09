@@ -62681,10 +62681,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003524">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Dimensionless ratio of adaxial (upper surface) to abaxial (lower surface) stomatal conductance or stomatal density of a leaf.</obo:IAO_0000115>
-        <oboInOwl:hasExactSynonym>adaxial to abaxial stomatal ratio</oboInOwl:hasExactSynonym>
+        <obo:IAO_0000115>Dimensionless ratio of stomatal conductance on one side of a leaf to stomatal conductance on the opposite side, used to weight upper and lower leaf surfaces in gas-exchange boundary-layer and total-conductance calculations.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>stomatal ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Follows the LI-6400/LI-6800 gas-exchange convention (StmRat / K = g_sw,1 / g_sw,2, where 0 indicates stomata on one surface only, 1 indicates equal conductance on both surfaces, and K and 1/K are symmetric in parallel-conductance weighting); distinct from anatomical stomatal density ratios derived from Stomatal density (BERVO:0002469) and from the 0-to-1 adaxial/(adaxial + abaxial) stomatal fraction scale.</rdfs:comment>
         <rdfs:label>Leaf stomatal ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
