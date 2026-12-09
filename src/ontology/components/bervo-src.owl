@@ -62522,10 +62522,12 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003516">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Gauge pressure exerted by an overlying water column relative to ambient atmospheric pressure, as measured by a vented or barometrically compensated submerged pressure transducer.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>gauge water pressure</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>differential water pressure</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>vented water pressure</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:label>Hydrostatic water pressure</rdfs:label>
+        <rdfs:comment>Gauge pressure of an overlying water column excluding atmospheric pressure; distinct from Total water pressure (BERVO:0003517) and oceanographic Sea water pressure (BERVO:0003086), which include atmospheric pressure.</rdfs:comment>
+        <rdfs:label>Water gauge pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000433"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000808"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
@@ -62545,6 +62547,7 @@
         <oboInOwl:hasRelatedSynonym>absolute water pressure</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>unvented water pressure</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Freshwater and groundwater counterpart to Sea water pressure (BERVO:0003086), including overlying atmospheric pressure; distinct from barometrically compensated Water gauge pressure (BERVO:0003516).</rdfs:comment>
         <rdfs:label>Total water pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000433"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000807"/>
