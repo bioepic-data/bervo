@@ -62703,9 +62703,8 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003525">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Ratio of leaf net carbon dioxide assimilation rate to leaf stomatal conductance to water vapor.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>WUEi</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>iWUE</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Defined as A / g_sw, distinct from transpiration-based Photosynthetic water use efficiency (BERVO:0002482, A / E).</rdfs:comment>
+        <rdfs:comment>Defined as A / g_sw (confirmed in ESS-DIVE Leaf-Level Gas Exchange standard data dictionary leaf_gasex_defined_variables_dd.csv in doi:10.15485/2332922, where column WUEi in umol.mol-1 is explicitly net CO2 exchange divided by stomatal conductance to water vapor); WUEi is omitted from synonyms because in broader literature it often abbreviates instantaneous water use efficiency (BERVO:0002482, A / E).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Intrinsic water use efficiency</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
