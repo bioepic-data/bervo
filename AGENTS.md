@@ -205,7 +205,7 @@ written in a lab notebook with no context about how it was obtained.
   the dataset's own metadata (e.g., ODM2 `MethodTypeCV` or ESS-DIVE method fields), not in
   the BERVO term or as a default `Observed` or modelled qualifier (no `Modelled` term
   exists in `bervo-src.csv`).
-- **BERVO models methods as concepts, not on variables.** `Method` (`BERVO:8000303`, 22
+- **BERVO models methods as concepts, not on variables.** `Method` (`BERVO:8000303`, 40
   descendants such as `X-ray diffraction` `BERVO:8000911` and `Grab sampling`
   `BERVO:8000970`) provides method concepts for datasets to reference in metadata;
   variables are never restricted by them.
