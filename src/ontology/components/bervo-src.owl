@@ -63187,6 +63187,63 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0003551 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003551">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000054"/>
+        <obo:IAO_0000115>Estimated fraction of expected single-copy marker genes or target genomic content present in a sequenced genome or metagenome-assembled genome.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="https://w3id.org/mixs/0000069"/>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Dimensionless ratio (UCUM unit 1), conventionally reported on a 0-100 percent scale (e.g., CheckM completeness); quantitative variable counterpart to COMO concept Genome completeness (BERVO:8000484).</rdfs:comment>
+        <rdfs:label>Genome assembly completeness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000484"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000409"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000409"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003552 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003552">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000054"/>
+        <obo:IAO_0000115>Estimated fraction of redundant or non-target genetic material present in a sequenced genome or metagenome-assembled genome.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="https://w3id.org/mixs/0000072"/>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Dimensionless ratio (UCUM unit 1), conventionally reported on a 0-100 percent scale (e.g., CheckM contamination); quantitative variable counterpart to COMO concept Genome contamination (BERVO:8000485).</rdfs:comment>
+        <rdfs:label>Genome assembly contamination</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000485"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000409"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000409"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003553 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003553">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000054"/>
+        <obo:IAO_0000115>Length of the shortest contig at or above which 50 percent of the total assembled nucleotide length of a genome or metagenome-assembled genome is contained in contigs of that length or longer.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>contig N50</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Quantitative variable counterpart to COMO concept Genome N50 (BERVO:8000486).</rdfs:comment>
+        <rdfs:label>Genome assembly N50</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000408"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000486"/>
+        <bervo:BERVO_has_unit>{bp}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000409"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000405"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
