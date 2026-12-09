@@ -62,7 +62,7 @@ Across the 39 variable-supplying datasets, the majority of scientific observable
 
 ## New supporting concepts and grouping classes added
 
-Twenty-nine supporting concepts (`BERVO:8001478`–`BERVO:8001506`) and one grouping class (`BERVO:9000053`) were added across isotopes, stoichiometric ratios, physical properties, processes, plant parts, genomic entities, soil/wetland/fluvial features, anthropogenic sources, ten analytical/sensing methods, and matrix-neutral molecular composition variables:
+Thirty supporting concepts (`BERVO:8001478`–`BERVO:8001507`) and two grouping classes (`BERVO:9000053`–`BERVO:9000054`) were added across isotopes, stoichiometric ratios, physical and chemical properties, processes, plant parts, genomic entities, soil/wetland/fluvial features, anthropogenic sources, ten analytical/sensing methods, and grouping classes for molecular composition and genomic variables:
 
 | BERVO term | ID | Parent | Cross-reference |
 | --- | --- | --- | --- |
@@ -95,7 +95,9 @@ Twenty-nine supporting concepts (`BERVO:8001478`–`BERVO:8001506`) and one grou
 | Electromagnetic induction | `BERVO:8001504` | Method |  |
 | Light detection and ranging | `BERVO:8001505` | Method |  |
 | Shotgun metagenomic sequencing | `BERVO:8001506` | Method |  |
+| Oxidation state | `BERVO:8001507` | Concept |  |
 | Molecular composition variable | `BERVO:9000053` | Variable |  |
+| Genomic variable | `BERVO:9000054` | Variable |  |
 
 ## New variables added
 
@@ -151,7 +153,7 @@ Sixty-one variable terms (`BERVO:0003490`–`BERVO:0003550`) were added across f
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `tleaf`, `ctleaf` (`#25`, `#37`) | Leaf temperature (`BERVO:0003521`) | Plant trait variable | `Cel\|K` |
+| `tleaf`, `ctleaf` (`#25`, `#37`) | Leaf temperature (`BERVO:0003521`) | Plant variable | `Cel\|K` |
 | `vpdleaf`, `vpdl` (`#25`, `#37`) | Leaf-to-air vapor pressure deficit (`BERVO:0003522`) | Plant trait variable | `kPa` |
 | `gbw`, `blcond` (`#25`, `#37`) | Leaf boundary layer conductance (`BERVO:0003523`) | Plant trait variable | `mmol{H2O}.m-2.s-1\|mol{H2O}.m-2.s-1` |
 | `stmrat`, `k` (`#25`, `#37`) | Leaf stomatal ratio (`BERVO:0003524`) | Plant trait variable | `1` |
@@ -179,8 +181,8 @@ Sixty-one variable terms (`BERVO:0003490`–`BERVO:0003550`) were added across f
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `genome size` (`#16`, `#28`) | Genome size (`BERVO:0003544`) | Ecology variable | `{bp}\|pg` |
-| `gc` (`#16`, `#28`) | Genome GC content (`BERVO:0003545`) | Ecology variable | `1` |
+| `genome size` (`#16`, `#28`) | Genome size (`BERVO:0003544`) | Genomic variable | `{bp}\|pg` |
+| `gc` (`#16`, `#28`) | Genome GC content (`BERVO:0003545`) | Genomic variable | `1` |
 | `mean bnti`, `median bnti`, `sd`/`min`/`max`/`skew`/`kurt bnti` (`#30`) | Beta nearest taxon index (`BERVO:0003546`) | Ecology variable | `1` |
 | `betadisp` (`#30`) | Beta dispersion (`BERVO:0003547`) | Ecology variable | `1` |
 | `surrounding burn severity *` (`#10`) | Burn severity class (`BERVO:0003548`) | Fire variable | `NA` |
@@ -190,8 +192,8 @@ Sixty-one variable terms (`BERVO:0003490`–`BERVO:0003550`) were added across f
 ## Points to note
 
 - **Reusing `Bulk electrical conductivity` (`BERVO:0002036`) for EMI apparent conductivity.** Electromagnetic induction datasets (`#29`, `#32`) report apparent electrical conductivity (`ECa` in `mS/m`); because `BERVO:0002036` already defines bulk porous-medium electrical conductivity and carries `apparent electrical conductivity` and `ECa` as synonyms, EMI `ECa` maps directly to `BERVO:0002036` (with `Electromagnetic induction` `BERVO:8001504` as the method concept), while inverted electrical resistivity (`Ohm.m`) and electromagnetic in-phase ratio (`[ppth]`) are added as `Subsurface electrical resistivity` (`BERVO:0003513`) and `Subsurface electromagnetic in-phase ratio` (`BERVO:0003514`).
-- **Matrix-neutral `Molecular composition variable` (`BERVO:9000053`) for organic-formula indices.** FT-ICR-MS datasets in ESS-DIVE apply identical CoreMS / EMSL molecular-formula stoichiometry and thermodynamic metrics (`NOSC`, `AI`, `AI_mod`, `DBE`, $\Delta G_{\text{Cox}}$, `O:C`, `H:C`) to surface/groundwater DOM (`#10`) and water-extracted river sediments (`#30`). Because these quantities are properties of organic molecular formulas across matrices rather than strictly water-quality or soil variables, `Molecular composition variable` (`BERVO:9000053`, under `Variable`) groups `BERVO:0003501`–`BERVO:0003507`. `Aromaticity index` (`BERVO:0003502`) and climatic `Aridity index` (`BERVO:0003549`) carry explicit cross-disambiguation comments because both abbreviate `AI` in ESS-DIVE headers.
-- **Verified `Intrinsic water use efficiency` (`BERVO:0003525`) and aqueous vs. gas-phase $\text{CO}_2$ compensation points.** In dataset `#25` (`doi:10.15485/2332922`), `leaf_gasex_defined_variables_dd.csv` (following the ESS-DIVE Leaf-Level Gas Exchange standard) explicitly defines `WUEi` (`µmol mol-1`) as $A/g_{sw}$ (net $\text{CO}_2$ exchange divided by stomatal conductance to water vapor), justifying `BERVO:0003525`; `WUEi` is omitted from its synonyms because broader literature often uses `WUEi` for instantaneous WUE (`BERVO:0002482`, $A/E$). In addition, EcoSIM's `BERVO:0000175` (`COMP4`) and `BERVO:0000542` (`CO2CompenPoint_node`, both `umol.L-1`) were clarified to state dissolved aqueous $\text{CO}_2$ in leaf cellular water, distinguishing them from gas-phase `Leaf carbon dioxide compensation point` (`BERVO:0003528`, `umol.mol-1|Pa`), and pre-existing `C4 photosynthesis` (`BERVO:8000169`) was re-parented under `Photosynthesis` (`BERVO:8001484`).
+- **Dedicated `Molecular composition variable` (`BERVO:9000053`) and `Genomic variable` (`BERVO:9000054`) groupings.** FT-ICR-MS datasets in ESS-DIVE apply identical CoreMS / EMSL molecular-formula stoichiometry and thermodynamic metrics (`NOSC`, `AI`, `AI_mod`, `DBE`, $\Delta G_{\text{Cox}}$, `O:C`, `H:C`) to surface/groundwater DOM (`#10`) and water-extracted river sediments (`#30`), so `Molecular composition variable` (`BERVO:9000053`, under `Variable`) groups `BERVO:0003501`–`BERVO:0003507` independent of environmental matrix, with `Oxidation state` (`BERVO:8001507`) serving as the attribute on `Nominal oxidation state of carbon` (`BERVO:0003501`). Similarly, `Genomic variable` (`BERVO:9000054`, under `Variable`) groups sequence-level genome properties (`Genome size` `BERVO:0003544` and `Genome GC content` `BERVO:0003545`) across MAGs (`#16`, `#28`) and eukaryotic nuclear genomes. `Aromaticity index` (`BERVO:0003502`) and climatic `Aridity index` (`BERVO:0003549`) carry explicit cross-disambiguation comments because both abbreviate `AI`.
+- **Leaf gas-exchange conventions (`BERVO:0003521`, `0003524`, `0003525`, `0003528`, `0003529`).** `Leaf temperature` (`BERVO:0003521`) is placed under `Plant variable` as a state variable parallel to `Bole temperature` (`BERVO:0002321`). `Leaf stomatal ratio` (`BERVO:0003524`) is scoped specifically to the LI-6400/LI-6800 stomatal conductance ratio ($K = g_{sw,1}/g_{sw,2}$) and contrasted with anatomical density ratios (`BERVO:0002469`). In dataset `#25` (`doi:10.15485/2332922`), `leaf_gasex_defined_variables_dd.csv` explicitly defines `WUEi` (`µmol mol-1`) as $A/g_{sw}$, justifying `Intrinsic water use efficiency` (`BERVO:0003525`, synonym `iWUE`). EcoSIM's `BERVO:0000175` (`COMP4`) and `BERVO:0000542` (`CO2CompenPoint_node`, both `umol.L-1`) were clarified to state dissolved aqueous $\text{CO}_2$ in leaf cellular water, distinguishing them from gas-phase `Leaf carbon dioxide compensation point` (`BERVO:0003528`, `umol.mol-1|Pa`), and pre-existing `C4 photosynthesis` (`BERVO:8000169`) was re-parented under `Photosynthesis` (`BERVO:8001484`).
 - **Bulk `Soil matric potential`, dimensionless `Soil water pF`, and `Water gauge pressure`.** Retention-curve datasets (`#14`) pair volumetric water content with matric suction expressed on the logarithmic `pF` scale ($\log_{10}|h_{\text{cm H}_2\text{O}}|$). `Soil matric potential` (`BERVO:0003510`, `kPa|MPa`, `part_ofs = Soil water potential`) provides the bulk-soil counterpart to micropore-scoped `BERVO:0001750` and opposite-signed `Soil capillary pressure` (`BERVO:0001872`), while `Soil water pF` (`BERVO:0003511`, `has_units = 1`) captures the dimensionless logarithmic transform. Vented transducer `diff press` (`#31`) is named `Water gauge pressure` (`BERVO:0003516`) alongside `Total water pressure` (`BERVO:0003517`) so "hydrostatic" does not conflict with oceanographic `Sea water pressure` (`BERVO:0003086`).
 - **Disambiguating `Burn severity class` and `Genome GC content`.** Because `Fire severity` (`BERVO:8000945`) already carries `burn severity` as a concept synonym and `Clayey gravel` (`BERVO:8001047`) carries USCS symbol `GC`, the new categorical fire variable is named `Burn severity class` (`BERVO:0003548`, with `contexts = Fire` matching the `Fire variable` family convention) and `Genome GC content` (`BERVO:0003545`) uses `DNA GC content` rather than bare `GC`.
 - **Unmapped survey columns:** LI-6800/LI-6400XT cuvette hardware, IRGA cell-matching, and valve/board diagnostics (`#25`, `#37`), closed-chamber headspace time series and flux-fit $R^2$/RMSE/SE diagnostics (`#14`, `#23`, `#26`, `#27`, `#30`), UAS/GNSS/IMU PPK flight and camera telemetry (`#6`, `#32`, `#35`), CS655 raw period/voltage-ratio probe diagnostics (`#27`), FT-ICR-MS per-sample peak matrices, DI water blanks, and mass-calibration error columns (`#10`, `#30`), ESS-DIVE DD/FLMD/methods schema headers, database accessions (`#16`, `#28`), taxonomic strings, and sample/plot identifiers were left unmapped as instrument diagnostics or package metadata.
