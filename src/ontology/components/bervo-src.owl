@@ -62585,10 +62585,12 @@
     <!-- https://w3id.org/bervo/BERVO_0003519 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003519">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Categorical classification of landscape permafrost continuity based on the areal proportion underlain by permafrost, such as continuous, discontinuous, sporadic, or isolated patches.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>IPA permafrost class</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>permafrost zonation class</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Categorical binned counterpart to numeric Permafrost area fraction (BERVO:0003042) and binary Near-surface permafrost presence (BERVO:0002191).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Permafrost extent class</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
