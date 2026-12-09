@@ -62125,6 +62125,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
         <obo:IAO_0000115>Molar flux of methane released across a water, wetland, or saturated soil surface to the atmosphere via rising gas bubbles per unit area and time.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Pathway-specific child of Methane flux (BERVO:0002205) complementary to Diffusive methane flux (BERVO:0003495); distinct from EcoSIM chemical-agnostic Vertically integrated ebullition flux (BERVO:0000946, g.h-1/{grid}).</rdfs:comment>
         <rdfs:label>Ebullitive methane flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001482"/>
@@ -62143,6 +62144,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
         <obo:IAO_0000115>Molar flux of methane transported across a soil, sediment, or water surface to the atmosphere by molecular and turbulent diffusion excluding bubble ebullition per unit area and time.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Pathway-specific child of Methane flux (BERVO:0002205) complementary to Ebullitive methane flux (BERVO:0003494).</rdfs:comment>
         <rdfs:label>Diffusive methane flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001483"/>
@@ -62183,7 +62185,7 @@
         <obo:IAO_0000115>Amount of free aqueous carbon dioxide dissolved per unit volume of water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/carbonDioxideDissolved"/>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Measures dissolved CO2 (conventionally CO2(aq) plus H2CO3), distinct from Dissolved inorganic carbon concentration (BERVO:0002192), which sums dissolved CO2, bicarbonate, and carbonate.</rdfs:comment>
+        <rdfs:comment>Measures dissolved CO2 concentration per unit water volume (conventionally CO2(aq) plus H2CO3), distinct from Dissolved inorganic carbon concentration (BERVO:0002192, which sums dissolved CO2, bicarbonate, and carbonate) and Dissolved carbon dioxide equilibrium mole fraction (BERVO:0002316, AmeriFlux PCO2 in umol.mol-1).</rdfs:comment>
         <rdfs:label>Dissolved carbon dioxide concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>umol.L-1</bervo:BERVO_has_unit>
@@ -62415,7 +62417,7 @@
             </Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>Capillary and adsorptive component of soil water potential arising from interactions between water and the solid soil matrix, negative in unsaturated soil.</obo:IAO_0000115>
-        <rdfs:comment>Bulk-soil matric component of Soil water potential (BERVO:0002277), complementing micropore-scoped Soil micropore matric water potential (BERVO:0001750); for logarithmic suction head in pF units, see Soil water pF (BERVO:0003511).</rdfs:comment>
+        <rdfs:comment>Bulk-soil matric component of Soil water potential (BERVO:0002277), complementing micropore-scoped Soil micropore matric water potential (BERVO:0001750) and opposite-signed Soil capillary pressure (BERVO:0001872, Pa); for logarithmic suction head in pF units, see Soil water pF (BERVO:0003511).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Carbon through Antigravity (Dec 09 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Soil matric potential</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000805"/>
