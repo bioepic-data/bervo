@@ -162,7 +162,34 @@ presence, fruiting frequency and season, and vegetative regeneration (mapping mo
 morphological growth form to `Plant growth form`), with `Nectar`, `Petal`, `Corolla`,
 `Calyx`, `Stamen`, `Floral style`, `Stigma`, `Peduncle`, `Rachilla`, `Inflorescence
 rachis`, `Bract`, `Spore`, `Gametophyte`, `Seta`, `Sporophyte capsule` and `Protonema`
-concepts. The trace element and contaminant contents
+concepts. The twenty-seventh closed the twig, branch, shoot and bud group and all
+non-trace-element traits in the stem, wood and bark group: general plant-tissue and
+plant-organ terms for respiration per unit surface area and volume, organic nitrogen
+content, silica content, growth respiration coefficient, within-tissue cell wall area
+fraction, organ-to-leaf nitrogen ratio, surface emergences and spine density; shoot
+branching architecture, density, number, distance, cyclicity, erectness, apical
+dominance, necromass, digestibility and fibre contents; bud bank height distribution,
+seasonality and belowground type, bud source, physical defense and leaf bud frost
+hardiness; branch annual growth, hydraulic conductance, age and foliage start length;
+twig foliage dry mass, leaf area, terminal volume growth, xylem hydraulic conductivity
+loss fraction and wood/twig cross-sectional area fractions (vessel cross-sectional
+area, vessel wall, fibre wall, fibre lumen, tracheid, narrow conduit and mucilage canal
+fractions); IAWA wood anatomy traits (growth ring distinctness, vessel arrangement,
+grouping, outline, perforation plates, pits, helical thickenings, tyloses, vestures,
+porosity, contact perimeter fractions, tracheids, fibres, rays, axial parenchyma, storied
+structure, secretory elements, canals, cambial variants, crystals, silica bodies, resin,
+heartwood color, odor, fluorescence and diagnostic tests); bark crystals, persistence,
+sclereids, secondary compounds, sieve tubes, anatomical structure and surface texture;
+stem color, cross-sectional shape, latex, self-supporting habit, surface patterning,
+pith, presence, VOC content, construction type, solitary and armed states, branching
+below breast height, internode area per leaf area and sapwood form factor; tillering
+type, stolon branch and internode counts, and spine type, form and count per node, while
+mapping branch respiration per unit nitrogen, leaf bud burst phenology, wood density,
+sapwood parenchyma fraction, internode cross-sectional area, specific internode mass,
+stolon branch length, resprout diameter and spine width onto existing general terms (and
+classifying stem image as a species attribute), with `Bud bank`, `Wood growth ring`,
+`Perforation plate`, `Tylosis`, `Sclereid`, `Sieve tube`, `Plant latex`, `Plant resin`,
+`Plant mucilage` and `Plant mineral crystal` concepts. The trace element and contaminant contents
 wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
