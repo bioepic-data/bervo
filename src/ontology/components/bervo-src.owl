@@ -63515,7 +63515,7 @@
         <obo:IAO_0000115>Number of lateral branches per unit vertical height along the main shoot axis.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Branch number per height along the shoot axis</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 862.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 862. Normalized per unit vertical height along the shoot axis; distinct from Shoot branching density (BERVO:0003569), which is normalized per unit shoot length.</rdfs:comment>
         <rdfs:label>Branch number per unit shoot height</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
         <bervo:BERVO_has_unit>cm-1</bervo:BERVO_has_unit>
@@ -63550,7 +63550,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Number of lateral branches or branching points per unit length of a shoot.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1114.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1114. Normalized per unit shoot length; distinct from Branch number per unit shoot height (BERVO:0003567) and reciprocal of Shoot branching distance (BERVO:0003579).</rdfs:comment>
         <rdfs:label>Shoot branching density</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000233"/>
         <bervo:BERVO_has_unit>cm-1</bervo:BERVO_has_unit>
@@ -63727,7 +63727,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Distance along a shoot axis between consecutive lateral branching points.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3403.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3403. Reciprocal of Shoot branching density (BERVO:0003569).</rdfs:comment>
         <rdfs:label>Shoot branching distance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000520"/>
         <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
@@ -63784,7 +63784,7 @@
         <obo:IAO_0000115>Binary indicator of whether a plant shoot lacks an elongated visible aboveground stem, bearing leaves in a basal rosette.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Shoot acaulescent (without visible stem)</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3594.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3594. Logical complement of Stem presence (BERVO:0003677) for plants lacking a visible elongated aboveground stem.</rdfs:comment>
         <rdfs:label>Shoot acaulescent habit</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000357"/>
@@ -64308,7 +64308,7 @@
         <obo:IAO_0000115>Categorical IAWA descriptor of the types and wall features of imperforate tracheary elements (tracheids and fibres) in secondary xylem.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood tracheids and fibres</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 285.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 285. Broad IAWA descriptor; see narrower sibling terms Wood fibre type (BERVO:0003613), Wood ground-tissue imperforate tracheary element type (BERVO:0003688), Wood libriform fibre presence (BERVO:0003693), and Wood fibre-tracheid presence (BERVO:0003694).</rdfs:comment>
         <rdfs:label>Wood tracheid and fibre characteristics</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -64326,7 +64326,7 @@
         <obo:IAO_0000115>Categorical IAWA classification of xylem fibre cell types and pit morphology, such as libriform fibres and fibre-tracheids.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood fibre types</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 286.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 286. Related to Wood tracheid and fibre characteristics (BERVO:0003612), Wood ground-tissue imperforate tracheary element type (BERVO:0003688), Wood libriform fibre presence (BERVO:0003693), and Wood fibre-tracheid presence (BERVO:0003694).</rdfs:comment>
         <rdfs:label>Wood fibre type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -64498,7 +64498,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Categorical IAWA descriptor of whether rays, axial parenchyma, vessel elements, or fibres are arranged in horizontal tiers (stories) in tangential section.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 299.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 299. Distinct from Wood storied tissue type (BERVO:0003670), which specifies which particular tissue elements are storied.</rdfs:comment>
         <rdfs:label>Wood storied structure</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -64533,7 +64533,7 @@
         <obo:IAO_0000115>Categorical IAWA descriptor of the presence and orientation (axial or radial, normal or traumatic) of intercellular canals in wood.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood intercellular canals</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 301.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 301. Distinct from Wood intercellular canal type (BERVO:0003660), which classifies the exudate or anatomical canal type (resin, gum, mucilage) rather than axial/radial/traumatic occurrence.</rdfs:comment>
         <rdfs:label>Wood intercellular canal occurrence</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -65141,7 +65141,7 @@
         <obo:IAO_0000115>Categorical classification of the anatomical type of intercellular canals in wood, such as resin canals, gum ducts, or mucilage canals.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood canals types</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1212.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1212. Distinct from Wood intercellular canal occurrence (BERVO:0003625), which records presence and axial/radial/traumatic orientation.</rdfs:comment>
         <rdfs:label>Wood intercellular canal type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -65316,7 +65316,7 @@
         <obo:IAO_0000115>Categorical classification of which wood tissue elements (rays, axial parenchyma, fibres, or vessel elements) are storied in tangential section.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood storied tissue types</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 1235.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 1235. Distinct from Wood storied structure (BERVO:0003623), which records overall presence/pattern of storied structure.</rdfs:comment>
         <rdfs:label>Wood storied tissue type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -65443,7 +65443,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Binary indicator of whether an individual plant possesses a stem.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 2819.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 2819. Logical complement of Shoot acaulescent habit (BERVO:0003582) for rosette/acaulescent species.</rdfs:comment>
         <rdfs:label>Stem presence</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
@@ -65636,7 +65636,7 @@
         <obo:IAO_0000115>Categorical classification of the dominant imperforate tracheary element type forming the ground tissue of wood, such as tracheids, fibre-tracheids, or libriform fibres.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood background imperforate tracheary element type</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3875.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3875. Names the dominant background tracheary element type; related to Wood fibre type (BERVO:0003613), Wood libriform fibre presence (BERVO:0003693), and Wood fibre-tracheid presence (BERVO:0003694).</rdfs:comment>
         <rdfs:label>Wood ground-tissue imperforate tracheary element type</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -65727,7 +65727,7 @@
         <obo:IAO_0000115>Binary indicator of whether libriform fibres (fibres with simple to minutely bordered pits) occur in stem sapwood.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stem sapwood cross-section: libriform fibres present</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3992.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3992. Binary presence counterpart within the wood fibre family; see Wood fibre type (BERVO:0003613) and Wood fibre-tracheid presence (BERVO:0003694).</rdfs:comment>
         <rdfs:label>Wood libriform fibre presence</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
@@ -65745,7 +65745,7 @@
         <obo:IAO_0000115>Binary indicator of whether fibre-tracheids (fibres with distinctly bordered pits) occur in stem sapwood.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Stem sapwood cross-section: fibre-tracheids present</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 3993.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 3993. Binary presence counterpart within the wood fibre family; see Wood fibre type (BERVO:0003613) and Wood libriform fibre presence (BERVO:0003693).</rdfs:comment>
         <rdfs:label>Wood fibre-tracheid presence</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000358"/>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
