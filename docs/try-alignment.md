@@ -189,7 +189,7 @@ sapwood parenchyma fraction, internode cross-sectional area, specific internode 
 stolon branch length, resprout diameter and spine width onto existing general terms (and
 classifying stem image as a species attribute), with `Bud bank`, `Wood growth ring`,
 `Perforation plate`, `Tylosis`, `Sclereid`, `Sieve tube`, `Plant latex`, `Plant resin`,
-`Plant mucilage` and `Mineral crystal` concepts. The trace element and contaminant contents
+`Plant mucilage` and `Plant mineral crystal` concepts. The trace element and contaminant contents
 wait on the decisions in
 [issue #230](https://github.com/bioepic-data/bervo/issues/230). Still to come are the
 value lists of the categorical traits (woodiness, growth form, leaf type, leaf phenology)
