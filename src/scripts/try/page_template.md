@@ -168,11 +168,11 @@ plant-organ terms for respiration per unit surface area and volume, organic nitr
 content, silica content, growth respiration coefficient, within-tissue cell wall area
 fraction, organ-to-leaf nitrogen ratio, surface emergences and spine density; shoot
 branching architecture, density, number, distance, cyclicity, erectness, apical
-dominance, necromass, digestibility and fiber contents; bud bank height distribution,
+dominance, necromass, digestibility and fibre contents; bud bank height distribution,
 seasonality and belowground type, bud source, physical defense and leaf bud frost
 hardiness; branch annual growth, hydraulic conductance, age and foliage start length;
-twig foliage dry mass, leaf area, terminal volume growth, percentage loss of xylem
-hydraulic conductivity and wood/twig cross-sectional area fractions (vessel cross-sectional
+twig foliage dry mass, leaf area, terminal volume growth, xylem hydraulic conductivity
+loss fraction and wood/twig cross-sectional area fractions (vessel cross-sectional
 area, vessel wall, fibre wall, fibre lumen, tracheid, narrow conduit and mucilage canal
 fractions); IAWA wood anatomy traits (growth ring distinctness, vessel arrangement,
 grouping, outline, perforation plates, pits, helical thickenings, tyloses, vestures,

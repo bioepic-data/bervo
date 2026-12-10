@@ -168,11 +168,11 @@ plant-organ terms for respiration per unit surface area and volume, organic nitr
 content, silica content, growth respiration coefficient, within-tissue cell wall area
 fraction, organ-to-leaf nitrogen ratio, surface emergences and spine density; shoot
 branching architecture, density, number, distance, cyclicity, erectness, apical
-dominance, necromass, digestibility and fiber contents; bud bank height distribution,
+dominance, necromass, digestibility and fibre contents; bud bank height distribution,
 seasonality and belowground type, bud source, physical defense and leaf bud frost
 hardiness; branch annual growth, hydraulic conductance, age and foliage start length;
-twig foliage dry mass, leaf area, terminal volume growth, percentage loss of xylem
-hydraulic conductivity and wood/twig cross-sectional area fractions (vessel cross-sectional
+twig foliage dry mass, leaf area, terminal volume growth, xylem hydraulic conductivity
+loss fraction and wood/twig cross-sectional area fractions (vessel cross-sectional
 area, vessel wall, fibre wall, fibre lumen, tracheid, narrow conduit and mucilage canal
 fractions); IAWA wood anatomy traits (growth ring distinctness, vessel arrangement,
 grouping, outline, perforation plates, pits, helical thickenings, tyloses, vestures,
@@ -691,7 +691,7 @@ species attributes.
 | 3007 | Photosynthesis CO2 concentration at chloroplast | `BERVO:0002739` Chloroplast carbon dioxide concentration |  |
 | 3008 | Flower hairy | `BERVO:0002896` Flower pubescence |  |
 | 3009 | Stem volatile carbon (VOC) content per dry mass | `BERVO:0003678` Stem volatile organic compound content per unit dry mass |  |
-| 3017 | Twig loss of xylem hydraulic conductivity | `BERVO:0003574` Twig percentage loss of xylem hydraulic conductivity |  |
+| 3017 | Twig loss of xylem hydraulic conductivity | `BERVO:0003574` Twig xylem hydraulic conductivity loss fraction |  |
 | 3018 | Wood cross-sectional fraction of Vessel (conduit) area | `BERVO:0002523` Wood vessel area fraction |  |
 | 3019 | Wood cross-sectional fraction of fibre area | `BERVO:0002524` Wood fibre area fraction |  |
 | 3020 | Wood cross-sectional fraction of wod ray area | `BERVO:0002525` Wood ray parenchyma area fraction |  |
@@ -1115,7 +1115,7 @@ species attributes.
 | `BERVO:0003558` Plant organ spine density | 3626 Stem spines density; 3627 Branch spines density |
 | `BERVO:0003559` Plant tissue silica content | 308 Wood silica content per wood dry mass |
 | `BERVO:0003560` Plant tissue cell wall area fraction | 372 Stem fraction of cell wall in xylem; 373 Stem fraction of cell wall in pith; 374 Stem fraction of cell wall in collenchym |
-| `BERVO:0003561` Organ to leaf nitrogen content ratio | 443 Branch nitrogen (N) content per branch dry mass per leaf nitrogen (N) content per leaf dry mass (bra; 799 Stem nitrogen (N) content per stem dry mass vs leaf nitrogen (N) content per leaf dry mass |
+| `BERVO:0003561` Plant organ to leaf nitrogen content ratio | 443 Branch nitrogen (N) content per branch dry mass per leaf nitrogen (N) content per leaf dry mass (bra; 799 Stem nitrogen (N) content per stem dry mass vs leaf nitrogen (N) content per leaf dry mass |
 | `BERVO:0003562` Plant tissue growth respiration coefficient | 527 Stem respiration growth coefficient |
 | `BERVO:0003591` Wood vessel cross-sectional area | 3664 Twig vessel area |
 | `BERVO:0003592` Wood vessel wall area fraction | 3668 Twig vessel wall fraction |
