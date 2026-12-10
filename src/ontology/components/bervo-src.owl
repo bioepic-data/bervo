@@ -65978,7 +65978,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003706">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Mass of liquid water per unit horizontal area per unit time refreezing within surface snow and ice.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mass of liquid water per unit horizontal area per unit time refreezing within surface snow or firn.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAH2114"/>
         <oboInOwl:hasRelatedSynonym>surface_snow_and_ice_refreezing_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: surface_snow_and_ice_refreezing_flux.</rdfs:comment>
@@ -66157,7 +66157,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003715">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
-        <obo:IAO_0000115>Broadband shortwave hemispherical reflectance of a land surface under optically thick, deep snow cover.</obo:IAO_0000115>
+        <obo:IAO_0000115>Broadband shortwave hemispherical reflectance that a land surface would have under optically thick, deep snow cover.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0289"/>
         <oboInOwl:hasRelatedSynonym>surface_albedo_assuming_deep_snow</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: surface_albedo_assuming_deep_snow. Counterpart to Snow-free surface albedo (BERVO:0003716) and Surface albedo (BERVO:0001507).</rdfs:comment>
@@ -66235,10 +66235,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003719">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Vertically integrated mass of falling and suspended snow per unit horizontal area through the entire atmospheric column.</obo:IAO_0000115>
+        <obo:IAO_0000115>Vertically integrated mass of precipitating snow per unit horizontal area through the entire atmospheric column, excluding cloud snow content.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/434N7IWH"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_snow</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: atmosphere_mass_content_of_snow.</rdfs:comment>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_snow. Distinct from Atmosphere cloud ice mass content (BERVO:0003176), which covers suspended cloud ice rather than precipitating snow.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Atmosphere snow mass content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -66254,10 +66254,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003720">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Ratio of the mass of suspended or falling snow to the total mass of moist air in an atmospheric volume.</obo:IAO_0000115>
+        <obo:IAO_0000115>Ratio of the mass of precipitating snow to the total mass of moist air in an atmospheric volume, excluding cloud snow content.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0543"/>
         <oboInOwl:hasRelatedSynonym>mass_fraction_of_snow_in_air</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: mass_fraction_of_snow_in_air.</rdfs:comment>
+        <rdfs:comment>CF standard name: mass_fraction_of_snow_in_air. Distinct from cloud ice mass fraction; excludes suspended cloud snow.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Snow mass fraction in air</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -66532,7 +66532,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003734">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Horizontal area within a grid cell or region occupied by grounded ice sheet resting directly on bedrock rather than floating on sea water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Horizontal area within a grid cell or region occupied by grounded ice sheet resting directly on bedrock, excluding ice caps, glaciers, and floating ice shelves.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/EVJALI3V"/>
         <oboInOwl:hasRelatedSynonym>grounded_ice_sheet_area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: grounded_ice_sheet_area.</rdfs:comment>
@@ -66958,10 +66958,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003756">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Temperature at the upper surface boundary of a modeled continental ice sheet.</obo:IAO_0000115>
+        <obo:IAO_0000115>Temperature at the upper boundary of a modeled ice sheet, representing the interface between the ice sheet and the overlying medium (snow or atmosphere).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DNS5N2NN"/>
         <oboInOwl:hasRelatedSynonym>temperature_at_top_of_ice_sheet_model</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: temperature_at_top_of_ice_sheet_model.</rdfs:comment>
+        <rdfs:comment>CF standard name: temperature_at_top_of_ice_sheet_model. CF recommends reporting units_metadata (on-scale vs. difference) alongside temperature values.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Ice sheet top temperature</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
@@ -66979,7 +66979,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003757">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Upward heat flux per unit area across the ice-bedrock interface at the base of a grounded ice sheet, excluding ocean heat flux beneath floating ice shelves.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upward heat flux per unit area across the ice-bedrock interface at the base of a grounded ice sheet, excluding ice caps, glaciers, and ocean heat flux beneath floating ice shelves.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/19BWDULH"/>
         <oboInOwl:hasRelatedSynonym>upward_heat_flux_at_base_of_grounded_ice_sheet</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: upward_heat_flux_at_base_of_grounded_ice_sheet.</rdfs:comment>
@@ -67075,7 +67075,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003762">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Direct-beam solar shortwave radiative flux measured on a plane perpendicular to the solar beam at the surface (direct normal irradiance, DNI).</obo:IAO_0000115>
+        <obo:IAO_0000115>Direct-beam solar shortwave radiative flux on a plane perpendicular to the direction of the sun at the surface (direct normal irradiance, DNI).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DVE22M5G"/>
         <oboInOwl:hasRelatedSynonym>surface_direct_along_beam_shortwave_flux_in_air</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: surface_direct_along_beam_shortwave_flux_in_air. Normal-incidence counterpart to Direct shortwave radiation (BERVO:0001402, on a horizontal plane).</rdfs:comment>
@@ -67410,7 +67410,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003779">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
-        <obo:IAO_0000115>Total elapsed time during which local floodwater depth exceeds a specified threshold depth.</obo:IAO_0000115>
+        <obo:IAO_0000115>Elapsed time from when floodwater depth first rises above a specified threshold until it last falls below that threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/INNVXAOH"/>
         <oboInOwl:hasRelatedSynonym>flood_water_duration_above_threshold</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: flood_water_duration_above_threshold.</rdfs:comment>
