@@ -12641,17 +12641,23 @@
     <!-- https://w3id.org/bervo/BERVO_0000714 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000714">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>The characteristic height representing canopy surface irregularities that affect atmospheric turbulence and momentum transfer processes. This roughness height influences wind speed profiles, aerodynamic resistance, and gas exchange between vegetation and atmosphere in land surface models.</obo:IAO_0000115>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Aerodynamic resistance to heat and water vapor transfer between a plant functional type canopy and the free atmosphere under neutral (isothermal) thermal stability conditions, combining above-canopy isothermal aerodynamic resistance with within-canopy diffusive resistance imposed by taller canopies.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Canopy isothermal aerodynamic resistance</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>RawIsoTCanopy2Atm_pft</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>ReistanceCanopy_pft</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), from the EcoSIM source, issue #311</rdfs:comment>
+        <rdfs:comment>EcoSIM variable ReistanceCanopy_pft (legacy RAZ; renamed RawIsoTCanopy2Atm_pft in PlantTraitDataType.F90 and UptakesMod.F90) is computed as the sum of above-canopy isothermal aerodynamic resistance (RawIsoTAtm2CanopySinkZ_col) and within-canopy diffusive resistance from taller canopies (Choudhury and Monteith 1988, eq. 25), then passed as neutral resistance into the Richardson-number stability correction for canopy boundary layer resistance. Distinct from Isothermal boundary layer resistance (BERVO:0000677, the above-canopy column-level isothermal aerodynamic resistance) and Canopy boundary layer resistance (BERVO:0000527, the stability-corrected canopy boundary layer resistance). Formerly mislabelled Canopy roughness height with unit m due to a stale comment in EcoSIM&apos;s UptakesMod.F90 (issue #311).</rdfs:comment>
         <rdfs:comment>PlantTraitDataType.txt</rdfs:comment>
-        <rdfs:label>Canopy roughness height</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
+        <rdfs:label>Canopy isothermal boundary layer resistance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000540"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000004"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>h.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000004"/>
     </Class>
     
 
@@ -51746,7 +51752,7 @@
         <obo:IAO_0000115>Aerodynamic roughness length scale characterizing the surface&apos;s resistance to turbulent exchange with the overlying atmosphere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0245"/>
         <oboInOwl:hasRelatedSynonym>surface_roughness_length</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: surface_roughness_length. Related EcoSIM surface-specific roughness terms are Initial soil surface roughness height (BERVO:0000671), Canopy surface roughness height (BERVO:0000673), Canopy roughness height (BERVO:0000714), and Snowpack surface roughness (BERVO:0001314). Excludes Soil surface roughness height for calculating runoff velocity (BERVO:0000674), which is hydraulic roughness rather than aerodynamic z0.</rdfs:comment>
+        <rdfs:comment>CF standard name: surface_roughness_length. Related EcoSIM surface-specific roughness terms are Initial soil surface roughness height (BERVO:0000671), Canopy surface roughness height (BERVO:0000673), and Snowpack surface roughness (BERVO:0001314). Excludes Soil surface roughness height for calculating runoff velocity (BERVO:0000674), which is hydraulic roughness rather than aerodynamic z0.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Surface roughness length</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
