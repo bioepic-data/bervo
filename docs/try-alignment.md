@@ -537,7 +537,7 @@ species attributes.
 | 835 | Bark secondary compounds: oil, tannins, latex, slime | `BERVO:0003646` Bark secondary compound occurrence |  |
 | 836 | Bark sieve tubes grouping | `BERVO:0003647` Bark sieve tube grouping |  |
 | 837 | Bark structure | `BERVO:0003648` Bark anatomical structure |  |
-| 838 | Bark surface structure, texture, age | `BERVO:0003649` Bark surface texture |  |
+| 838 | Bark surface structure, texture, age | `BERVO:0003649` Bark surface texture | TRY 838 also records bark surface structure and bark age alongside texture. |
 | 861 | Branch number of secondary branches at first branching | `BERVO:0003566` Secondary branch number at first branching |  |
 | 862 | Branch number per height along the shoot axis | `BERVO:0003567` Branch number per unit shoot height |  |
 | 865 | Budbank seasonality | `BERVO:0003568` Bud bank seasonality |  |

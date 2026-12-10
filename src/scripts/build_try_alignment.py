@@ -1471,7 +1471,7 @@ MAPPED = [
     ("match", "BERVO:0003646", "835", ""),
     ("match", "BERVO:0003647", "836", ""),
     ("match", "BERVO:0003648", "837", ""),
-    ("match", "BERVO:0003649", "838", ""),
+    ("match", "BERVO:0003649", "838", "TRY 838 also records bark surface structure and bark age alongside texture."),
     ("match", "BERVO:0003650", "1176", ""),
     ("match", "BERVO:0003651", "1182", ""),
     ("match", "BERVO:0003652", "1184", ""),
