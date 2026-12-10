@@ -66057,7 +66057,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003710">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
-        <obo:IAO_0000115>Downward conductive heat flux per unit horizontal area across the base of a snowpack into the underlying ground.</obo:IAO_0000115>
+        <obo:IAO_0000115>Downward heat flux per unit horizontal area across the base of a snowpack into the underlying ground.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0688"/>
         <oboInOwl:hasRelatedSynonym>downward_heat_flux_at_ground_level_in_snow</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: downward_heat_flux_at_ground_level_in_snow. Opposite sign convention to Upward ground-level heat flux in snow (BERVO:0003711).</rdfs:comment>
@@ -66077,7 +66077,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003711">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
-        <obo:IAO_0000115>Upward conductive heat flux per unit horizontal area from the underlying ground into the base of a snowpack.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upward heat flux per unit horizontal area from the underlying ground into the base of a snowpack.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0112"/>
         <oboInOwl:hasRelatedSynonym>upward_heat_flux_at_ground_level_in_snow</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: upward_heat_flux_at_ground_level_in_snow. Opposite sign convention to Downward ground-level heat flux in snow (BERVO:0003710).</rdfs:comment>
@@ -66117,7 +66117,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003713">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
-        <obo:IAO_0000115>Fraction of a horizontal grid cell covered by snow that is visible from above, excluding snow concealed beneath vegetation canopies.</obo:IAO_0000115>
+        <obo:IAO_0000115>Fraction of a horizontal grid cell covered by snow that is visible from above, excluding snow concealed beneath vegetation canopies or other features resting on the surface.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/77KW4GRD"/>
         <oboInOwl:hasRelatedSynonym>snow_area_fraction_viewable_from_above</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: snow_area_fraction_viewable_from_above. Distinct from Fraction of snow cover (BERVO:0001439), which includes sub-canopy snow.</rdfs:comment>
@@ -66530,7 +66530,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003734">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Total horizontal surface area of a continental ice sheet resting directly on bedrock rather than floating on sea water.</obo:IAO_0000115>
+        <obo:IAO_0000115>Horizontal area within a grid cell or region occupied by grounded ice sheet resting directly on bedrock rather than floating on sea water.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/EVJALI3V"/>
         <oboInOwl:hasRelatedSynonym>grounded_ice_sheet_area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: grounded_ice_sheet_area.</rdfs:comment>
@@ -66936,10 +66936,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003755">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Temperature at the lower basal boundary of a modeled continental ice sheet.</obo:IAO_0000115>
+        <obo:IAO_0000115>Temperature at the lower basal boundary of a modeled ice sheet (the ice-bedrock interface beneath grounded ice or the ice-ocean interface beneath floating ice shelves).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/8L7VIB67"/>
         <oboInOwl:hasRelatedSynonym>temperature_at_base_of_ice_sheet_model</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: temperature_at_base_of_ice_sheet_model. Related to Land ice basal temperature (BERVO:0003066).</rdfs:comment>
+        <rdfs:comment>CF standard name: temperature_at_base_of_ice_sheet_model. Related to Land ice basal temperature (BERVO:0003066). CF recommends reporting units_metadata (on-scale vs. difference) alongside temperature values.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Ice sheet base temperature</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
@@ -66977,7 +66977,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003757">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Upward geothermal and frictional heat flux per unit area entering the base of a grounded ice sheet.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upward heat flux per unit area across the ice-bedrock interface at the base of a grounded ice sheet, excluding ocean heat flux beneath floating ice shelves.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/19BWDULH"/>
         <oboInOwl:hasRelatedSynonym>upward_heat_flux_at_base_of_grounded_ice_sheet</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: upward_heat_flux_at_base_of_grounded_ice_sheet.</rdfs:comment>
@@ -67035,7 +67035,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003760">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000009"/>
-        <obo:IAO_0000115>Bi-hemispherical (white-sky) reflectance of a surface for isotropic diffuse incoming shortwave radiation.</obo:IAO_0000115>
+        <obo:IAO_0000115>Bi-hemispherical (white-sky) reflectance of a surface for diffuse incoming shortwave radiation.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IC5SICQL"/>
         <oboInOwl:hasRelatedSynonym>surface_diffuse_shortwave_hemispherical_reflectance</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: surface_diffuse_shortwave_hemispherical_reflectance. Diffuse counterpart to Surface direct shortwave reflectance (BERVO:0003761).</rdfs:comment>
@@ -67432,7 +67432,7 @@
         <obo:IAO_0000115>Elapsed time from a reference start time until local floodwater reaches its peak depth during a flood event.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/VHPVF15J"/>
         <oboInOwl:hasRelatedSynonym>time_of_maximum_flood_depth</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: time_of_maximum_flood_depth.</rdfs:comment>
+        <rdfs:comment>CF standard name: time_of_maximum_flood_depth. In CF, the reference start time is conventionally the breaking of a levee (origin of the flood simulation).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Time of maximum flood depth</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000238"/>
@@ -67453,7 +67453,7 @@
         <obo:IAO_0000115>Elapsed time from a reference start time until local floodwater depth first rises above a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QHP3LD5T"/>
         <oboInOwl:hasRelatedSynonym>time_when_flood_water_rises_above_threshold</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: time_when_flood_water_rises_above_threshold.</rdfs:comment>
+        <rdfs:comment>CF standard name: time_when_flood_water_rises_above_threshold. In CF, the reference start time is conventionally the breaking of a levee (origin of the flood simulation).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Time of flood onset above threshold</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000238"/>
@@ -67474,7 +67474,7 @@
         <obo:IAO_0000115>Elapsed time from a reference start time until local floodwater depth recedes below a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XYA93BA0"/>
         <oboInOwl:hasRelatedSynonym>time_when_flood_water_falls_below_threshold</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: time_when_flood_water_falls_below_threshold.</rdfs:comment>
+        <rdfs:comment>CF standard name: time_when_flood_water_falls_below_threshold. In CF, the reference start time is conventionally the breaking of a levee (origin of the flood simulation).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Time of flood recession below threshold</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000238"/>
