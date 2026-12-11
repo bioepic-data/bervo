@@ -69354,7 +69354,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003878">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Downward conductive and non-radiative vertical heat flux per unit horizontal area within floating ice, including sea ice, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <obo:IAO_0000115>Downward conductive and non-radiative vertical heat flux per unit horizontal area within floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N4"/>
         <oboInOwl:hasRelatedSynonym>downward_heat_flux_in_floating_ice</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: downward_heat_flux_in_floating_ice.</rdfs:comment>
@@ -69373,16 +69373,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003879">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Horizontal surface area covered by floating ice, including sea ice, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <obo:IAO_0000115>Horizontal surface area covered by floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NEFOQK44"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: floating_ice_area.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Floating ice area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
     </Class>
     
@@ -69392,16 +69393,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003880">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Fraction of horizontal area covered by floating ice in regions where the local floating ice area fraction meets or exceeds a specified threshold.</obo:IAO_0000115>
+        <obo:IAO_0000115>Fraction of horizontal area covered by floating ice where it is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KK3YXMQZ"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_area_fraction_where_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: floating_ice_area_fraction_where_at_or_above_threshold.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
-        <rdfs:label>Floating ice area fraction where at or above threshold</rdfs:label>
+        <rdfs:label>Thresholded floating ice area fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
     </Class>
     
@@ -69411,16 +69412,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003881">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Total horizontal area of floating ice within grid cells or regions where the floating ice area fraction meets or exceeds a specified threshold.</obo:IAO_0000115>
+        <obo:IAO_0000115>Horizontal surface area covered by floating ice where floating ice area fraction is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/E7MIND8M"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
-        <rdfs:label>Floating ice area where area fraction at or above threshold</rdfs:label>
+        <rdfs:label>Thresholded floating ice area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
     </Class>
     
@@ -69437,6 +69439,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Floating ice shelf area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
@@ -69449,7 +69452,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003883">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Vertical thickness of floating ice, including sea ice, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <obo:IAO_0000115>Vertical thickness of floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N5"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_thickness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: floating_ice_thickness.</rdfs:comment>
@@ -91433,7 +91436,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001449 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001449">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <obo:IAO_0000115>Ice floating in the sea formed by the freezing of seawater, distinct from icebergs calved from land ice.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Sea ice</rdfs:label>
@@ -92464,7 +92467,6 @@
     <!-- https://w3id.org/bervo/BERVO_8001522 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001522">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <obo:IAO_0000115>Large mass of freshwater ice calved from a glacier or ice shelf and floating freely in open water.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
@@ -92478,7 +92480,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001523">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
-        <obo:IAO_0000115>Ice floating on water, encompassing sea ice, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <obo:IAO_0000115>Ice floating on water, encompassing sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Floating ice</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
