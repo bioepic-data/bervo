@@ -14371,19 +14371,22 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000817">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>The highest possible number of grain-bearing nodes that can develop on a single branch, representing the genetic potential for reproductive site formation. This maximum grain node number per branch determines yield potential and affects crop productivity under optimal growing conditions.</obo:IAO_0000115>
+        <obo:IAO_0000115>Maximum number of potential seed-bearing sites formed per gram of pre-anthesis stalk structural carbon growth for a plant functional type, scaling pre-anthesis stalk carbon accumulation to branch potential seed site number.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>GrothStalkMaxSeedSites_pft</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>MaxPotentSeedNumber_pft</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM&apos;s PlantTraitDataType.F90 declares GrothStalkMaxSeedSites_pft (formerly MaxPotentSeedNumber_pft, PFT parameter STMX) with the comment &quot;maximum grain node number per branch, [-]&quot;, whereas PlantInfoMod.F90 and PlantBranchMod.F90 apply it as maximum potential seed sites per gram of pre-anthesis stalk carbon (issue #266).</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>STMX</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), from the EcoSIM source, issue #266</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantInfoMod.F90 (PFT parameter STMX) and PlantBranchMod.F90 use GrothStalkMaxSeedSites_pft (formerly MaxPotentSeedNumber_pft) as maximum potential seed sites per gram of pre-anthesis stalk structural carbon [sites (gC stalk)-1], multiplying pre-anthesis stalk carbon growth (GROSTKC) to accumulate PotentialSeedSites_brch (BERVO:0000723). Formerly mislabelled &apos;Maximum grain node number per branch&apos; with unit 1 due to a stale comment in PlantTraitDataType.F90 (issue #266).</rdfs:comment>
         <rdfs:comment>PlantTraitDataType.txt</rdfs:comment>
-        <rdfs:label>Maximum grain node number per branch</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <rdfs:label>Maximum potential seed sites per unit pre-anthesis stalk carbon</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
-        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000145"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000122"/>
+        <bervo:BERVO_has_unit>{sites}.g-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000151"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000093"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000120"/>
     </Class>
     
 
