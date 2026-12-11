@@ -22296,15 +22296,17 @@
                 <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
             </Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>Total adsorbed sediment erosion non-band refers to the amount of sediment that is eroded and transported by water, wind, or ice without forming distinct bands or channels. This parameter accounts for the erosion of sediment particles that have been adsorbed onto the surfaces of other particles or are not part of a well-defined sediment transport pathway. It quantifies the total volume or mass of sediment eroded from a given area or system, which includes both the suspended sediments and the sediments that are in contact with the bed or substrate.</obo:IAO_0000115>
+        <obo:IAO_0000115>Molar flux of adsorbed (exchangeable) chemical species, including cations and anions across both non-band and fertilizer-band soil fractions, carried off the soil surface on eroded sediment per grid cell per hour.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total adsorbed sediment erosion non-band</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>trcx_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>trcx_Eros_mol_2D</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), from the EcoSIM source, issue #136</rdfs:comment>
+        <rdfs:comment>EcoSIM SedimentDataType.F90 declares trcx_Eros_mol_2D (formerly trcx_Eros_2D, [mol d-2 h-1]) over idx_beg:idx_end, which in TracerIDMod.F90 spans both non-band and fertilizer-band exchangeable cations and anions (no separate band-fraction array exists). Computed in ErosionMod.F90 as FSEDER * trcx_solml_vr. Formerly mislabelled &apos;Total adsorbed sediment erosion non-band&apos; due to a stale EcoSIM inline comment (issue #136).</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
-        <rdfs:label>Total adsorbed sediment erosion non-band</rdfs:label>
+        <rdfs:label>Adsorbed chemical erosion</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
-        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
     </Class>
