@@ -69393,10 +69393,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003880">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Fraction of horizontal area covered by floating ice where it is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
+        <obo:IAO_0000115>Floating ice area fraction equal to the grid-cell floating ice fraction where that fraction is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KK3YXMQZ"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_area_fraction_where_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: floating_ice_area_fraction_where_at_or_above_threshold.</rdfs:comment>
+        <rdfs:comment>CF standard name: floating_ice_area_fraction_where_at_or_above_threshold. Thresholded counterpart to Floating ice area fraction (BERVO:0003306).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Thresholded floating ice area fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -69415,7 +69415,7 @@
         <obo:IAO_0000115>Horizontal surface area covered by floating ice where floating ice area fraction is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/E7MIND8M"/>
         <oboInOwl:hasRelatedSynonym>floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold.</rdfs:comment>
+        <rdfs:comment>CF standard name: floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold. Thresholded counterpart to Floating ice area (BERVO:0003879).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Thresholded floating ice area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
@@ -69472,7 +69472,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003884">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Vertical heat flux per unit horizontal area entering sea water as a result of iceberg melting and thermodynamic heat exchange.</obo:IAO_0000115>
+        <obo:IAO_0000115>Vertical heat flux per unit horizontal area entering sea water as a result of iceberg mass change through melting, sublimation, and fusion at the surface and base of the iceberg.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N206"/>
         <oboInOwl:hasRelatedSynonym>heat_flux_into_sea_water_due_to_iceberg_thermodynamics</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: heat_flux_into_sea_water_due_to_iceberg_thermodynamics.</rdfs:comment>
@@ -70698,7 +70698,7 @@
         <obo:IAO_0000115>Count of days within a reporting period on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N13"/>
         <oboInOwl:hasRelatedSynonym>number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold.</rdfs:comment>
+        <rdfs:comment>CF standard name: number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold. Above-threshold counterpart to Number of dry days (BERVO:0002212).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Number of days with precipitation above threshold</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
@@ -70714,7 +70714,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003946">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Maximum or recorded duration in consecutive days on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
+        <obo:IAO_0000115>Number of consecutive days on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N24"/>
         <oboInOwl:hasRelatedSynonym>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: spell_length_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold.</rdfs:comment>
@@ -70733,7 +70733,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003947">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Maximum or recorded duration in consecutive days on which liquid water equivalent precipitation depth remains below a specified threshold.</obo:IAO_0000115>
+        <obo:IAO_0000115>Number of consecutive days on which liquid water equivalent precipitation depth remains below a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N25"/>
         <oboInOwl:hasRelatedSynonym>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_below_threshold</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: spell_length_of_days_with_lwe_thickness_of_precipitation_amount_below_threshold.</rdfs:comment>
