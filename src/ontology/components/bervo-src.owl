@@ -70137,6 +70137,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000055">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000402"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000933"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001175"/>
         <obo:IAO_0000115>Dead plant material such as leaves, bark, twigs, and other organic debris that has fallen to the ground and forms the surface organic layer. This material provides habitat for decomposer organisms, controls soil moisture and temperature, serves as a source of nutrients through decomposition, and represents a critical component of carbon and nutrient cycling in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000628"/>
         <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/litterPlant"/>
@@ -85653,8 +85654,9 @@
     <!-- https://w3id.org/bervo/BERVO_8001174 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001174">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001355"/>
         <obo:IAO_0000115>Plant material that is living, including material in a dormant or senescent state.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>live plant material</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM VEG_STATUS and BIOMASS_STATUS value: Alive.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Live vegetation</rdfs:label>
@@ -85666,8 +85668,9 @@
     <!-- https://w3id.org/bervo/BERVO_8001175 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001175">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001355"/>
         <obo:IAO_0000115>Plant material that is dead, whether still standing or fallen.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>dead plant material</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM VEG_STATUS value: Dead.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Dead vegetation</rdfs:label>
@@ -85692,8 +85695,9 @@
     <!-- https://w3id.org/bervo/BERVO_8001177 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001177">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001355"/>
         <obo:IAO_0000115>Live and dead plant material still attached to standing plants, excluding litter and debris that has fallen or become detached.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>standing plant material</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM BIOMASS_STATUS value: Mixed Standing. The BIOMASS_STATUS value All, all vegetation alive or dead, standing or fallen, needs no concept.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 5</rdfs:comment>
         <rdfs:label>Standing vegetation</rdfs:label>
@@ -85705,7 +85709,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001178 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001178">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001355"/>
         <obo:IAO_0000115>Plant material that is green and holds chlorophyll.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>green plant material</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM BIOMASS_GREENNESS value: Green.</rdfs:comment>
@@ -85719,7 +85723,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001179 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001179">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001355"/>
         <obo:IAO_0000115>Plant material that is no longer green, being senesced or dormant.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>non-green plant material</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>AmeriFlux BADM BIOMASS_GREENNESS value: Non-green. The BIOMASS_GREENNESS value Mixed, partly green and partly not, needs no concept.</rdfs:comment>
