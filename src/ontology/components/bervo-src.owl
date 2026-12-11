@@ -25774,7 +25774,7 @@
         <obo:IAO_0000115>The volumetric water content retained in soil after excess water has drained away under gravitational force. This parameter represents the upper limit of plant-available water storage and is fundamental for modeling soil water balance, irrigation scheduling, and plant water stress assessments.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>FieldCapacity_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM SoilPhysDataType.F90 carries a stale &apos;[m3 d-2]&apos; inline comment on FieldCapacity_vr, but SoilHydroParaMod.F90 computes and bounds it as a volumetric water content (0 &lt; WiltPoint_vr &lt; FieldCapacity_vr &lt; POROS_vr), so has_units is m3.m-3 (issue #95).</rdfs:comment>
+        <rdfs:comment>EcoSIM FieldCapacity_vr is a volumetric water content: SoilHydroParaMod.F90 computes it as a soil-texture fraction bounded by 0 &lt; WiltPoint_vr &lt; FieldCapacity_vr &lt; POROS_vr. The &apos;[m3 d-2]&apos; inline comment on its declaration in SoilPhysDataType.F90 is stale.</rdfs:comment>
         <rdfs:comment>SoilPhysDataType.txt</rdfs:comment>
         <rdfs:label>Water contents at field capacity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
@@ -25793,7 +25793,7 @@
         <obo:IAO_0000115>The volumetric water content at which plants can no longer extract water from soil and begin to wilt permanently. This parameter represents the lower limit of plant-available water and is essential for modeling drought stress, irrigation timing, and plant survival under water-limited conditions.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>WiltPoint_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:comment>EcoSIM SoilPhysDataType.F90 carries a stale &apos;[m3 d-2]&apos; inline comment on WiltPoint_vr, but SoilHydroParaMod.F90 computes and bounds it as a volumetric water content (0 &lt; WiltPoint_vr &lt; FieldCapacity_vr &lt; POROS_vr), so has_units is m3.m-3 (issue #95).</rdfs:comment>
+        <rdfs:comment>EcoSIM WiltPoint_vr is a volumetric water content: SoilHydroParaMod.F90 computes it as a soil-texture fraction bounded by 0 &lt; WiltPoint_vr &lt; FieldCapacity_vr &lt; POROS_vr. The &apos;[m3 d-2]&apos; inline comment on its declaration in SoilPhysDataType.F90 is stale.</rdfs:comment>
         <rdfs:comment>SoilPhysDataType.txt</rdfs:comment>
         <rdfs:label>Water contents at wilting point</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
