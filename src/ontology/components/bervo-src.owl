@@ -70349,26 +70349,6 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003929">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Depth of precipitation from convective clouds falling per unit time.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N3"/>
-        <oboInOwl:hasRelatedSynonym>convective_precipitation_rate</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: convective_precipitation_rate.</rdfs:comment>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
-        <rdfs:label>Convective precipitation rate</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
-        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0003930 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003930">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of liquid rainfall from convective clouds falling per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0717"/>
         <oboInOwl:hasRelatedSynonym>convective_rainfall_rate</oboInOwl:hasRelatedSynonym>
@@ -70385,9 +70365,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003931 -->
+    <!-- https://w3id.org/bervo/BERVO_0003930 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003931">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003930">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Depth of liquid rainfall from stratiform (large-scale) clouds falling per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A18"/>
@@ -70405,14 +70385,16 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003932 -->
+    <!-- https://w3id.org/bervo/BERVO_0003931 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003932">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003931">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Liquid water equivalent depth of convective precipitation falling per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0555"/>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N3"/>
+        <oboInOwl:hasRelatedSynonym>convective_precipitation_rate</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>lwe_convective_precipitation_rate</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: lwe_convective_precipitation_rate.</rdfs:comment>
+        <rdfs:comment>CF standard name: lwe_convective_precipitation_rate (CF alias: convective_precipitation_rate, NVS.P07:CFV11N3).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Liquid water equivalent convective precipitation rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
@@ -70425,9 +70407,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003933 -->
+    <!-- https://w3id.org/bervo/BERVO_0003932 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003933">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003932">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Liquid water equivalent depth of stratiform (large-scale) precipitation falling per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A5"/>
@@ -70445,9 +70427,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003934 -->
+    <!-- https://w3id.org/bervo/BERVO_0003933 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003934">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003933">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Liquid water equivalent depth of frozen precipitation (snow, graupel, and hail) falling per unit time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KO9CYX0N"/>
@@ -70465,9 +70447,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003935 -->
+    <!-- https://w3id.org/bervo/BERVO_0003934 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003935">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003934">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Liquid water equivalent depth of accumulated precipitation from convective clouds over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0563"/>
@@ -70485,9 +70467,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003936 -->
+    <!-- https://w3id.org/bervo/BERVO_0003935 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003936">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003935">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Liquid water equivalent depth of accumulated precipitation from stratiform (large-scale) clouds over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A7"/>
@@ -70505,9 +70487,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003937 -->
+    <!-- https://w3id.org/bervo/BERVO_0003936 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003937">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003936">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Accumulated depth of liquid rainfall from convective clouds over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0139"/>
@@ -70525,9 +70507,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003938 -->
+    <!-- https://w3id.org/bervo/BERVO_0003937 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003938">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003937">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Accumulated depth of liquid rainfall from stratiform (large-scale) clouds over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A31"/>
@@ -70545,9 +70527,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003939 -->
+    <!-- https://w3id.org/bervo/BERVO_0003938 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003939">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003938">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Vertically integrated mass of falling liquid precipitation (rain and drizzle) per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YVWVY414"/>
@@ -70564,9 +70546,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003940 -->
+    <!-- https://w3id.org/bervo/BERVO_0003939 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003940">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003939">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of falling liquid precipitation (rain and drizzle) per unit mass of moist air.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/57TUBKUQ"/>
@@ -70583,9 +70565,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003941 -->
+    <!-- https://w3id.org/bervo/BERVO_0003940 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003941">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003940">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of falling liquid and solid precipitation per unit mass of moist air.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0541"/>
@@ -70602,9 +70584,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003942 -->
+    <!-- https://w3id.org/bervo/BERVO_0003941 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003942">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003941">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of falling raindrops per unit volume of air.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2111"/>
@@ -70621,9 +70603,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003943 -->
+    <!-- https://w3id.org/bervo/BERVO_0003942 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003943">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003942">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of falling drizzle droplets per unit volume of air.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2117"/>
@@ -70640,9 +70622,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003944 -->
+    <!-- https://w3id.org/bervo/BERVO_0003943 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003944">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003943">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Area-weighted mean effective radius of raindrops in convective clouds.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/79GTEIUB"/>
@@ -70660,9 +70642,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003945 -->
+    <!-- https://w3id.org/bervo/BERVO_0003944 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003945">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003944">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Area-weighted mean effective radius of raindrops in stratiform (large-scale) clouds.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UZ0ESYPD"/>
@@ -70680,9 +70662,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003946 -->
+    <!-- https://w3id.org/bervo/BERVO_0003945 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003946">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003945">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Count of days within a reporting period on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N13"/>
@@ -70699,9 +70681,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003947 -->
+    <!-- https://w3id.org/bervo/BERVO_0003946 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003947">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003946">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Maximum or recorded duration in consecutive days on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N24"/>
@@ -70718,9 +70700,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003948 -->
+    <!-- https://w3id.org/bervo/BERVO_0003947 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003948">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003947">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Maximum or recorded duration in consecutive days on which liquid water equivalent precipitation depth remains below a specified threshold.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N25"/>
@@ -70737,9 +70719,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003949 -->
+    <!-- https://w3id.org/bervo/BERVO_0003948 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003949">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003948">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Categorical classification of the dominant precipitation phase or hydrometeor type (such as rain, freezing rain, snow, sleet, or hail) occurring at the surface.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PLCZ2YQA"/>
@@ -70755,9 +70737,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003950 -->
+    <!-- https://w3id.org/bervo/BERVO_0003949 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003950">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003949">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Sensible heat flux per unit horizontal area entering sea water due to the temperature difference between falling rain and the receiving ocean surface.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N597"/>
@@ -70775,9 +70757,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003951 -->
+    <!-- https://w3id.org/bervo/BERVO_0003950 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003951">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003950">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Equivalent salt mass flux per unit horizontal area that would produce the same change in sea surface salinity as the freshwater dilution caused by rainfall.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N796"/>
@@ -70795,9 +70777,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003952 -->
+    <!-- https://w3id.org/bervo/BERVO_0003951 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003952">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003951">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area transferred to the atmosphere by combined surface evaporation and plant transpiration over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/M1O8Y5W6"/>
@@ -70815,9 +70797,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003953 -->
+    <!-- https://w3id.org/bervo/BERVO_0003952 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003953">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003952">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area that would be transferred to the atmosphere by evapotranspiration over a time period given an unlimited water supply.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/15A7IU51"/>
@@ -70835,9 +70817,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003954 -->
+    <!-- https://w3id.org/bervo/BERVO_0003953 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003954">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003953">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area transferred to the atmosphere via plant transpiration over a time period.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0094"/>
@@ -70855,9 +70837,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003955 -->
+    <!-- https://w3id.org/bervo/BERVO_0003954 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003955">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003954">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <obo:IAO_0000115>Upward latent heat flux per unit horizontal area transferred from vegetation to the atmosphere by plant transpiration.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5E2BOV5V"/>
@@ -70875,9 +70857,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003956 -->
+    <!-- https://w3id.org/bervo/BERVO_0003955 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003956">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003955">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>Stomatal diffusive resistance to water vapor transpiration under the assumption that leaf stomata are fully open.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PHH3JJQE"/>
@@ -70896,9 +70878,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003957 -->
+    <!-- https://w3id.org/bervo/BERVO_0003956 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003957">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003956">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Combined freshwater mass flux per unit horizontal area entering sea water from river discharge and net downward surface water exchange (precipitation minus evaporation).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N804"/>
@@ -70917,9 +70899,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003958 -->
+    <!-- https://w3id.org/bervo/BERVO_0003957 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003958">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003957">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Sign-inverted freshwater mass flux per unit horizontal area from river discharge into sea water, negative for inflow to the ocean.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N19"/>
@@ -70937,9 +70919,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003959 -->
+    <!-- https://w3id.org/bervo/BERVO_0003958 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003959">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003958">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Equivalent salt mass flux per unit horizontal area that would produce the same change in sea surface salinity as freshwater inflow from rivers.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N798"/>
@@ -70957,9 +70939,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003960 -->
+    <!-- https://w3id.org/bervo/BERVO_0003959 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003960">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003959">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Sensible heat flux per unit horizontal area entering sea water due to the temperature difference between incoming river runoff and the receiving ocean.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N598"/>
@@ -70977,9 +70959,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003961 -->
+    <!-- https://w3id.org/bervo/BERVO_0003960 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003961">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003960">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean carbon molar content per unit horizontal area caused by terrestrial river runoff and marine sediment dissolution.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N103"/>
@@ -70998,9 +70980,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003962 -->
+    <!-- https://w3id.org/bervo/BERVO_0003961 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003962">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003961">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean inorganic carbon molar content per unit horizontal area caused by terrestrial river runoff and marine sediment dissolution.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RC6GMP96"/>
@@ -71019,9 +71001,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003963 -->
+    <!-- https://w3id.org/bervo/BERVO_0003962 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003963">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003962">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean organic carbon molar content per unit horizontal area caused by terrestrial river runoff and marine sediment dissolution.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OTMMR1LR"/>
@@ -71040,9 +71022,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003964 -->
+    <!-- https://w3id.org/bervo/BERVO_0003963 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003964">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003963">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved organic carbon molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KR9GRUEM"/>
@@ -71060,9 +71042,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003965 -->
+    <!-- https://w3id.org/bervo/BERVO_0003964 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003965">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003964">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved inorganic nitrogen molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5XS85QIP"/>
@@ -71080,9 +71062,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003966 -->
+    <!-- https://w3id.org/bervo/BERVO_0003965 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003966">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003965">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved organic nitrogen molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6H98IAFV"/>
@@ -71100,9 +71082,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003967 -->
+    <!-- https://w3id.org/bervo/BERVO_0003966 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003967">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003966">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved inorganic silicon molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/I50YNMD0"/>
@@ -71120,9 +71102,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003968 -->
+    <!-- https://w3id.org/bervo/BERVO_0003967 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003968">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003967">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean elemental nitrogen molar content per unit horizontal area caused by atmospheric deposition, biological nitrogen fixation, and terrestrial river runoff.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N116"/>
@@ -71140,9 +71122,9 @@
     
 
 
-    <!-- https://w3id.org/bervo/BERVO_0003969 -->
+    <!-- https://w3id.org/bervo/BERVO_0003968 -->
 
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0003969">
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003968">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Rate of change of vertically integrated ocean iron molar content per unit horizontal area caused by atmospheric deposition, terrestrial river runoff, and marine sediment dissolution.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N119"/>
