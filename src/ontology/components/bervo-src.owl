@@ -30149,13 +30149,12 @@
         <oboInOwl:hasRelatedSynonym>PSISM1_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>PSISoilMatricP_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>matric_pressure</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: matric_pressure [Pa]. In the ATS-EcoSIM coupling the ATS capillary pressure is converted to MPa and written into EcoSIM PSISM1_vr, the intermediate time step copy of this variable. One of the three components EcoSIM sums into Elevation adjusted total soil micropore total water potential (BERVO:0001751), with the osmotic and gravitational components, rather than the soil water potential at a reference state such as saturation or field capacity.</rdfs:comment>
+        <rdfs:comment>ATS: matric_pressure [Pa]. In the ATS-EcoSIM coupling (ATSEcoSIMAdvanceMod.F90), ATS capillary pressure (capillary_pressure_gas_liq, passed as a_MATP) is negated and converted from Pa to MPa into EcoSIM PSISM1_vr (-1.0 * a_MATP / 1.0e6), the intermediate time step copy of this variable, treating capillary pressure as matric potential as a coupling approximation (issue #93). One of the three components EcoSIM sums into Elevation adjusted total soil micropore total water potential (BERVO:0001751), with the osmotic and gravitational components, rather than the soil water potential at a reference state such as saturation or field capacity.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Soil micropore matric water potential</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000805"/>
         <bervo:BERVO_has_unit>MPa</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000012"/>
     </Class>
     
@@ -32131,10 +32130,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001872">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
-        <obo:IAO_0000115>Difference between gas phase pressure and liquid water pressure in soil pores, arising from surface tension at the air-water interfaces, and equal in magnitude to the matric potential expressed as a pressure.</obo:IAO_0000115>
+        <obo:IAO_0000115>Difference between gas phase pressure and liquid water pressure in soil pores, arising from surface tension at air-water interfaces; coincides in magnitude with soil matric potential only where capillary forces dominate over adsorptive forces.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>capillary_pressure_gas_liq</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: capillary_pressure_gas_liq [Pa] on the subsurface domain. In the ATS-EcoSIM coupling this field is converted to MPa and written into EcoSIM PSISM1_vr, the intermediate time step copy of Soil micropore matric water potential.</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 17 2026), ATS alignment for issue #36</rdfs:comment>
+        <rdfs:comment>ATS: capillary_pressure_gas_liq [Pa] on the subsurface domain. In the ATS-EcoSIM coupling (ATSEcoSIMAdvanceMod.F90), ATS passes this pressure (as a_MATP / matric_pressure) where it is negated and converted from Pa to MPa into EcoSIM PSISM1_vr (-1.0 * a_MATP / 1.0e6), the intermediate time step copy of Soil micropore matric water potential (BERVO:0001750); this treats capillary pressure as matric potential as a model coupling approximation rather than a physical identity (issue #93).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), revised from Claude Opus 5 ATS alignment (#36) for issue #93</rdfs:comment>
         <rdfs:label>Soil capillary pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
         <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
