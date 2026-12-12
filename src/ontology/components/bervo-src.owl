@@ -69355,7 +69355,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003878">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
-        <obo:IAO_0000115>Downward conductive and non-radiative vertical heat flux per unit horizontal area within floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <obo:IAO_0000115>Downward vertical heat flux per unit horizontal area within floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N4"/>
         <oboInOwl:hasRelatedSynonym>downward_heat_flux_in_floating_ice</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: downward_heat_flux_in_floating_ice.</rdfs:comment>
@@ -70271,7 +70271,8 @@
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
     </Class>
     
 
@@ -70311,7 +70312,8 @@
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
     </Class>
     
 
@@ -70581,7 +70583,8 @@
         <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
     </Class>
     
 
@@ -70601,7 +70604,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
     </Class>
     
 
@@ -70927,15 +70931,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003956">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
-        <obo:IAO_0000115>Combined freshwater mass flux per unit horizontal area entering sea water from river discharge and net downward surface water exchange (precipitation minus evaporation).</obo:IAO_0000115>
+        <obo:IAO_0000115>Combined mass flux of water in all phases per unit horizontal area entering sea water from river discharge and net downward surface water exchange.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N804"/>
         <oboInOwl:hasRelatedSynonym>water_flux_into_sea_water_from_rivers_and_surface_downward_water_flux</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: water_flux_into_sea_water_from_rivers_and_surface_downward_water_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
-        <rdfs:label>Total freshwater mass flux into sea water from rivers and surface</rdfs:label>
+        <rdfs:label>Water mass flux into sea water from rivers and surface</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
-        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
@@ -70953,7 +70956,7 @@
         <oboInOwl:hasRelatedSynonym>minus_one_times_water_flux_into_sea_water_from_rivers</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: minus_one_times_water_flux_into_sea_water_from_rivers.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
-        <rdfs:label>Negative water mass flux into sea water from rivers</rdfs:label>
+        <rdfs:label>Sign-reversed water mass flux into sea water from rivers</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
@@ -92488,7 +92491,6 @@
         <obo:IAO_0000115>Soft, opaque ice pellets formed when supercooled water droplets freeze onto falling snowflakes through riming.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>Snow pellets</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>Soft hail</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Also called soft hail or snow pellets.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
         <rdfs:label>Graupel</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
