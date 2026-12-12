@@ -71503,7 +71503,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003984">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Difference in geopotential height between the upper and lower pressure surfaces bounding an atmospheric layer.</obo:IAO_0000115>
+        <obo:IAO_0000115>Difference in geopotential height between the upper and lower bounding levels of an atmospheric layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QJR38PP6"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_layer_thickness_expressed_as_geopotential_height_difference</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: atmosphere_layer_thickness_expressed_as_geopotential_height_difference.</rdfs:comment>
@@ -71869,7 +71869,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004003">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Ratio of absolute vorticity to pressure thickness of an isentropic or material atmospheric layer.</obo:IAO_0000115>
+        <obo:IAO_0000115>Vertically averaged absolute vorticity of an atmospheric layer divided by the pressure difference from the bottom to the top of the layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0450"/>
         <oboInOwl:hasRelatedSynonym>potential_vorticity_of_atmosphere_layer</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: potential_vorticity_of_atmosphere_layer. Layer-thickness form in Pa-1.s-1; distinct from Ertel potential vorticity (BERVO:0003244, K.m2.kg-1.s-1).</rdfs:comment>
@@ -71891,7 +71891,7 @@
         <obo:IAO_0000115>Rate of viscous and turbulent dissipation of kinetic energy per unit horizontal area integrated through the atmospheric boundary layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A3"/>
         <oboInOwl:hasRelatedSynonym>kinetic_energy_dissipation_in_atmosphere_boundary_layer</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: kinetic_energy_dissipation_in_atmosphere_boundary_layer.</rdfs:comment>
+        <rdfs:comment>CF standard name: kinetic_energy_dissipation_in_atmosphere_boundary_layer. CF v96 provides no description text for this name; definition is inferred from the standard name and canonical unit (W m-2).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 12 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 16</rdfs:comment>
         <rdfs:label>Atmospheric boundary layer kinetic energy dissipation</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
@@ -71929,7 +71929,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004006">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002949"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Potential temperature of air on the dynamic tropopause surface defined by a constant potential vorticity threshold.</obo:IAO_0000115>
+        <obo:IAO_0000115>Potential temperature of air on the dynamical tropopause surface (typically defined using a potential vorticity criterion or related dynamical threshold).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N8"/>
         <oboInOwl:hasRelatedSynonym>dynamic_tropopause_potential_temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CF standard name: dynamic_tropopause_potential_temperature.</rdfs:comment>
