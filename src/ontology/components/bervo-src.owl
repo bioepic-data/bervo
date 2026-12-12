@@ -39380,8 +39380,10 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002273">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001908"/>
         <obo:IAO_0000115>Depth of liquid precipitation collected over a period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0143"/>
         <oboInOwl:hasRelatedSynonym>P_RAIN</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>AmeriFlux FP-Standard base name: P_RAIN. Distinct from Rainfall measurement (BERVO:0001421), the rainfall forcing of EcoSIM and ATS as a volume per grid cell per hour or a depth per second, and from Rainfall rate (BERVO:0001909), the depth per unit time; this term is the depth accumulated over a reporting period.</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>thickness_of_rainfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>AmeriFlux FP-Standard base name: P_RAIN. CF standard name: thickness_of_rainfall_amount. Distinct from Rainfall measurement (BERVO:0001421), the rainfall forcing of EcoSIM and ATS as a volume per grid cell per hour or a depth per second, and from Rainfall rate (BERVO:0001909), the depth per unit time; this term is the depth accumulated over a reporting period.</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 15 2026), AmeriFlux alignment for issue #178, slice 2</rdfs:comment>
         <rdfs:label>Rainfall amount</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
@@ -51906,10 +51908,10 @@
         <rdfs:comment>CF standard name: precipitation_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Precipitation mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
@@ -51946,10 +51948,10 @@
         <rdfs:comment>CF standard name: rainfall_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Rainfall mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
     </Class>
     
@@ -51958,7 +51960,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002967 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002967">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003928"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Mass of solid snow precipitation arriving at a horizontal surface per unit area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0344"/>
@@ -51966,10 +51968,10 @@
         <rdfs:comment>CF standard name: snowfall_flux.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 1</rdfs:comment>
         <rdfs:label>Snowfall mass flux</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
-        <bervo:BERVO_has_unit>kg.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
     </Class>
     
@@ -53442,6 +53444,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003041 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003041">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Cumulative mass of solid snow precipitation arriving at a horizontal surface per unit area over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0343"/>
@@ -53566,7 +53569,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
     </Class>
     
@@ -53575,6 +53578,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003048 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003048">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003879"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Horizontal surface area actually occupied by sea ice within a specified ocean region or grid cell.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0423"/>
@@ -53586,7 +53590,7 @@
         <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
     </Class>
     
@@ -57785,7 +57789,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
@@ -57805,7 +57809,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
@@ -57825,7 +57829,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
     </Class>
     
@@ -57845,7 +57849,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
     </Class>
     
@@ -57865,7 +57869,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
     </Class>
     
@@ -57885,7 +57889,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
     </Class>
     
@@ -58674,7 +58678,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
     </Class>
     
 
@@ -66285,6 +66289,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003721 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003721">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003041"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Cumulative mass of convective snowfall deposited per unit horizontal area over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0718"/>
@@ -66304,6 +66309,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003722 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003722">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003041"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Cumulative mass of large-scale stratiform snowfall deposited per unit horizontal area over a specified time interval.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A19"/>
@@ -66914,7 +66920,7 @@
         <obo:IAO_0000115>Zonal (eastward-positive) component of horizontal ice flow velocity in a glacier or ice sheet.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KA7H1YSD"/>
         <oboInOwl:hasRelatedSynonym>eastward_land_ice_velocity</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: eastward_land_ice_velocity.</rdfs:comment>
+        <rdfs:comment>CF standard name: eastward_land_ice_velocity. Geographic eastward component; distinct from grid-axis Land ice x velocity (BERVO:0003896).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Eastward land ice velocity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
@@ -66934,7 +66940,7 @@
         <obo:IAO_0000115>Meridional (northward-positive) component of horizontal ice flow velocity in a glacier or ice sheet.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/N52GJWHJ"/>
         <oboInOwl:hasRelatedSynonym>northward_land_ice_velocity</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: northward_land_ice_velocity.</rdfs:comment>
+        <rdfs:comment>CF standard name: northward_land_ice_velocity. Geographic northward component; distinct from grid-axis Land ice y velocity (BERVO:0003897).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 13</rdfs:comment>
         <rdfs:label>Northward land ice velocity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
@@ -69344,6 +69350,1846 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003878 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003878">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Downward vertical heat flux per unit horizontal area within floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N4"/>
+        <oboInOwl:hasRelatedSynonym>downward_heat_flux_in_floating_ice</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: downward_heat_flux_in_floating_ice.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Downward heat flux in floating ice</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000092"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003879 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003879">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Horizontal surface area covered by floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NEFOQK44"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Floating ice area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003880 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003880">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Floating ice area fraction equal to the grid-cell floating ice fraction where that fraction is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KK3YXMQZ"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_area_fraction_where_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_area_fraction_where_at_or_above_threshold. Thresholded counterpart to Floating ice area fraction (BERVO:0003306).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Thresholded floating ice area fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003881 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003881">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Horizontal surface area covered by floating ice where floating ice area fraction is at or above a specified threshold, and zero elsewhere.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/E7MIND8M"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_area_with_floating_ice_area_fraction_at_or_above_threshold. Thresholded counterpart to Floating ice area (BERVO:0003879).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Thresholded floating ice area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003882 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003882">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003879"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Horizontal surface area covered by floating ice shelves extending seaward from grounded land ice sheets.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9UQEWU8J"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_shelf_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_shelf_area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Floating ice shelf area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>km2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001524"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003883 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003883">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Vertical thickness of floating ice, including sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N5"/>
+        <oboInOwl:hasRelatedSynonym>floating_ice_thickness</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: floating_ice_thickness.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Floating ice thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003884 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003884">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical heat flux per unit horizontal area entering sea water as a result of iceberg mass change through melting, sublimation, and fusion at the surface and base of the iceberg.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N206"/>
+        <oboInOwl:hasRelatedSynonym>heat_flux_into_sea_water_due_to_iceberg_thermodynamics</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: heat_flux_into_sea_water_due_to_iceberg_thermodynamics.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Heat flux into sea water due to iceberg thermodynamics</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001522"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000092"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003885 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003885">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Iceberg mass transported across a specified geographic line or transect per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/DI5M9PSX"/>
+        <oboInOwl:hasRelatedSynonym>iceberg_transport_across_line</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: iceberg_transport_across_line. Positive values indicate transport northward or eastward (or in the specified direction), negative values southward or westward.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Iceberg mass transport across line</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>kg.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001522"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003886 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003886">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Number of icebergs per unit horizontal ocean surface area.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAH2102"/>
+        <oboInOwl:hasRelatedSynonym>number_of_icebergs_per_unit_area</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: number_of_icebergs_per_unit_area.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Iceberg number density</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_has_unit>{icebergs}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001522"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003887 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003887">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Freshwater mass flux per unit horizontal area entering sea water from melting icebergs.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N803"/>
+        <oboInOwl:hasRelatedSynonym>water_flux_into_sea_water_from_icebergs</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_flux_into_sea_water_from_icebergs.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Water mass flux into sea water from icebergs</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001522"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003888 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003888">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Upward vertical component of land ice velocity at the base of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/MMYZ457D"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_basal_upward_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_basal_upward_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice basal upward velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003889 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003889">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003896"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid x-direction horizontal component of land ice velocity at the base of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0578"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_basal_x_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_basal_x_velocity. Grid x-axis component; orthogonal y-component is Land ice basal y velocity (BERVO:0003890).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice basal x velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003890 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003890">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003897"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid y-direction horizontal component of land ice velocity at the base of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0579"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_basal_y_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_basal_y_velocity. Grid y-axis component; orthogonal x-component is Land ice basal x velocity (BERVO:0003889).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice basal y velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003891 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003891">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Upward vertical component of land ice velocity at the upper surface of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XZ7V7UUA"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_surface_upward_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_surface_upward_velocity.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice surface upward velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003892 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003892">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003896"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid x-direction horizontal component of land ice velocity at the upper surface of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RXRK9H3R"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_surface_x_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_surface_x_velocity. Grid x-axis component; orthogonal y-component is Land ice surface y velocity (BERVO:0003893).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice surface x velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003893 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003893">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003897"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid y-direction horizontal component of land ice velocity at the upper surface of a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/W1A22MZN"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_surface_y_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_surface_y_velocity. Grid y-axis component; orthogonal x-component is Land ice surface x velocity (BERVO:0003892).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice surface y velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003894 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003894">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003896"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Depth-averaged grid x-direction horizontal component of land ice velocity through the full thickness of a glacier or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0588"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_vertical_mean_x_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_vertical_mean_x_velocity. Grid x-axis component; orthogonal y-component is Land ice vertical mean y velocity (BERVO:0003895).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice vertical mean x velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003895 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003895">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003897"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Depth-averaged grid y-direction horizontal component of land ice velocity through the full thickness of a glacier or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0589"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_vertical_mean_y_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_vertical_mean_y_velocity. Grid y-axis component; orthogonal x-component is Land ice vertical mean x velocity (BERVO:0003894).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice vertical mean y velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003896 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003896">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid x-direction horizontal component of land ice velocity within a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0590"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_x_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_x_velocity. Orthogonal y-component is Land ice y velocity (BERVO:0003897). Grid x-axis component; distinct from geographic Eastward land ice velocity (BERVO:0003753).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice x velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003897 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003897">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
+        <obo:IAO_0000115>Grid y-direction horizontal component of land ice velocity within a glacier, ice cap, or ice sheet.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0591"/>
+        <oboInOwl:hasRelatedSynonym>land_ice_y_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: land_ice_y_velocity. Orthogonal x-component is Land ice x velocity (BERVO:0003896). Grid y-axis component; distinct from geographic Northward land ice velocity (BERVO:0003754).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Land ice y velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003898 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003898">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of graupel per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SNE4B1PP"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_graupel</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_graupel.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Atmosphere graupel mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003899 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003899">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of hail per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RK8QXV5P"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_hail</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_hail.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Atmosphere hail mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003900 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003900">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Combined vertically integrated mass of graupel and hail per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3RSDQDI5"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_graupel_and_hail</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_graupel_and_hail. Used for models or datasets that do not distinguish between graupel and hail.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Atmosphere graupel and hail mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003901 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003901">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003940"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of graupel per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0539"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_graupel_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_graupel_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air graupel mass fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003902 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003902">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003940"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of hail per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/XA00ZM9D"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_hail_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_hail_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air hail mass fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003903 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003903">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003940"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Combined mass of graupel and hail per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CV47QYMG"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_graupel_and_hail_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_graupel_and_hail_in_air. Used for models or datasets that do not distinguish between graupel and hail.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air graupel and hail mass fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003904 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003904">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of graupel deposited per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/362WBEIL"/>
+        <oboInOwl:hasRelatedSynonym>graupel_fall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: graupel_fall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Graupel fall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003905 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003905">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003928"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of graupel reaching a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/URHRK9PJ"/>
+        <oboInOwl:hasRelatedSynonym>graupel_fall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: graupel_fall_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Graupel fall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003906 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003906">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of hail deposited per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BVE62IX4"/>
+        <oboInOwl:hasRelatedSynonym>hail_fall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: hail_fall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Hail fall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003907 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003907">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003928"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of hail reaching a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IAT04RTI"/>
+        <oboInOwl:hasRelatedSynonym>hail_fall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: hail_fall_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Hail fall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003908 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003908">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Combined accumulated mass of graupel and hail deposited per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CVJJ589D"/>
+        <oboInOwl:hasRelatedSynonym>graupel_and_hail_fall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: graupel_and_hail_fall_amount. Used for models or datasets that do not distinguish between graupel and hail.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Graupel and hail fall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003909 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003909">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003928"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Combined downward mass flux of graupel and hail reaching a horizontal surface per unit area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/IQ1CJ6MN"/>
+        <oboInOwl:hasRelatedSynonym>graupel_and_hail_fall_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: graupel_and_hail_fall_flux. Used for models or datasets that do not distinguish between graupel and hail.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Graupel and hail fall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000890"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003910 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003910">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003904"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of graupel produced by stratiform (large-scale) clouds deposited per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/O01JGUWZ"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_graupel_fall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_graupel_fall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform graupel fall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003911 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003911">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003905"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of graupel produced by stratiform (large-scale) clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A13"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_graupel_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_graupel_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform graupel fall mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003912 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003912">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean effective radius of snow particles in convective clouds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/9M3C9WFF"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_convective_cloud_snow_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_convective_cloud_snow_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective cloud snow particle effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003913 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003913">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean effective radius of snow particles in stratiform (large-scale) clouds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/US3N6FMX"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_stratiform_cloud_snow_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_stratiform_cloud_snow_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform cloud snow particle effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003914 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003914">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean effective radius of graupel particles in stratiform (large-scale) clouds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/WSOOVDAH"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_stratiform_cloud_graupel_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_stratiform_cloud_graupel_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform cloud graupel particle effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001520"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003915 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003915">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Vertical heat flux per unit horizontal area entering sea water as a result of snow mass change through melting, sublimation, and fusion at the surface and base of the snow layer.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N208"/>
+        <oboInOwl:hasRelatedSynonym>heat_flux_into_sea_water_due_to_snow_thermodynamics</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: heat_flux_into_sea_water_due_to_snow_thermodynamics.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Heat flux into sea water due to snow thermodynamics</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000092"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003916 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003916">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003707"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Rate of change of surface snow mass per unit horizontal area caused by wind-driven drifting of snow off sea ice or land into open sea water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/NRYJFQUX"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_surface_snow_amount_due_to_drifting_into_sea</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_surface_snow_amount_due_to_drifting_into_sea.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Surface snow mass content tendency due to drifting into sea</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003917 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003917">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid and solid precipitation per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0452"/>
+        <rdfs:comment>CF standard name: precipitation_amount (not recorded as a synonym because Precipitation amount is the label of BERVO:0001908, the depth counterpart).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Precipitation mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003918 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003918">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid rainfall per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0408"/>
+        <rdfs:comment>CF standard name: rainfall_amount (not recorded as a synonym because Rainfall amount is the label of BERVO:0002273, the depth counterpart in mm, NVS.P07:CFSN0143).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Rainfall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003919 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003919">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid and solid precipitation from convective clouds per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0713"/>
+        <oboInOwl:hasRelatedSynonym>convective_precipitation_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_precipitation_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective precipitation mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003920 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003920">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003917"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid and solid precipitation from stratiform (large-scale) clouds per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A14"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_precipitation_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_precipitation_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform precipitation mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003921 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003921">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003918"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid rainfall from convective clouds per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0715"/>
+        <oboInOwl:hasRelatedSynonym>convective_rainfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_rainfall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective rainfall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003922 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003922">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003918"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated mass of liquid rainfall from stratiform (large-scale) clouds per unit horizontal surface area over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A16"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_rainfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_rainfall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform rainfall mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003923 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003923">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003261"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of liquid precipitation from convective clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/QGB4M1D0"/>
+        <oboInOwl:hasRelatedSynonym>convective_liquid_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_liquid_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective liquid precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003924 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003924">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003261"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of frozen precipitation (such as snow, graupel, hail, and cloud ice) from convective clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/1SPU7PRB"/>
+        <oboInOwl:hasRelatedSynonym>convective_solid_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_solid_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective solid precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003925 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003925">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003262"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of liquid precipitation from stratiform (large-scale) clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FL055RAQ"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_liquid_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_liquid_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform liquid precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003926 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003926">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003262"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of frozen precipitation (such as snow, graupel, hail, and cloud ice) from stratiform (large-scale) clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/77WJMSK1"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_solid_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_solid_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform solid precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003927 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003927">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003261"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Downward mass flux of precipitation from shallow convective clouds per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/R0PBU19R"/>
+        <oboInOwl:hasRelatedSynonym>shallow_convective_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: shallow_convective_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Shallow convective precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003928 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003928">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002964"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Total downward mass flux of frozen precipitation (such as snow, graupel, hail, and cloud ice) per unit horizontal area and time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/FK458IR2"/>
+        <oboInOwl:hasRelatedSynonym>solid_precipitation_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: solid_precipitation_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Solid precipitation mass flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003929 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003929">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001909"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Depth of liquid rainfall from convective clouds falling per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0717"/>
+        <oboInOwl:hasRelatedSynonym>convective_rainfall_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: convective_rainfall_rate.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective rainfall rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003930 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003930">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001909"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Depth of liquid rainfall from stratiform (large-scale) clouds falling per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A18"/>
+        <oboInOwl:hasRelatedSynonym>stratiform_rainfall_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stratiform_rainfall_rate.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform rainfall rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003931 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003931">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Liquid water equivalent depth of convective precipitation falling per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0555"/>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV11N3"/>
+        <oboInOwl:hasRelatedSynonym>convective_precipitation_rate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>lwe_convective_precipitation_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_convective_precipitation_rate (CF alias: convective_precipitation_rate, NVS.P07:CFV11N3).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Liquid water equivalent convective precipitation rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003932 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003932">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Liquid water equivalent depth of stratiform (large-scale) precipitation falling per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A5"/>
+        <oboInOwl:hasRelatedSynonym>lwe_stratiform_precipitation_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_stratiform_precipitation_rate.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Liquid water equivalent stratiform precipitation rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003933 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003933">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002965"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Liquid water equivalent depth of frozen precipitation (such as snow, graupel, hail, and cloud ice) falling per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KO9CYX0N"/>
+        <oboInOwl:hasRelatedSynonym>lwe_solid_precipitation_rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_solid_precipitation_rate.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Liquid water equivalent solid precipitation rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000503"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003934 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003934">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001908"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Liquid water equivalent depth of accumulated precipitation from convective clouds over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0563"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_convective_precipitation_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_thickness_of_convective_precipitation_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Liquid water equivalent convective precipitation depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003935 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003935">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001908"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Liquid water equivalent depth of accumulated precipitation from stratiform (large-scale) clouds over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A7"/>
+        <oboInOwl:hasRelatedSynonym>lwe_thickness_of_stratiform_precipitation_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: lwe_thickness_of_stratiform_precipitation_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Liquid water equivalent stratiform precipitation depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003936 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003936">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002273"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated depth of liquid rainfall from convective clouds over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0139"/>
+        <oboInOwl:hasRelatedSynonym>thickness_of_convective_rainfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: thickness_of_convective_rainfall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective rainfall depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003937 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003937">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002273"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Accumulated depth of liquid rainfall from stratiform (large-scale) clouds over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV15A31"/>
+        <oboInOwl:hasRelatedSynonym>thickness_of_stratiform_rainfall_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: thickness_of_stratiform_rainfall_amount.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform rainfall depth</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003938 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003938">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Vertically integrated mass of falling liquid precipitation (rain and drizzle) per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YVWVY414"/>
+        <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_liquid_precipitation</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: atmosphere_mass_content_of_liquid_precipitation.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Atmosphere liquid precipitation mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003939 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003939">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0003940"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of falling liquid precipitation (rain and drizzle) per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/57TUBKUQ"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_liquid_precipitation_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_liquid_precipitation_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air liquid precipitation mass fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003940 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003940">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of falling liquid and solid precipitation per unit mass of moist air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0541"/>
+        <oboInOwl:hasRelatedSynonym>mass_fraction_of_precipitation_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_fraction_of_precipitation_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air precipitation mass fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003941 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003941">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of falling raindrops per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2111"/>
+        <oboInOwl:hasRelatedSynonym>mass_concentration_of_rain_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_concentration_of_rain_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air rain mass concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003942 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003942">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Mass of falling drizzle droplets per unit volume of air.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/BBAD2117"/>
+        <oboInOwl:hasRelatedSynonym>mass_concentration_of_drizzle_in_air</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: mass_concentration_of_drizzle_in_air.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Air drizzle mass concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001521"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003943 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003943">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean effective radius of raindrops in convective clouds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/79GTEIUB"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_convective_cloud_rain_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_convective_cloud_rain_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Convective cloud raindrop effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003944 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003944">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Area-weighted mean effective radius of raindrops in stratiform (large-scale) clouds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/UZ0ESYPD"/>
+        <oboInOwl:hasRelatedSynonym>effective_radius_of_stratiform_cloud_rain_particles</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: effective_radius_of_stratiform_cloud_rain_particles.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Stratiform cloud raindrop effective radius</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003945 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003945">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Count of days within a reporting period on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N13"/>
+        <oboInOwl:hasRelatedSynonym>number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: number_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold. Above-threshold counterpart to Number of dry days (BERVO:0002212).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Number of days with precipitation above threshold</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003946 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003946">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Number of consecutive days on which liquid water equivalent precipitation depth exceeds a specified threshold.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N24"/>
+        <oboInOwl:hasRelatedSynonym>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: spell_length_of_days_with_lwe_thickness_of_precipitation_amount_above_threshold.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Wet spell length above precipitation threshold</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_has_unit>d</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003947 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003947">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Number of consecutive days on which liquid water equivalent precipitation depth remains below a specified threshold.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV13N25"/>
+        <oboInOwl:hasRelatedSynonym>spell_length_of_days_with_lwe_thickness_of_precipitation_amount_below_threshold</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: spell_length_of_days_with_lwe_thickness_of_precipitation_amount_below_threshold.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Dry spell length below precipitation threshold</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_has_unit>d</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003948 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003948">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Categorical classification of the dominant precipitation phase or hydrometeor type (such as rain, freezing rain, snow, sleet, or hail) occurring at the surface.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PLCZ2YQA"/>
+        <oboInOwl:hasRelatedSynonym>predominant_precipitation_type_at_surface</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: predominant_precipitation_type_at_surface. CF leaves the categorical string values unstandardised.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Predominant precipitation type at surface</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003949 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003949">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Heat flux per unit horizontal area carried into sea water by rainfall, calculated relative to rainfall entering the sea at zero degrees Celsius as the product of rainfall mass flux, specific heat capacity, and rainfall temperature.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N597"/>
+        <oboInOwl:hasRelatedSynonym>temperature_flux_due_to_rainfall_expressed_as_heat_flux_into_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: temperature_flux_due_to_rainfall_expressed_as_heat_flux_into_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Heat flux into sea water due to rainfall</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000092"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003950 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003950">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Equivalent salt mass flux per unit horizontal area that would produce the same change in sea surface salinity as the freshwater dilution caused by rainfall.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N796"/>
+        <oboInOwl:hasRelatedSynonym>virtual_salt_flux_into_sea_water_due_to_rainfall</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: virtual_salt_flux_into_sea_water_due_to_rainfall.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Virtual salt mass flux into sea water due to rainfall</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000435"/>
+        <bervo:BERVO_has_unit>kg{salt}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003951 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003951">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area transferred to the atmosphere by combined surface evaporation and plant transpiration over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/M1O8Y5W6"/>
+        <oboInOwl:hasRelatedSynonym>water_evapotranspiration_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_evapotranspiration_amount. Flux-rate counterpart is Evapotranspiration mass flux (BERVO:0002988, kg.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Evapotranspiration mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003952 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003952">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area that would be transferred to the atmosphere by evapotranspiration over a time period given an unlimited water supply.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/15A7IU51"/>
+        <oboInOwl:hasRelatedSynonym>water_potential_evapotranspiration_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_potential_evapotranspiration_amount. Distinct from Potential evapotranspiration (BERVO:0001948, depth rate in mm.d-1); this term is mass per unit area accumulated over a period.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Potential evapotranspiration mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003953 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003953">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Accumulated mass of water per unit horizontal surface area transferred to the atmosphere via plant transpiration over a time period.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0094"/>
+        <oboInOwl:hasRelatedSynonym>transpiration_amount</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: transpiration_amount. Flux-rate counterpart is Transpiration mass flux (BERVO:0002989, kg.m-2.s-1).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Transpiration mass amount</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003954 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003954">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
+        <obo:IAO_0000115>Upward latent heat flux per unit horizontal area transferred from vegetation to the atmosphere by plant transpiration.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5E2BOV5V"/>
+        <oboInOwl:hasRelatedSynonym>upward_latent_heat_flux_into_air_due_to_transpiration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: upward_latent_heat_flux_into_air_due_to_transpiration.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Upward latent heat flux due to transpiration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000792"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003955 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003955">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Stomatal diffusive resistance to water vapor transpiration under the assumption that leaf stomata are fully open.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/PHH3JJQE"/>
+        <oboInOwl:hasRelatedSynonym>stomatal_resistance_to_transpiration_assuming_fully_open</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: stomatal_resistance_to_transpiration_assuming_fully_open. Leaf-level stomatal resistance (Shuttleworth 2012); distinct from canopy-integrated Canopy minimum stomatal resistance (BERVO:0000526).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Minimum stomatal resistance to transpiration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000540"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000252"/>
+        <bervo:BERVO_has_unit>s.m-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000201"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003956 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003956">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Combined mass flux of water in all phases per unit horizontal area entering sea water from river discharge and net downward surface water exchange.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N804"/>
+        <oboInOwl:hasRelatedSynonym>water_flux_into_sea_water_from_rivers_and_surface_downward_water_flux</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: water_flux_into_sea_water_from_rivers_and_surface_downward_water_flux.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Water mass flux into sea water from rivers and surface</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003957 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003957">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Sign-inverted mass flux of water in all phases per unit horizontal area from river discharge into sea water, negative for inflow to the ocean.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV10N19"/>
+        <oboInOwl:hasRelatedSynonym>minus_one_times_water_flux_into_sea_water_from_rivers</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: minus_one_times_water_flux_into_sea_water_from_rivers.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Sign-reversed water mass flux into sea water from rivers</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003958 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003958">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Equivalent salt mass flux per unit horizontal area that would produce the same change in sea surface salinity as freshwater inflow from rivers.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N798"/>
+        <oboInOwl:hasRelatedSynonym>virtual_salt_flux_into_sea_water_from_rivers</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: virtual_salt_flux_into_sea_water_from_rivers.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Virtual salt mass flux into sea water from rivers</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>kg{salt}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003959 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003959">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Heat flux per unit horizontal area carried into sea water by land runoff (surface runoff and subsurface drainage) and meltwater from sea ice and icebergs, calculated relative to water entering the sea at zero degrees Celsius.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF12N598"/>
+        <oboInOwl:hasRelatedSynonym>temperature_flux_due_to_runoff_expressed_as_heat_flux_into_sea_water</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: temperature_flux_due_to_runoff_expressed_as_heat_flux_into_sea_water.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Heat flux into sea water due to runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000273"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>W.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000092"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003960 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003960">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean carbon molar content per unit horizontal area caused by land runoff (surface runoff and subsurface drainage) and marine sediment dissolution.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N103"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_carbon_due_to_runoff_and_sediment_dissolution</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_carbon_due_to_runoff_and_sediment_dissolution.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean carbon molar content tendency due to runoff and sediment dissolution</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_has_unit>mol{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003961 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003961">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean inorganic carbon molar content per unit horizontal area caused by land runoff (surface runoff and subsurface drainage) and marine sediment dissolution.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RC6GMP96"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_inorganic_carbon_due_to_runoff_and_sediment_dissolution</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_inorganic_carbon_due_to_runoff_and_sediment_dissolution.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean inorganic carbon molar content tendency due to runoff and sediment dissolution</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_has_unit>mol{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001414"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003962 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003962">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean organic carbon molar content per unit horizontal area caused by land runoff (surface runoff and subsurface drainage) and marine sediment dissolution.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/OTMMR1LR"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_organic_carbon_due_to_runoff_and_sediment_dissolution</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_organic_carbon_due_to_runoff_and_sediment_dissolution.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean organic carbon molar content tendency due to runoff and sediment dissolution</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_has_unit>mol{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003963 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003963">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved organic carbon molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/KR9GRUEM"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_dissolved_organic_carbon_due_to_runoff</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_dissolved_organic_carbon_due_to_runoff.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean dissolved organic carbon molar content tendency due to runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>mol{C}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000097"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003964 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003964">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved inorganic nitrogen molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/5XS85QIP"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_dissolved_inorganic_nitrogen_due_to_runoff</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_dissolved_inorganic_nitrogen_due_to_runoff.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean dissolved inorganic nitrogen molar content tendency due to runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>mol{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000048"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003965 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003965">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved organic nitrogen molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6H98IAFV"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_dissolved_organic_nitrogen_due_to_runoff</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_dissolved_organic_nitrogen_due_to_runoff.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean dissolved organic nitrogen molar content tendency due to runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>mol{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000100"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003966 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003966">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean dissolved inorganic silicon molar content per unit horizontal area caused by terrestrial river runoff.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/I50YNMD0"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_dissolved_inorganic_silicon_due_to_runoff</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_dissolved_inorganic_silicon_due_to_runoff.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean dissolved inorganic silicon molar content tendency due to runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>mol{Si}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000617"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003967 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003967">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean elemental nitrogen molar content per unit horizontal area caused by atmospheric deposition, biological nitrogen fixation, and land runoff (surface runoff and subsurface drainage).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N116"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_deposition_and_fixation_and_runoff</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_elemental_nitrogen_due_to_deposition_and_fixation_and_runoff.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean nitrogen molar content tendency due to deposition, fixation, and runoff</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_has_unit>mol{N}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0003968 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0003968">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
+        <obo:IAO_0000115>Rate of change of vertically integrated ocean iron molar content per unit horizontal area caused by atmospheric deposition, land runoff (surface runoff and subsurface drainage), and marine sediment dissolution.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N119"/>
+        <oboInOwl:hasRelatedSynonym>tendency_of_ocean_mole_content_of_iron_due_to_deposition_and_runoff_and_sediment_dissolution</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>CF standard name: tendency_of_ocean_mole_content_of_iron_due_to_deposition_and_runoff_and_sediment_dissolution.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ocean iron molar content tendency due to deposition, runoff, and sediment dissolution</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_has_unit>mol{Fe}.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000734"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000182"/>
     </Class>
     
 
@@ -89640,7 +91486,7 @@
     <!-- https://w3id.org/bervo/BERVO_8001449 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001449">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
         <obo:IAO_0000115>Ice floating in the sea formed by the freezing of seawater, distinct from icebergs calved from land ice.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 4</rdfs:comment>
         <rdfs:label>Sea ice</rdfs:label>
@@ -90636,6 +92482,71 @@
         <oboInOwl:hasRelatedSynonym>Pheopigment</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 14</rdfs:comment>
         <rdfs:label>Phaeopigment</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001520 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001520">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <obo:IAO_0000115>Soft, white opaque snow pellets formed when supercooled water droplets freeze onto falling snow crystals through riming.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Snow pellets</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Soft hail</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:comment>Following the AMS Glossary, CF treats graupel as often indistinguishable from very small soft hail except when the convention that hail has a diameter greater than 5 mm is adopted (using graupel names for diameters less than 5 mm).</rdfs:comment>
+        <rdfs:label>Graupel</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001521 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001521">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+        <obo:IAO_0000115>Liquid precipitation consisting of fine, closely spaced water droplets with diameters typically in the range 0.2 to 0.5 mm.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Drizzle</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001522 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001522">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+        <obo:IAO_0000115>Large mass of freshwater ice calved from a glacier or ice shelf and floating freely in open water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Iceberg</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001523 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001523">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000027"/>
+        <obo:IAO_0000115>Ice floating on water, encompassing sea ice, frozen lake water, floating ice shelves, and icebergs.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Floating ice</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001524 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001524">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001523"/>
+        <obo:IAO_0000115>Thick floating platform of glacial ice extending seaward from a grounded land ice sheet or glacier.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Floating ice shelf</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 11 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 15</rdfs:comment>
+        <rdfs:label>Ice shelf</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
