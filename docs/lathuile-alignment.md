@@ -49,7 +49,9 @@ to existing BERVO terms:
 - **Ancillary / BADM & controlled vocabularies:** Nearly all scientific rows in
   `Ancdecode.xls` — soil texture (`CLAY_PERC`, `SAND_PERC`, `SILT_PERC`, `ROCK_PERC` →
   `BERVO:0002038`), `SOIL_WATER_CAP` (`BERVO:0002170`), `SOIL_BD` (`BERVO:0001535`),
-  `SOIL_C`/`SOIL_N`/`SOIL_PH_*`, `SOIL_DEPTH` (`BERVO:0002037`), `DEP_N_*`
+  `SOIL_C`/`SOIL_N`/`SOIL_PH_*`, `SOIL_DEPTH` (`BERVO:0002037`), `SOIL_THICKNESS`
+  (`BERVO:0000975` Thickness of soil layer, broadened with `Parents = Soil variable` and
+  `m|cm`), `DEP_N_*`
   (`BERVO:0002348`–`0002350`), foliar/litter/root/wood C and N (`BERVO:0002339`–`0002340`),
   `LMA` (`BERVO:0002185`), phenology event dates (`BUDBK`, `COT`, `FLOWER`, `LEAFFULL`,
   `LEAFOFF`, `LEAFSEN` → `BERVO:0002352` + `BERVO:8001195`–`8001200`), stand age (`ASA`,
@@ -67,35 +69,34 @@ Eight supporting concepts (`BERVO:8001525`–`BERVO:8001532`) were added to cove
 gap-filling and evapotranspiration/conductance methods, diurnal aggregation windows, and
 moving-window averages:
 
-| BERVO term | ID | Parent | Role in La Thuile |
-| --- | --- | --- | --- |
-| Artificial neural network gap-filling | `BERVO:8001525` | Gap-filling method | ANN gap-filling (Papale & Valentini 2003); `NEE_f_delta`, `GPP_f_delta` (`ANN - MDS`) |
-| Penman method | `BERVO:8001526` | Method | `Epot_viaRn`, `Epot_viaLE_H`, `Epot_viaRg`, `Epot_f` |
-| Priestley-Taylor method | `BERVO:8001527` | Method | `EpotPT_viaRn`, `EpotPT_viaLE_H`, `EpotPT_day_viaRn` |
-| Penman-Monteith method | `BERVO:8001528` | Method | Inverted for `gsurf_viaRn`, `gsurf_viaLE_H`, `gsurf_viaRg`, `gsurf_f` |
-| Morning | `BERVO:8001529` | Daytime | `*_mor_f` (09:00–11:00 local time) |
-| Afternoon | `BERVO:8001530` | Daytime | `*_aft_f` (13:00–15:00 local time) |
-| Midnight | `BERVO:8001531` | Nighttime | `NEE_midnight_f` (23:00–01:00 local time) |
-| Running mean | `BERVO:8001532` | Mean | `Precip8`/`30`/`60`, `wbal_act8`/`30`/`60` |
+| BERVO term | ID | Parent | Cross-reference | Role in La Thuile |
+| --- | --- | --- | --- | --- |
+| Artificial neural network gap-filling | `BERVO:8001525` | Gap-filling method | | ANN gap-filling (Papale & Valentini 2003); `NEE_f_delta`, `GPP_f_delta` (`ANN - MDS`) |
+| Penman method | `BERVO:8001526` | Method | | `Epot_viaRn`, `Epot_viaLE_H`, `Epot_viaRg`, `Epot_f` |
+| Priestley-Taylor method | `BERVO:8001527` | Method | | `EpotPT_viaRn`, `EpotPT_viaLE_H`, `EpotPT_day_viaRn` |
+| Penman-Monteith method | `BERVO:8001528` | Method | | Inverted for `gsurf_viaRn`, `gsurf_viaLE_H`, `gsurf_viaRg`, `gsurf_f` |
+| Morning | `BERVO:8001529` | Daytime | `NCIT:C64934` | `*_mor_f` (09:00–11:00 local time) |
+| Afternoon | `BERVO:8001530` | Daytime | `NCIT:C64935` | `*_aft_f` (13:00–15:00 local time) |
+| Midnight | `BERVO:8001531` | Nighttime | | `NEE_midnight_f` (23:00–01:00 local time) |
+| Running mean | `BERVO:8001532` | Mean | `OBI:0200056` | `Precip8`/`30`/`60`, `wbal_act8`/`30`/`60` |
 
 ## New variables added
 
-Eleven variable terms (`BERVO:0004343`–`BERVO:0004353`) were added for La Thuile's derived
+Ten variable terms (`BERVO:0004343`–`BERVO:0004352`) were added for La Thuile's derived
 hydrological, ecophysiological, and ancillary quantities that had no direct equivalent in BERVO:
 
 | La Thuile codes | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `wbal_clim` | Climatic water balance (`BERVO:0004343`) | Hydrology variable | `mm\|mm.d-1\|mm.a-1` |
-| `wbal_act`, `wbal_act8`/`30`/`60` | Actual water balance (`BERVO:0004344`) | Hydrology variable | `mm\|mm.d-1\|mm.a-1` |
+| `wbal_clim` | Climatic water balance (`BERVO:0004343`) | Soil and water variable | `mm\|mm.d-1\|mm.a-1` |
+| `wbal_act`, `wbal_act8`/`30`/`60` | Actual water balance (`BERVO:0004344`) | Soil and water variable | `mm\|mm.d-1\|mm.a-1` |
 | `wdef_cum` | Cumulative water deficit (`BERVO:0004345`) | Soil and water variable | `mm` |
-| `WUE_GPP`, `a_GPP_Ecov` | Ecosystem water use efficiency (`BERVO:0004346`) | Surface flux variable | `umol{CO2}.mmol-1{H2O}\|g{C}.kg-1{H2O}` |
-| `WUE_NEE`, `a_NEE_Ecov` | Net ecosystem water use efficiency (`BERVO:0004347`) | Surface flux variable | `umol{CO2}.mmol-1{H2O}\|g{C}.kg-1{H2O}` |
-| `RUE_GPP`, `a_GPP_Rg` | Ecosystem radiation use efficiency (`BERVO:0004348`) | Canopy radiation variable | `g{C}.MJ-1\|umol{CO2}.J-1` |
-| `RUE_NEE`, `a_NEE_Rg` | Net ecosystem radiation use efficiency (`BERVO:0004349`) | Canopy radiation variable | `g{C}.MJ-1\|umol{CO2}.J-1` |
-| `gsurf_f`, `gsurf_via*`, `gsurf_mor/mid/aft_f` | Surface conductance (`BERVO:0004350`) | Land surface variable | `mmol{H2O}.m-2.s-1\|m.s-1` |
+| `WUE_GPP`, `a_GPP_Ecov` | Ecosystem water use efficiency (`BERVO:0004346`) | Ecology variable | `umol{CO2}.mmol-1{H2O}\|g{C}.kg-1{H2O}` |
+| `WUE_NEE`, `a_NEE_Ecov` | Net ecosystem water use efficiency (`BERVO:0004347`) | Ecology variable | `umol{CO2}.mmol-1{H2O}\|g{C}.kg-1{H2O}` |
+| `RUE_GPP`, `a_GPP_Rg` | Ecosystem radiation use efficiency (`BERVO:0004348`) | Ecology variable | `g{C}.MJ-1\|umol{CO2}.J-1` |
+| `RUE_NEE`, `a_NEE_Rg` | Net ecosystem radiation use efficiency (`BERVO:0004349`) | Ecology variable | `g{C}.MJ-1\|umol{CO2}.J-1` |
+| `gsurf_f`, `gsurf_via*`, `gsurf_mor/mid/aft_f` | Surface conductance (`BERVO:0004350`) | Land surface variable | `mmol{H2O}.m-2.s-1` |
 | `Drain`, `Drain_hWHC` | Soil water drainage (`BERVO:0004351`) | Soil and water variable | `mm\|mm.d-1\|mm.a-1` |
-| `SOIL_THICKNESS` | Soil layer thickness (`BERVO:0004352`) | Soil variable | `m\|cm` |
-| `CR_PROD` | Coarse root net primary production (`BERVO:0004353`) | Belowground net primary production | `g.m-2.a-1\|g{C}.m-2.a-1` |
+| `CR_PROD` | Coarse root net primary production (`BERVO:0004352`) | Belowground net primary production | `g.m-2.a-1\|g{C}.m-2.a-1` |
 
 ## Flux/met datumtype mapping (`NewHourly.xls`, `NewDaily.xls`, `NewDatumTypes.xls`)
 
@@ -165,7 +166,21 @@ resolves to a BERVO variable plus optional processing/temporal concepts:
 - **Whole-surface vs. canopy-only conductance (`BERVO:0004350` vs. `BERVO:0002706`).**
   Penman-Monteith inversion of eddy covariance fluxes (`gsurf_*`) yields the bulk conductance of the
   entire land surface (canopy and soil/substrate combined), which is broader than vegetation-only
-  `Canopy conductance` (`BERVO:0002706`).
+  `Canopy conductance` (`BERVO:0002706`). Both terms are restricted to molar-basis conductance
+  (`mmol{H2O}.m-2.s-1`), matching `NewHourly.xls` / `NewDaily.xls` and `BERVO:0002706`'s convention
+  that velocity-basis conductance (`m.s-1`) would be a separate term.
+- **Reusing `Thickness of soil layer` (`BERVO:0000975`) and `Tree ring width` (`BERVO:0002443`).**
+  In `Ancdecode.xls`, `SOIL_THICKNESS` ("Soil layer thickness", `m`, with `Depth` and `Horizon`
+  parameters) denotes the thickness of an individual soil layer rather than the full profile
+  (`SOIL_DEPTH` → `BERVO:0002037`), so it maps onto existing `Thickness of soil layer`
+  (`BERVO:0000975`, broadened with `Parents = Soil variable` and `m|cm`) rather than minting a
+  duplicate. `WOOD_INCR<n>` ("Wood radial increment", `mm`, reported per individual year over
+  20–30 years) maps to `Tree ring width` (`BERVO:0002443`, `mm`), which defines the annual radial
+  growth increment of stem wood.
+- **Specification confirmations.** `NewHourly.xls` explicitly defines `Epot_viaRg` as "Potential
+  evapotranspiration after Penman: Rn-G approximated by 0.85*Rg" (and all `EpotPT_*` columns as
+  Priestley-Taylor), and `NewDaily.xls` explicitly specifies the diurnal windows `morning (9-11)`,
+  `midday (11-13)`, `afternoon (13-15)`, and `midnight (11pm-1am)`.
 - **Unmapped columns.** Time-coordinate columns (`Year`, `DoY`, `Time`, `DTIME`), quality and
   derivation flags (`*_fqc`, `*_fqcOK`, `*_qcOK`, `NEE_GPP_qc*`, `Epot_flag`, `gsurf_flag` →
   `BERVO:8000563` Quality control flag), linear-regression intercepts (`b_GPP_Ecov`, `b_NEE_Ecov`,
