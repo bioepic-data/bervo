@@ -78744,6 +78744,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004343 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004343">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Difference between precipitation and potential evapotranspiration over a specified period, expressed as an equivalent depth of liquid water per unit area, with positive values indicating a climatic water surplus and negative values indicating a deficit.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>wbal_clim</oboInOwl:hasRelatedSynonym>
@@ -78767,6 +78768,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004344 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004344">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Difference between precipitation and actual evapotranspiration over a specified period, expressed as an equivalent depth of liquid water per unit area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>wbal_act</oboInOwl:hasRelatedSynonym>
@@ -78791,6 +78793,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004345">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Running cumulative excess of evapotranspiration over precipitation accumulated from zero at the start of a specified period, expressed as an equivalent depth of liquid water per unit area.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>wdef_cum</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
@@ -78811,7 +78814,6 @@
     <!-- https://w3id.org/bervo/BERVO_0004346 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004346">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Ratio of ecosystem gross primary production to ecosystem evapotranspiration over a specified period, representing carbon fixed per unit of water lost to the atmosphere.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>WUE_GPP</oboInOwl:hasRelatedSynonym>
@@ -78834,7 +78836,6 @@
     <!-- https://w3id.org/bervo/BERVO_0004347 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004347">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000039"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Ratio of net ecosystem exchange of carbon dioxide to ecosystem evapotranspiration over a specified period.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>WUE_NEE</oboInOwl:hasRelatedSynonym>
@@ -78856,7 +78857,6 @@
     <!-- https://w3id.org/bervo/BERVO_0004348 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004348">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000029"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Ratio of ecosystem gross primary production to incident global shortwave radiation over a specified period, expressed as carbon fixed per unit of incoming solar energy.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RUE_GPP</oboInOwl:hasRelatedSynonym>
@@ -78870,8 +78870,8 @@
         <bervo:BERVO_has_unit>g{C}.MJ-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{CO2}.J-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
     </Class>
     
 
@@ -78879,7 +78879,6 @@
     <!-- https://w3id.org/bervo/BERVO_0004349 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004349">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000029"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
         <obo:IAO_0000115>Ratio of net ecosystem exchange of carbon dioxide to incident global shortwave radiation over a specified period.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RUE_NEE</oboInOwl:hasRelatedSynonym>
@@ -78891,8 +78890,8 @@
         <bervo:BERVO_has_unit>g{C}.MJ-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{CO2}.J-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000115"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
     </Class>
     
 
