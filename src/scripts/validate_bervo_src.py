@@ -26,6 +26,24 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_TEMPLATE = REPO_ROOT / "src" / "ontology" / "bervo-src.csv"
+DEFAULT_RETIRED_IDS = REPO_ROOT / "src" / "ontology" / "bervo-retired-ids.tsv"
+
+
+def load_retired_ids(path: Path) -> dict[str, str]:
+    """Return ``{curie: reason}`` from a retired-IDs TSV, or ``{}`` if absent."""
+    if not path.exists():
+        return {}
+    retired: dict[str, str] = {}
+    with path.open(encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(
+            (line for line in handle if line.strip() and not line.lstrip().startswith("#")),
+            delimiter="\t",
+        )
+        for row in reader:
+            term_id = (row.get("id") or "").strip()
+            if term_id:
+                retired[term_id] = (row.get("reason") or "").strip()
+    return retired
 
 
 def _normalise_label(label: str) -> str:
@@ -302,11 +320,19 @@ def read_template(path: Path) -> tuple[list[str], list[str], list[list[str]]]:
     return rows[0], rows[1], rows[2:]
 
 
-def validate(path: Path, *, verbose: bool = False) -> Report:
+def validate(
+    path: Path,
+    *,
+    verbose: bool = False,
+    retired_ids_path: Path | None = None,
+) -> Report:
     report = Report()
     header, types, data = read_template(path)
     width = len(header)
     index = {name: i for i, name in enumerate(header)}
+    retired_ids = load_retired_ids(
+        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED_IDS.name
+    )
 
     if len(types) != width:
         report.error(2, f"ROBOT type row has {len(types)} fields but the header has {width}")
@@ -364,6 +390,10 @@ def validate(path: Path, *, verbose: bool = False) -> Report:
             report.error(line, f"duplicate ID {term_id} (first seen on row {ids[term_id]})")
         else:
             ids[term_id] = line
+            if term_id in retired_ids:
+                reason = retired_ids[term_id]
+                detail = f" ({reason})" if reason else ""
+                report.error(line, f"retired ID {term_id} must not be reused{detail}")
             if not NUMERIC_ID.match(term_id) and term_id not in MNEMONIC_IDS | EXTERNAL_PROPERTY_IDS:
                 report.error(
                     line,
