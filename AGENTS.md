@@ -119,8 +119,8 @@ Columns that carry ontology semantics:
 | `replaced_by` | `AI IAO:0100001` | The ID of the term that supersedes an obsoleted one. Must name an existing term. |
 
 Remaining columns are provenance and curation bookkeeping. Two of them matter more than
-that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 3,162 terms
-(56%)**, recording the model parameter and source file a term came from. `just find`
+that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 5,808 terms
+(30%)**, recording the model parameter and source file a term came from. `just find`
 searches both, so a request phrased in model terms (`just find "Eco_NetRad_col"`) resolves
 directly, and a term's EcoSIM source file predicts its `Category` for 33 of the 35 files.
 See the "EcoSIM provenance" section of the `bervo-terms` skill.
@@ -230,9 +230,9 @@ Numeric IDs are 7 digits, allocated in blocks by term kind:
 
 | Block | Range | Kind | Approx. count |
 | --- | --- | --- | --- |
-| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~2,077 |
-| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,031 |
-| `9xxxxxx` | `BERVO:9000000`–`BERVO:9999999` | Grouping classes | ~45 |
+| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~4,240 |
+| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,505 |
+| `9xxxxxx` | `BERVO:9000000`–`BERVO:9999999` | Grouping classes | ~53 |
 
 A grouping of concepts takes an `8xxxxxx` ID, like the concepts it groups: `Mineral`
 (`BERVO:8000720`), `Ratio` (`BERVO:8000245`), and the soil classification groupings
@@ -257,11 +257,14 @@ relation reused under its own ID goes in `EXTERNAL_PROPERTY_IDS` instead; `part 
 **To allocate a new ID**, take the next unused, non-retired number in the appropriate block:
 
 ```bash
-just next-id 0          # next free variable ID (max + 1, skipping retired IDs)
+just next-id 0          # next free variable ID (max + 1 across CSV and retired list)
 just next-id 8          # next free concept ID
 just next-id 9          # next free grouping class ID
-just next-id 8 --fill   # opt-in: lowest unused, non-retired ID in the block
+just next-id 8 --fill   # opt-in: lowest unused, non-retired ID (deliberate gap reclamation only)
 ```
+
+Use the default (`max + 1`) for all routine term additions; `--fill` is reserved for
+deliberate gap reclamation when a curator wants to backfill unused interior IDs.
 
 Never reuse an ID, even for a term that was removed. Obsolete terms stay in the template
 with an `obsolete ` label prefix, `obsolete` set to `true`, no `Category` or `Parents`,

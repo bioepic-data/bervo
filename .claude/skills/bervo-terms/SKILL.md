@@ -31,10 +31,11 @@ duplicate and near-duplicate terms are the hardest problem to unwind later.
    | `8xxxxxx` | Concepts — units, qualifiers, attributes, contexts, materials | `just next-id 8` |
    | `9xxxxxx` | Grouping classes — organisational parents | `just next-id 9` |
 
-   `just next-id` skips retired IDs recorded in `src/ontology/bervo-retired-ids.tsv`; pass
-   `--fill` (e.g. `just next-id 8 --fill`) to take the lowest unused, non-retired ID in a
-   block instead of `max + 1`. When a newly proposed row is dropped during review, record
-   its ID in `src/ontology/bervo-retired-ids.tsv`.
+   `just next-id` returns `max + 1` across both `bervo-src.csv` and
+   `src/ontology/bervo-retired-ids.tsv`; use the default for all routine term additions.
+   Pass `--fill` (e.g. `just next-id 8 --fill`) only for deliberate gap reclamation when
+   a curator wants to backfill unused interior IDs. When a newly proposed row is dropped
+   during review, record its ID in `src/ontology/bervo-retired-ids.tsv`.
 
    If you are unsure whether something is a variable or a concept: a *variable* is
    something a model reports or consumes as a number over time; a *concept* is
