@@ -601,9 +601,9 @@ variant in `contexts` or `qualifiers`.
 | `ROOT_CN_RATIO` | `BERVO:0002055` Plant tissue carbon to nitrogen mass ratio | legacy, variant in contexts or qualifiers |
 | `ROOT_DEPTH` | `BERVO:0002351` Rooting depth | current standard |
 | `ROOT_N` | `BERVO:0002340` Plant tissue nitrogen content | legacy, variant in contexts or qualifiers |
-| `ROOT_PROD_CRS` | `BERVO:0002342` Belowground net primary production | legacy, variant in contexts or qualifiers |
-| `ROOT_PROD_FINE` | `BERVO:0002342` Belowground net primary production | legacy, variant in contexts or qualifiers |
-| `ROOT_PROD_TOT` | `BERVO:0002342` Belowground net primary production | legacy, variant in contexts or qualifiers |
+| `ROOT_PROD_CRS` | `BERVO:0004352` Coarse root net primary production | legacy |
+| `ROOT_PROD_FINE` | `BERVO:0003541` Fine root net primary production | legacy |
+| `ROOT_PROD_TOT` | `BERVO:0002342` Belowground net primary production | legacy |
 | `SA` | `BERVO:0002336` Stand age | current standard |
 | `SITE_SNOW_COVER_DAYS` | `BERVO:0002333` Annual snow cover duration | current standard |
 | `SNAG_MASS` | `BERVO:0001970` Vegetation biomass | legacy, variant in contexts or qualifiers |
