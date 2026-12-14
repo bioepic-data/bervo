@@ -25,9 +25,11 @@ VALID_BLOCKS = (0, 8, 9)
 NUMERIC_ID = re.compile(r"^BERVO:(\d{7})$")
 
 
-def load_retired_ids(path: Path) -> dict[str, str]:
+def load_retired_ids(path: Path, *, must_exist: bool = False) -> dict[str, str]:
     """Return ``{curie: reason}`` from a retired-IDs TSV, or ``{}`` if absent."""
     if not path.exists():
+        if must_exist:
+            raise FileNotFoundError(f"retired-IDs file does not exist: {path}")
         return {}
     retired: dict[str, str] = {}
     with path.open(encoding="utf-8", newline="") as handle:
@@ -35,6 +37,10 @@ def load_retired_ids(path: Path) -> dict[str, str]:
             (line for line in handle if line.strip() and not line.lstrip().startswith("#")),
             delimiter="\t",
         )
+        if reader.fieldnames != ["id", "date", "reason"]:
+            raise ValueError(
+                f"{path} must start with an 'id\\tdate\\treason' header, got {reader.fieldnames!r}"
+            )
         for row in reader:
             term_id = (row.get("id") or "").strip()
             if term_id:
@@ -53,6 +59,7 @@ def next_id(
     if block not in VALID_BLOCKS:
         raise ValueError("block must be 0 (variables), 8 (concepts), or 9 (groupings)")
 
+    explicit_retired = retired_path is not None
     if retired_path is None:
         retired_path = template.parent / DEFAULT_RETIRED.name
 
@@ -67,7 +74,7 @@ def next_id(
         if match and int(match.group(1)) // 1_000_000 == block:
             taken.add(int(match.group(1)))
 
-    for term_id in load_retired_ids(retired_path):
+    for term_id in load_retired_ids(retired_path, must_exist=explicit_retired):
         match = NUMERIC_ID.fullmatch(term_id)
         if match and int(match.group(1)) // 1_000_000 == block:
             taken.add(int(match.group(1)))

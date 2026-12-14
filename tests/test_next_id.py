@@ -109,17 +109,31 @@ class NextIdTests(unittest.TestCase):
             report.errors,
         )
 
-    def test_repo_retired_ids_are_well_formed_and_unique(self):
+    def test_repo_retired_ids_invariants(self):
         lines = [
             line for line in nid.DEFAULT_RETIRED.read_text(encoding="utf-8").splitlines()
             if line.strip() and not line.lstrip().startswith("#")
         ]
-        ids = [line.split("\t")[0].strip() for line in lines[1:]]
+        self.assertEqual(lines[0].split("\t"), ["id", "date", "reason"])
+        rows = [line.split("\t") for line in lines[1:]]
+        ids = [r[0].strip() for r in rows]
         self.assertEqual(len(ids), len(set(ids)), "duplicate IDs in bervo-retired-ids.tsv")
+        self.assertEqual(ids, sorted(ids), "bervo-retired-ids.tsv must be sorted by ID")
+        for r in rows:
+            self.assertEqual(len(r), 3, f"expected 3 columns: {r!r}")
+            self.assertRegex(r[0].strip(), r"^BERVO:\d{7}$")
+            self.assertTrue(r[2].strip(), f"empty reason for {r[0]}")
         retired = nid.load_retired_ids(nid.DEFAULT_RETIRED)
-        self.assertEqual(len(retired), 60)
-        for term_id in retired:
-            self.assertRegex(term_id, r"^BERVO:\d{7}$")
+        self.assertGreaterEqual(len(retired), 60)
+        with nid.DEFAULT_TEMPLATE.open(encoding="utf-8", newline="") as handle:
+            live_ids = {r[0].strip() for r in list(csv.reader(handle))[2:] if r}
+        self.assertEqual(set(retired) & live_ids, set())
+
+    def test_explicit_missing_retired_path_raises(self):
+        tpl = self.write_csv(["BERVO:0000000"])
+        missing = self.tmp / "does-not-exist.tsv"
+        with self.assertRaises(FileNotFoundError):
+            nid.next_id(0, template=tpl, retired_path=missing)
 
 
 if __name__ == "__main__":

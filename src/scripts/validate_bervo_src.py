@@ -319,7 +319,8 @@ def validate(
     width = len(header)
     index = {name: i for i, name in enumerate(header)}
     retired_ids = load_retired_ids(
-        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED.name
+        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED.name,
+        must_exist=retired_ids_path is not None,
     )
 
     if len(types) != width:
