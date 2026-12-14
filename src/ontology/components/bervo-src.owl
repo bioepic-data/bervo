@@ -100343,7 +100343,7 @@
         <oboInOwl:hasRelatedSynonym>Penman combination method</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Penman equation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Used in the FLUXNET La Thuile 2007 Synthesis Dataset for potential evapotranspiration variants Epot_viaRn, Epot_viaLE_H, Epot_viaRg, and Epot_f.</rdfs:comment>
+        <rdfs:comment>Penman (1948), Proc. R. Soc. Lond. A 193:120-145. Used in the FLUXNET La Thuile 2007 Synthesis Dataset for potential evapotranspiration variants Epot_viaRn, Epot_viaLE_H, Epot_viaRg, and Epot_f.</rdfs:comment>
         <rdfs:label>Penman method</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100357,7 +100357,7 @@
         <obo:IAO_0000115>Method for estimating potential evapotranspiration as an empirical multiple of equilibrium evaporation driven by net available energy and the slope of the saturation vapor pressure curve.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Priestley-Taylor equation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Used in the FLUXNET La Thuile 2007 Synthesis Dataset for EpotPT_viaRn, EpotPT_viaLE_H, and EpotPT_day_viaRn.</rdfs:comment>
+        <rdfs:comment>Priestley and Taylor (1972), Mon. Wea. Rev. 100:81-92. Used in the FLUXNET La Thuile 2007 Synthesis Dataset for EpotPT_viaRn, EpotPT_viaLE_H, and EpotPT_day_viaRn.</rdfs:comment>
         <rdfs:label>Priestley-Taylor method</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100371,7 +100371,7 @@
         <obo:IAO_0000115>Combination method relating evapotranspiration rate to net available energy, vapor pressure deficit, aerodynamic conductance, and surface or canopy conductance, used in forward form to estimate evapotranspiration or inverted to infer surface conductance.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Penman-Monteith equation</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Used in inverted form in the FLUXNET La Thuile 2007 Synthesis Dataset to derive gsurf_viaRn, gsurf_viaLE_H, gsurf_viaRg, and gsurf_f.</rdfs:comment>
+        <rdfs:comment>Monteith (1965), Symp. Soc. Exp. Biol. 19:205-234. Used in inverted form in the FLUXNET La Thuile 2007 Synthesis Dataset to derive gsurf_viaRn, gsurf_viaLE_H, gsurf_viaRg, and gsurf_f.</rdfs:comment>
         <rdfs:label>Penman-Monteith method</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100382,9 +100382,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001529">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001103"/>
-        <obo:IAO_0000115>Early part of the daytime period between sunrise and midday; in the FLUXNET La Thuile Synthesis Dataset, specifically the 09:00 to 11:00 local time aggregation window.</obo:IAO_0000115>
+        <obo:IAO_0000115>Early part of the daytime period between sunrise and midday.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/NCIT_C64934"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Qualifier for morning-averaged flux variables such as La Thuile NEE_mor_f, GPP_mor_f, Ecov_mor_f, gsurf_mor_f, and H_mor_f.</rdfs:comment>
+        <rdfs:comment>Qualifier for morning-averaged flux variables; in the FLUXNET La Thuile Synthesis Dataset (NewDaily.xls), specifically the 09:00 to 11:00 local time window (NEE_mor_f, GPP_mor_f, Ecov_mor_f, gsurf_mor_f, H_mor_f).</rdfs:comment>
         <rdfs:label>Morning</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100395,9 +100396,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001530">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001103"/>
-        <obo:IAO_0000115>Later part of the daytime period between midday and sunset; in the FLUXNET La Thuile Synthesis Dataset, specifically the 13:00 to 15:00 local time aggregation window.</obo:IAO_0000115>
+        <obo:IAO_0000115>Later part of the daytime period between midday and sunset.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/NCIT_C64935"/>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Qualifier for afternoon-averaged flux variables such as La Thuile NEE_aft_f, GPP_aft_f, Ecov_aft_f, gsurf_aft_f, and H_aft_f.</rdfs:comment>
+        <rdfs:comment>Qualifier for afternoon-averaged flux variables; in the FLUXNET La Thuile Synthesis Dataset (NewDaily.xls), specifically the 13:00 to 15:00 local time window (NEE_aft_f, GPP_aft_f, Ecov_aft_f, gsurf_aft_f, H_aft_f).</rdfs:comment>
         <rdfs:label>Afternoon</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100408,9 +100410,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001531">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001104"/>
-        <obo:IAO_0000115>Middle of the nighttime period centered on 00:00 local time; in the FLUXNET La Thuile Synthesis Dataset, specifically the 23:00 to 01:00 local time aggregation window.</obo:IAO_0000115>
+        <obo:IAO_0000115>Middle of the nighttime period centered on 00:00 local time.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Qualifier for midnight-averaged flux variables such as La Thuile NEE_midnight_f.</rdfs:comment>
+        <rdfs:comment>Qualifier for midnight-averaged flux variables; in the FLUXNET La Thuile Synthesis Dataset (NewDaily.xls), specifically the 23:00 to 01:00 local time window (NEE_midnight_f). No cross-reference: NCIT, ENVO, and PATO have no exact midnight class.</rdfs:comment>
         <rdfs:label>Midnight</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -100422,6 +100424,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001532">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000259"/>
         <obo:IAO_0000115>Mean of a series of values calculated over a sliding window of fixed length moving across successive points in time or space.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/OBI_0200056"/>
         <oboInOwl:hasExactSynonym>moving average</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>rolling mean</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
