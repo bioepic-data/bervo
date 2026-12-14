@@ -78904,10 +78904,9 @@
         <oboInOwl:hasRelatedSynonym>bulk surface conductance</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>gsurf</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>FLUXNET La Thuile variables gsurf_viaRn, gsurf_viaLE_H, gsurf_viaRg, and gsurf_f (derived via inversion of the Penman-Monteith equation). Broader than Canopy conductance (BERVO:0002706), which is scoped specifically to a vegetation canopy.</rdfs:comment>
+        <rdfs:comment>FLUXNET La Thuile variables gsurf_viaRn, gsurf_viaLE_H, gsurf_viaRg, and gsurf_f (derived via inversion of the Penman-Monteith equation). Broader than Canopy conductance (BERVO:0002706), which is scoped specifically to a vegetation canopy. Following BERVO:0002706, velocity-basis conductance (m.s-1) converts through the molar density of air and would be a separate term. No cross-reference: ODM2, ENVO, and PATO have no exact surface conductance class.</rdfs:comment>
         <rdfs:label>Surface conductance</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001299"/>
-        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mmol{H2O}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000134"/>
