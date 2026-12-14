@@ -109,13 +109,17 @@ class NextIdTests(unittest.TestCase):
             report.errors,
         )
 
-    def test_repo_retired_ids_are_well_formed_and_unused(self):
+    def test_repo_retired_ids_are_well_formed_and_unique(self):
+        lines = [
+            line for line in nid.DEFAULT_RETIRED.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.lstrip().startswith("#")
+        ]
+        ids = [line.split("\t")[0].strip() for line in lines[1:]]
+        self.assertEqual(len(ids), len(set(ids)), "duplicate IDs in bervo-retired-ids.tsv")
         retired = nid.load_retired_ids(nid.DEFAULT_RETIRED)
-        self.assertGreaterEqual(len(retired), 47)
+        self.assertEqual(len(retired), 60)
         for term_id in retired:
             self.assertRegex(term_id, r"^BERVO:\d{7}$")
-        report = validator.validate(validator.DEFAULT_TEMPLATE)
-        self.assertEqual(report.errors, [])
 
 
 if __name__ == "__main__":

@@ -24,26 +24,10 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from next_id import DEFAULT_RETIRED, load_retired_ids
+
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_TEMPLATE = REPO_ROOT / "src" / "ontology" / "bervo-src.csv"
-DEFAULT_RETIRED_IDS = REPO_ROOT / "src" / "ontology" / "bervo-retired-ids.tsv"
-
-
-def load_retired_ids(path: Path) -> dict[str, str]:
-    """Return ``{curie: reason}`` from a retired-IDs TSV, or ``{}`` if absent."""
-    if not path.exists():
-        return {}
-    retired: dict[str, str] = {}
-    with path.open(encoding="utf-8", newline="") as handle:
-        reader = csv.DictReader(
-            (line for line in handle if line.strip() and not line.lstrip().startswith("#")),
-            delimiter="\t",
-        )
-        for row in reader:
-            term_id = (row.get("id") or "").strip()
-            if term_id:
-                retired[term_id] = (row.get("reason") or "").strip()
-    return retired
 
 
 def _normalise_label(label: str) -> str:
@@ -331,7 +315,7 @@ def validate(
     width = len(header)
     index = {name: i for i, name in enumerate(header)}
     retired_ids = load_retired_ids(
-        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED_IDS.name
+        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED.name
     )
 
     if len(types) != width:
@@ -745,6 +729,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="print only the summary line")
     parser.add_argument("--verbose", action="store_true",
                         help="list every per-row self-reference warning")
+    parser.add_argument("--retired", type=Path, default=None,
+                        help="path to bervo-retired-ids.tsv (default: sibling of template)")
     args = parser.parse_args(argv)
 
     if not args.template.exists():
@@ -756,7 +742,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"fixed row width on {changed} row(s)")
 
     try:
-        report = validate(args.template, verbose=args.verbose)
+        report = validate(args.template, verbose=args.verbose, retired_ids_path=args.retired)
     except ValueError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

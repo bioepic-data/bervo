@@ -122,7 +122,7 @@ find query:
 # Next free ID in a block: 0 = variables, 8 = concepts, 9 = grouping classes.
 # Pass --fill to return the lowest unused, non-retired ID in the block.
 next-id block="0" *flags:
-    python3 src/scripts/next_id.py {{block}} {{flags}}
+    python3 src/scripts/next_id.py {{block}} --template {{template}} {{flags}}
 
 # Show a single term as key/value pairs. Usage: just show BERVO:0000001
 show id:
