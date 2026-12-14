@@ -17187,12 +17187,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000975">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000013"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The vertical extent or depth of an individual soil layer within a three-dimensional grid system. This parameter determines the volume of soil available for biogeochemical processes and affects the resolution of soil modeling, influencing calculations of carbon storage, nutrient cycling, and water movement in terrestrial ecosystem models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DLYR_3D</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>SOIL_THICKNESS</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>soil layer thickness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>FLUXNET La Thuile ancillary variable SOIL_THICKNESS (m). Reused for individual soil layer or horizon thickness; broader than Organic horizon thickness (BERVO:0002355) and distinct from Soil depth (BERVO:0002037).</rdfs:comment>
         <rdfs:comment>GridDataType.txt</rdfs:comment>
         <rdfs:label>Thickness of soil layer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
     </Class>
     
@@ -78930,26 +78935,8 @@
     <!-- https://w3id.org/bervo/BERVO_0004352 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004352">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
-        <obo:IAO_0000115>Vertical thickness of a specified soil layer or horizon.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>SOIL_THICKNESS</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>soil horizon thickness</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>FLUXNET La Thuile ancillary variable SOIL_THICKNESS (m). Broader than Organic horizon thickness (BERVO:0002355) and distinct from Soil depth (BERVO:0002037), which is the total depth from the soil surface to bedrock or a root-restricting layer.</rdfs:comment>
-        <rdfs:label>Soil layer thickness</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
-        <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-    </Class>
-    
-
-
-    <!-- https://w3id.org/bervo/BERVO_0004353 -->
-
-    <Class rdf:about="https://w3id.org/bervo/BERVO_0004353">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002342"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000016"/>
         <obo:IAO_0000115>Rate of new coarse-root biomass or carbon production per unit ground area per year, excluding fine roots.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CR_PROD</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>coarse root production</oboInOwl:hasRelatedSynonym>
