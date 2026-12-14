@@ -748,7 +748,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         report = validate(args.template, verbose=args.verbose, retired_ids_path=args.retired)
-    except ValueError as exc:
+    except (ValueError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

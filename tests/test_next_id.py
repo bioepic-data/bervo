@@ -134,6 +134,8 @@ class NextIdTests(unittest.TestCase):
         missing = self.tmp / "does-not-exist.tsv"
         with self.assertRaises(FileNotFoundError):
             nid.next_id(0, template=tpl, retired_path=missing)
+        rc = validator.main([str(tpl), "--retired", str(missing)])
+        self.assertEqual(rc, 2)
 
 
 if __name__ == "__main__":
