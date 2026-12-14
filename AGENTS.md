@@ -270,8 +270,8 @@ Never reuse an ID, even for a term that was removed. Obsolete terms stay in the 
 with an `obsolete ` label prefix, `obsolete` set to `true`, no `Category` or `Parents`,
 and a `replaced_by` where one applies. When a newly proposed row is dropped from
 `bervo-src.csv` during PR review before merge, record its ID in
-`src/ontology/bervo-retired-ids.tsv` so `just next-id` skips it and `just validate`
-rejects reuse.
+`src/ontology/bervo-retired-ids.tsv` (keeping the file sorted by ID) so `just next-id`
+skips it and `just validate` rejects reuse.
 
 > **Known inconsistency:** `src/ontology/bervo-idranges.owl` still declares only
 > `0`–`999999` and `1000000`–`1999999`, and uses the old `purl.obolibrary.org/obo/BERVO_`

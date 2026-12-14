@@ -47,7 +47,8 @@ For each added or changed term:
 - Is the ID from the right block (`0` variables, `8` concepts, `9` groupings) and
   genuinely unused? Is it the next free ID rather than an arbitrary one? If review asks
   for a proposed row to be dropped from `bervo-src.csv`, remind the author to record its
-  ID in `src/ontology/bervo-retired-ids.tsv` so it is not handed out again.
+  ID in `src/ontology/bervo-retired-ids.tsv` (keeping the file sorted by ID) so it is
+  not handed out again.
 - Is the label unique, and does it read consistently with its siblings? Compare against
   `just show` output for a few terms sharing the parent.
 
