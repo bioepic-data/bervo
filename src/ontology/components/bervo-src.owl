@@ -17190,15 +17190,16 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
         <obo:IAO_0000115>The vertical extent or depth of an individual soil layer within a three-dimensional grid system. This parameter determines the volume of soil available for biogeochemical processes and affects the resolution of soil modeling, influencing calculations of carbon storage, nutrient cycling, and water movement in terrestrial ecosystem models.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DLYR_3D</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>SOIL_THICKNESS</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>soil layer thickness</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
-        <rdfs:comment>FLUXNET La Thuile ancillary variable SOIL_THICKNESS (m). Reused for individual soil layer or horizon thickness; broader than Organic horizon thickness (BERVO:0002355) and distinct from Soil depth (BERVO:0002037).</rdfs:comment>
+        <rdfs:comment>FLUXNET La Thuile ancillary variable SOIL_THICKNESS (m; kept in Comment rather than Related Synonyms to avoid colliding with soil thickness on BERVO:0002037). Reused for individual soil layer or horizon thickness; broader than Organic horizon thickness (BERVO:0002355) and distinct from Soil depth (BERVO:0002037).</rdfs:comment>
         <rdfs:comment>GridDataType.txt</rdfs:comment>
         <rdfs:label>Thickness of soil layer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
     </Class>
     
 
@@ -100428,7 +100429,7 @@
         <oboInOwl:hasExactSynonym>moving average</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>rolling mean</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
-        <rdfs:comment>Qualifier for moving-window averages such as La Thuile 8-day, 30-day, and 60-day running means (Precip8, Precip30, Precip60, wbal_act8, wbal_act30, wbal_act60).</rdfs:comment>
+        <rdfs:comment>Qualifier for moving-window averages such as La Thuile 8-day, 30-day, and 60-day running means (Precip8, Precip30, Precip60, wbal_act8, wbal_act30, wbal_act60). OBI:0200056 (moving average) is a related data-transformation process class rather than a strict value-class equivalent.</rdfs:comment>
         <rdfs:label>Running mean</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
