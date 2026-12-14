@@ -80057,6 +80057,7 @@
     <!-- https://w3id.org/bervo/BERVO_8000077 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000077">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001354"/>
         <obo:IAO_0000115>The process of grain development and enlargement in cereal crops following pollination and fertilization. This reproductive phase determines final grain size, yield potential, and harvest quality, representing a critical period for understanding crop productivity and agricultural ecosystem functioning.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
@@ -80587,7 +80588,7 @@
     <!-- https://w3id.org/bervo/BERVO_8000116 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000116">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000232"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000558"/>
         <obo:IAO_0000115>The process of increasing in size, biomass, or complexity over time in biological organisms or ecological systems. This fundamental biological process controls primary productivity, population dynamics, ecosystem development, and represents the accumulation of organic matter and energy in environmental systems.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/COMO_0000142"/>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
@@ -97804,6 +97805,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000558"/>
         <obo:IAO_0000115>Biological process by which a plant or one of its parts increases in size or develops, such as seed set or grain growth.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Nov 05 2026), issue #215</rdfs:comment>
+        <rdfs:comment>Kept directly under Biological process as a sibling of Growth (BERVO:8000116) because it also covers plant developmental processes such as Seed set (BERVO:8000159); see issue #250.</rdfs:comment>
         <rdfs:label>Plant growth process</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
