@@ -40,6 +40,7 @@ Never hand-edit these — your changes will be silently overwritten on the next 
 Files that **are** hand-edited:
 
 - `src/ontology/bervo-src.csv` — all term content
+- `src/ontology/bervo-retired-ids.tsv` — retired IDs that must never be reused (checked by `just validate` and skipped by `just next-id`)
 - `src/ontology/bervo-edit.owl` — the ODK edit file (axioms not expressible in the template)
 - `src/ontology/bervo-annotations.ttl` — ontology-level annotations
 - `src/ontology/bervo-odk.yaml` — ODK configuration
@@ -253,17 +254,21 @@ first, then add it to `MNEMONIC_IDS` in `src/scripts/validate_bervo_src.py`. A p
 relation reused under its own ID goes in `EXTERNAL_PROPERTY_IDS` instead; `part of`
 (`BFO:0000050`, from RO) is the only one, and BERVO imports neither RO nor BFO.
 
-**To allocate a new ID**, take the next unused number in the appropriate block:
+**To allocate a new ID**, take the next unused, non-retired number in the appropriate block:
 
 ```bash
-just next-id 0     # next free variable ID
-just next-id 8     # next free concept ID
-just next-id 9     # next free grouping class ID
+just next-id 0          # next free variable ID (max + 1, skipping retired IDs)
+just next-id 8          # next free concept ID
+just next-id 9          # next free grouping class ID
+just next-id 8 --fill   # opt-in: lowest unused, non-retired ID in the block
 ```
 
 Never reuse an ID, even for a term that was removed. Obsolete terms stay in the template
 with an `obsolete ` label prefix, `obsolete` set to `true`, no `Category` or `Parents`,
-and a `replaced_by` where one applies.
+and a `replaced_by` where one applies. When a newly proposed row is dropped from
+`bervo-src.csv` during PR review before merge, record its ID in
+`src/ontology/bervo-retired-ids.tsv` so `just next-id` skips it and `just validate`
+rejects reuse.
 
 > **Known inconsistency:** `src/ontology/bervo-idranges.owl` still declares only
 > `0`–`999999` and `1000000`–`1999999`, and uses the old `purl.obolibrary.org/obo/BERVO_`
@@ -364,8 +369,9 @@ queries that ODK runs during `make test`.
 ## Repository layout
 
 ```
-src/ontology/bervo-src.csv      # SOURCE OF TRUTH for all terms
-src/ontology/bervo-edit.owl     # ODK edit file
+src/ontology/bervo-src.csv          # SOURCE OF TRUTH for all terms
+src/ontology/bervo-retired-ids.tsv  # retired IDs never to be reused
+src/ontology/bervo-edit.owl         # ODK edit file
 src/ontology/bervo-odk.yaml     # ODK configuration
 src/ontology/Makefile           # ODK-generated; do not hand-edit
 src/ontology/bervo.Makefile     # BERVO-specific make targets; hand-edited
