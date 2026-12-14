@@ -4639,7 +4639,7 @@
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000196"/>
         <bervo:BERVO_has_unit>m2.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000284"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000185"/>
     </Class>
     
 
@@ -28758,7 +28758,7 @@
         <rdfs:label>Dissolved organic carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
-        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000222"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000097"/>
     </Class>
     
@@ -55523,6 +55523,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003146 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003146">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004355"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Molar concentration of dissolved organic carbon (DOC) per unit volume of seawater.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N31"/>
@@ -55679,7 +55680,7 @@
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001533"/>
     </Class>
     
 
@@ -55721,7 +55722,7 @@
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001534"/>
     </Class>
     
 
@@ -55742,7 +55743,7 @@
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001421"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001535"/>
     </Class>
     
 
@@ -55750,6 +55751,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003157 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003157">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004354"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000051"/>
         <obo:IAO_0000115>Molar concentration of living zooplankton biomass expressed as carbon per unit volume of seawater.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CF14N46"/>
@@ -55823,7 +55825,7 @@
         <rdfs:label>Marine diatom net primary molar productivity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000546"/>
-        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001533"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000262"/>
         <bervo:BERVO_has_unit>mol{C}.m-3.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -78963,6 +78965,42 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0004354 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004354">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Mass of zooplankton per unit volume of water.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>Generic parent for zooplankton biomass concentration terms such as Sea water zooplankton carbon molar concentration (BERVO:0003157), parallel to Phytoplankton biomass (BERVO:0001978) (issue #315). No cross-reference: ODM2 has biomassPhytoplankton but no biomassZooplankton.</rdfs:comment>
+        <rdfs:label>Zooplankton biomass</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000860"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000296"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004355 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004355">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Mass of carbon in dissolved organic compounds per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>aquatic dissolved organic carbon concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>water DOC concentration</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>Water-column analogue parallel to Dissolved organic nitrogen concentration (BERVO:0002850), complementing soil-water Dissolved organic carbon concentration (BERVO:0001670) under Soil organic matter variable (issue #315). No cross-reference: ODM2 has carbonDissolvedOrganic mapped to concept/soil terms; checked ODM2 variable names.</rdfs:comment>
+        <rdfs:label>Water dissolved organic carbon concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000097"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
@@ -81521,7 +81559,9 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000185">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000587"/>
         <obo:IAO_0000115>Phosphorus contained within organic compounds that is dissolved in water, representing an important but often underestimated component of aquatic phosphorus cycling. This phosphorus pool includes nucleic acids, phospholipids, and other organic phosphorus compounds that can be mineralized or directly utilized by organisms in freshwater and marine ecosystems.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DOP</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Standard aquatic biogeochemistry pool for dissolved organic phosphorus (DOP); narrower organic phosphate-ester fraction sits at Dissolved organic phosphate (BERVO:8000284, issue #315).</rdfs:comment>
         <rdfs:label>Dissolved organic phosphorus</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -82899,12 +82939,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000284">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000185"/>
-        <obo:IAO_0000115>Phosphorus-containing organic compounds that are dissolved in water and available for biological uptake and transformation. This form of phosphorus represents an important nutrient pool in aquatic ecosystems and soil solutions, controlling primary productivity and biogeochemical cycling in freshwater and marine environments.</obo:IAO_0000115>
-        <oboInOwl:hasExactSynonym>DOP</oboInOwl:hasExactSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <obo:IAO_0000115>Dissolved organic phosphorus compounds containing esterified phosphate groups in water, a subset of the dissolved organic phosphorus (DOP) pool available for enzymatic hydrolysis and biological uptake.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025); redefined by Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>Subset of Dissolved organic phosphorus (BERVO:8000185), which carries the DOP abbreviation; scoped to phosphate-ester organic phosphorus compounds (issue #315).</rdfs:comment>
         <rdfs:label>Dissolved organic phosphate</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000138"/>
     </Class>
     
 
@@ -90221,6 +90260,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000802">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
         <obo:IAO_0000115>Carbon held in particulate organic matter.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_04000013"/>
         <oboInOwl:hasExactSynonym>POC</oboInOwl:hasExactSynonym>
@@ -100433,6 +100473,50 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the FLUXNET La Thuile 2007 Synthesis Dataset</rdfs:comment>
         <rdfs:comment>Qualifier for moving-window averages such as La Thuile 8-day, 30-day, and 60-day running means (Precip8, Precip30, Precip60, wbal_act8, wbal_act30, wbal_act60). OBI:0200056 (moving average) is a related data-transformation process class rather than a strict value-class equivalent.</rdfs:comment>
         <rdfs:label>Running mean</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001533 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001533">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
+        <obo:IAO_0000115>Unicellular photosynthetic microalgae of the phylum Bacillariophyta characterized by siliceous cell walls (frustules), occurring as marine and freshwater phytoplankton as well as benthic biofilms.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2836"/>
+        <oboInOwl:hasExactSynonym>Bacillariophyta</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>diatom</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>Placed under Microbes (not Phytoplankton) because benthic diatoms exist, matching Cryptophytes (BERVO:8000862) and Dinoflagellates (BERVO:8000863) (issue #315).</rdfs:comment>
+        <rdfs:label>Diatoms</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001534 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001534">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <obo:IAO_0000115>Phytoplankton that precipitate calcium carbonate shells or plates (such as coccolithophores), contributing to marine inorganic carbon export and alkalinity cycling.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>calcifying phytoplankton</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>coccolithophores</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>No cross-reference: NCBITaxon, ENVO, and ODM2 have no exact calcareous phytoplankton functional-group class (issue #315).</rdfs:comment>
+        <rdfs:label>Calcareous phytoplankton</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001535 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001535">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000859"/>
+        <obo:IAO_0000115>Phytoplankton with cell diameters smaller than 2 micrometers, including marine cyanobacteria such as Prochlorococcus and Synechococcus as well as picoeukaryotes.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
+        <rdfs:comment>No cross-reference: NCBITaxon, ENVO, and ODM2 have no exact picophytoplankton size-class concept (issue #315).</rdfs:comment>
+        <rdfs:label>Picophytoplankton</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
