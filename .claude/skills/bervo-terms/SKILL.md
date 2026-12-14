@@ -112,7 +112,7 @@ touches.
 ## EcoSIM provenance
 
 BERVO began as a catalogue of EcoSIM model parameters, and that origin is still the single
-biggest thing about the term set: **1,757 of 3,162 terms (56%) carry an
+biggest thing about the term set: **1,757 of 5,808 terms (30%) carry an
 `EcoSIM Variable Name` and a `File Name`** naming the EcoSIM source file they came from.
 
 These two columns are provenance, not logical content — `EcoSIM Variable Name` emits
