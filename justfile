@@ -120,15 +120,9 @@ find query:
     print(f"\n{len(hits)} match(es)" + (" (showing first 40)" if len(hits) > 40 else ""))
 
 # Next free ID in a block: 0 = variables, 8 = concepts, 9 = grouping classes.
-next-id block="0":
-    #!/usr/bin/env python3
-    import csv, re
-    block = int("{{block}}")
-    assert block in (0, 8, 9), "block must be 0 (variables), 8 (concepts), or 9 (groupings)"
-    rows = list(csv.reader(open("{{template}}", encoding="utf-8")))[2:]
-    used = {int(m.group(1)) for r in rows
-            if (m := re.fullmatch(r"BERVO:(\d{7})", r[0])) and int(m.group(1)) // 1_000_000 == block}
-    print(f"BERVO:{(max(used) + 1) if used else block * 1_000_000:07d}")
+# Pass --fill to return the lowest unused, non-retired ID in the block.
+next-id block="0" *flags:
+    python3 src/scripts/next_id.py {{block}} --template {{template}} {{flags}}
 
 # Show a single term as key/value pairs. Usage: just show BERVO:0000001
 show id:

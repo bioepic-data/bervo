@@ -24,7 +24,7 @@ labels are a hard error and near-duplicates are the most common review finding.
 - `involves_chemicals` and `part_ofs` emit existential restrictions, not annotations.
   Each filler must name an existing class, and `NA` is an error: leave the cell empty.
   See the `bervo-terms` skill.
-- Allocate IDs with `just next-id <0|8|9>`. Never reuse a retired ID.
+- Allocate IDs with `just next-id <0|8|9>` (use `--fill` only for deliberate gap reclamation). Never reuse a retired ID; retired IDs live in `src/ontology/bervo-retired-ids.tsv` (record any ID dropped during review there, keeping the file sorted by ID).
 
 **After editing:** run `just validate`. A PostToolUse hook runs it automatically and
 will interrupt you on errors. Fix every error; read the warnings and decide

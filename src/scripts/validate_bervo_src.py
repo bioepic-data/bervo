@@ -24,6 +24,12 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from pathlib import Path
 
+_SCRIPTS_DIR = str(Path(__file__).resolve().parent)
+if _SCRIPTS_DIR not in sys.path:
+    sys.path.insert(0, _SCRIPTS_DIR)
+
+from next_id import DEFAULT_RETIRED, load_retired_ids  # noqa: E402
+
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_TEMPLATE = REPO_ROOT / "src" / "ontology" / "bervo-src.csv"
 
@@ -302,11 +308,20 @@ def read_template(path: Path) -> tuple[list[str], list[str], list[list[str]]]:
     return rows[0], rows[1], rows[2:]
 
 
-def validate(path: Path, *, verbose: bool = False) -> Report:
+def validate(
+    path: Path,
+    *,
+    verbose: bool = False,
+    retired_ids_path: Path | None = None,
+) -> Report:
     report = Report()
     header, types, data = read_template(path)
     width = len(header)
     index = {name: i for i, name in enumerate(header)}
+    retired_ids = load_retired_ids(
+        retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED.name,
+        must_exist=retired_ids_path is not None,
+    )
 
     if len(types) != width:
         report.error(2, f"ROBOT type row has {len(types)} fields but the header has {width}")
@@ -364,6 +379,10 @@ def validate(path: Path, *, verbose: bool = False) -> Report:
             report.error(line, f"duplicate ID {term_id} (first seen on row {ids[term_id]})")
         else:
             ids[term_id] = line
+            if term_id in retired_ids:
+                reason = retired_ids[term_id]
+                detail = f" ({reason})" if reason else ""
+                report.error(line, f"retired ID {term_id} must not be reused{detail}")
             if not NUMERIC_ID.match(term_id) and term_id not in MNEMONIC_IDS | EXTERNAL_PROPERTY_IDS:
                 report.error(
                     line,
@@ -715,6 +734,8 @@ def main(argv: list[str] | None = None) -> int:
                         help="print only the summary line")
     parser.add_argument("--verbose", action="store_true",
                         help="list every per-row self-reference warning")
+    parser.add_argument("--retired", type=Path, default=None,
+                        help="path to bervo-retired-ids.tsv (default: sibling of template)")
     args = parser.parse_args(argv)
 
     if not args.template.exists():
@@ -726,8 +747,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"fixed row width on {changed} row(s)")
 
     try:
-        report = validate(args.template, verbose=args.verbose)
-    except ValueError as exc:
+        report = validate(args.template, verbose=args.verbose, retired_ids_path=args.retired)
+    except (ValueError, OSError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
 

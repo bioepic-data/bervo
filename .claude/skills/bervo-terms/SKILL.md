@@ -31,6 +31,13 @@ duplicate and near-duplicate terms are the hardest problem to unwind later.
    | `8xxxxxx` | Concepts — units, qualifiers, attributes, contexts, materials | `just next-id 8` |
    | `9xxxxxx` | Grouping classes — organisational parents | `just next-id 9` |
 
+   `just next-id` returns `max + 1` across both `bervo-src.csv` and
+   `src/ontology/bervo-retired-ids.tsv`; use the default for all routine term additions.
+   Pass `--fill` (e.g. `just next-id 8 --fill`) only for deliberate gap reclamation when
+   a curator wants to backfill unused interior IDs. When a newly proposed row is dropped
+   during review, record its ID in `src/ontology/bervo-retired-ids.tsv`, keeping the
+   file sorted by ID.
+
    If you are unsure whether something is a variable or a concept: a *variable* is
    something a model reports or consumes as a number over time; a *concept* is
    something used to describe or qualify a variable.
@@ -106,7 +113,7 @@ touches.
 ## EcoSIM provenance
 
 BERVO began as a catalogue of EcoSIM model parameters, and that origin is still the single
-biggest thing about the term set: **1,757 of 3,162 terms (56%) carry an
+biggest thing about the term set: **1,757 of 5,808 terms (30%) carry an
 `EcoSIM Variable Name` and a `File Name`** naming the EcoSIM source file they came from.
 
 These two columns are provenance, not logical content — `EcoSIM Variable Name` emits
@@ -343,8 +350,8 @@ filler is also the term's ancestor or descendant in `Category` or `Parents`.
 
 ## Cross-references to other ontologies
 
-The `DbXrefs` column maps a BERVO term to an equivalent term elsewhere. There are 1,145
-cross-references on 913 terms today — about 29% of the ontology.
+The `DbXrefs` column maps a BERVO term to an equivalent term elsewhere. There are 2,620
+cross-references on 2,341 terms today — about 40% of the ontology.
 
 ### Map variables as well as concepts
 
@@ -352,13 +359,12 @@ cross-references on 913 terms today — about 29% of the ontology.
 look for an equivalent in the vocabularies BERVO aligns with as part of adding it, not as a
 later pass.
 
-Today 701 of the 913 cross-referenced terms are concepts (`8xxxxxx`) and 212 are
-variables, most of them from the ODM2 variable names. The concept majority records which
-vocabularies were mapped first: ODM2 speciation, medium and
-site type, COMO, and ChEBI name things and properties, which land on concepts. It is not a
-rule. A vocabulary of observables, such as the ODM2 variable names
-(`docs/odm2-variablename.md`), maps mostly onto variables, and a BERVO variable that matches
-one carries `ODM2:variablename/<term>`.
+Today 1,496 of the 2,341 cross-referenced terms are variables (`0xxxxxx`, largely via NVS
+P07 CF standard names and ODM2 variable names) and 845 are concepts (`8xxxxxx`, largely
+via COMO, ODM2, CHEBI, and ENVO). Vocabularies of observables — such as NVS P07
+(`NVS.P07:<id>`) and ODM2 variable names (`docs/odm2-variablename.md`,
+`ODM2:variablename/<term>`) — map directly onto variables, while domain ontologies such as
+CHEBI, ENVO, PO, PATO, and COMO map primarily onto concepts.
 
 The care a variable needs is in checking that the two are the same quantity: the same
 thing measured, the same property, the same context. A BERVO variable is often narrower
