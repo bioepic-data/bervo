@@ -885,6 +885,22 @@ class TestIdRanges(ValidatorTestCase):
         (csv_path.parent / "bervo-idranges.owl").write_text(stale, encoding="utf-8")
         report = validator.validate(csv_path)
         self.assertTrue(any("idprefix" in e for e in report.errors), report.errors)
+        self.assertFalse(any(e.startswith("row 1:") for e in report.errors), report.errors)
+
+    def test_idranges_block_without_allocatedto_still_parses(self):
+        text = (REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl").read_text(encoding="utf-8")
+        stripped = text.replace('    Annotations: \n        allocatedto: "variables"\n', "")
+        tmp = Path(self.tmp.name) / "no-alloc-idranges.owl"
+        tmp.write_text(stripped, encoding="utf-8")
+        _, ranges = validator.load_id_ranges(tmp)
+        self.assertEqual(
+            ranges,
+            [
+                (0, 999999, "idrange:1"),
+                (8000000, 8999999, "concepts"),
+                (9000000, 9999999, "grouping classes"),
+            ],
+        )
 
 
 if __name__ == "__main__":

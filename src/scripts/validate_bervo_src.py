@@ -83,11 +83,9 @@ ID_BLOCKS = {
 }
 
 IDRANGES_PREFIX_RE = re.compile(r'idprefix:\s*"([^"]+)"')
-IDRANGES_BLOCK_RE = re.compile(
-    r'Datatype:\s*idrange:\d+.*?allocatedto:\s*"([^"]+)".*?'
-    r'xsd:integer\[\s*>=\s*(\d+)\s*,\s*<=\s*(\d+)\s*\]',
-    re.DOTALL,
-)
+IDRANGES_HEADER_RE = re.compile(r"^\s*(idrange:\d+)\b")
+IDRANGES_ALLOC_RE = re.compile(r'allocatedto:\s*"([^"]+)"')
+IDRANGES_FACET_RE = re.compile(r"xsd:integer\[\s*>=\s*(\d+)\s*,\s*<=\s*(\d+)\s*\]")
 
 
 def load_id_ranges(path: Path) -> tuple[str | None, list[tuple[int, int, str]]]:
@@ -96,9 +94,18 @@ def load_id_ranges(path: Path) -> tuple[str | None, list[tuple[int, int, str]]]:
     prefix_match = IDRANGES_PREFIX_RE.search(text)
     id_prefix = prefix_match.group(1) if prefix_match else None
     ranges: list[tuple[int, int, str]] = []
-    for label, lo, hi in IDRANGES_BLOCK_RE.findall(text):
-        ranges.append((int(lo), int(hi), label))
+    for chunk in re.split(r"(?m)^\s*Datatype:", text)[1:]:
+        header_match = IDRANGES_HEADER_RE.match(chunk)
+        if not header_match:
+            continue
+        facet_match = IDRANGES_FACET_RE.search(chunk)
+        if not facet_match:
+            continue
+        alloc_match = IDRANGES_ALLOC_RE.search(chunk)
+        label = alloc_match.group(1) if alloc_match else header_match.group(1)
+        ranges.append((int(facet_match.group(1)), int(facet_match.group(2)), label))
     return id_prefix, ranges
+
 
 VALID_TYPES = {"Class", "owl:Class", "owl:AnnotationProperty", "owl:ObjectProperty"}
 
@@ -349,12 +356,12 @@ def validate(
         id_prefix, id_ranges = load_id_ranges(idranges_path)
         if id_prefix != EXPECTED_ID_PREFIX:
             report.error(
-                1,
+                None,
                 f"{idranges_path.name} declares idprefix {id_prefix!r}; "
                 f"expected {EXPECTED_ID_PREFIX!r}",
             )
         if not id_ranges:
-            report.error(1, f"{idranges_path.name} declares no numeric ID ranges")
+            report.error(None, f"{idranges_path.name} declares no numeric ID ranges")
     else:
         id_ranges = [
             (block * 1_000_000, (block + 1) * 1_000_000 - 1, kind)
