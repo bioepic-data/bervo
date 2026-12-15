@@ -31122,9 +31122,9 @@
     <!-- https://w3id.org/bervo/BERVO_0001807 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001807">
-        <obo:IAO_0000115>Saturated volumetric water content of a soil layer, representing the maximum volume of water per unit bulk soil volume when pore spaces are fully saturated (EcoSIM SoilWaterDataType.F90:84, ThetaSat_vr).</obo:IAO_0000115>
+        <obo:IAO_0000115>The volumetric water content present within the smallest pore spaces in soil, typically less than 30 micrometers in diameter, where water is held at high matric potentials. This water fraction is relatively immobile and represents the portion of soil water that is tightly held against gravitational drainage, affecting plant water availability and solute transport in structured soils.</obo:IAO_0000115>
         <obo:IAO_0100001 rdf:resource="https://w3id.org/bervo/BERVO_0002978"/>
-        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>Obsoleted in #346 (#262): EcoSIM ThetaSat_vr is saturated volumetric water content, already represented by Volumetric soil water content at saturation (BERVO:0002978); provenance moved there.</rdfs:comment>
         <rdfs:label>obsolete Micropore class water content</rdfs:label>
         <deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</deprecated>
@@ -52229,7 +52229,7 @@
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/G54IR8IP"/>
         <oboInOwl:hasRelatedSynonym>ThetaSat_vr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>volume_fraction_of_water_in_soil_at_saturation</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation. Numerically equivalent in normal usage to Soil porosity (BERVO:0001524, CF soil_porosity, NVS.P07:CFSN0351), but defined as a water content rather than a void fraction.</rdfs:comment>
+        <rdfs:comment>CF standard name: volume_fraction_of_water_in_soil_at_saturation. Numerically equivalent in normal usage to Soil porosity (BERVO:0001524, CF soil_porosity, NVS.P07:CFSN0351), but defined as a water content rather than a void fraction. EcoSIM ThetaSat_vr provenance moved from obsoleted BERVO:0001807 in #346 (#262).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 03 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 2</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Volumetric soil water content at saturation</rdfs:label>
