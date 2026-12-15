@@ -2690,11 +2690,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000138">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000033"/>
-        <obo:IAO_0000115>The Michaelis-Menten half-saturation constant for urea hydrolysis by urease enzymes in soil systems. This parameter determines the urea concentration at which hydrolysis proceeds at half-maximum rate and is critical for modeling nitrogen release kinetics from urea fertilizers in agricultural and environmental systems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Michaelis-Menten half-saturation constant for urea hydrolysis by urease enzymes in soil, expressed on a molar urea-nitrogen basis (mol{N}.m-3) matching FertN_mole_soil_vr in EcoSIM (SoluteMod.F90:185-191).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DUKM</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>Either &quot;Km&quot; or &quot;Michaelis constant&quot; is the attribute.  Should be &quot;urea hydrolyis&quot; (equation) similar to the equilibrium constants above</rdfs:comment>
-        <rdfs:comment>In EcoSIM SoluteMod.F90:185-191, DUKM is added directly to molar urea N concentration (mol{N}.m-3); the [g m-3] comment in SoluteParMod.F90 is stale.</rdfs:comment>
+        <rdfs:comment>In EcoSIM SoluteMod.F90:185-191, DUKM is added directly to molar fertilizer-N concentration FertN_mole_soil_vr / VLSoilMicPMass_vr (mol{N}.m-3, i.e., mol-N basis rather than mol-urea); the [g m-3] comment in SoluteParMod.F90 is stale.</rdfs:comment>
         <rdfs:comment>SoluteParMod.txt</rdfs:comment>
         <rdfs:label>Km for urea hydrolysis</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000268"/>
@@ -9788,11 +9788,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000564">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
-        <obo:IAO_0000115>The light absorption activity per unit mass of chlorophyll protein controlling the light-dependent reactions in photosynthesis at reference temperature. This chlorophyll activity parameter determines the efficiency of photon capture and electron transport chain initiation, influencing overall photosynthetic performance under varying light conditions.</obo:IAO_0000115>
+        <obo:IAO_0000115>Light-driven electron transport activity per unit mass of chlorophyll carbon controlling the light-dependent reactions in photosynthesis at reference temperature.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SpecChloryfilAct_pft</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>SpecLeafChlAct_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>EcoSIM PlantInfoMod.F90:1274-1305 and PhotoSynsMod.F90 use [umol e- (gC chl)-1 s-1]; the [umol g-1 h-1] comment in PlantPhotosynthesisAPIData.F90 is stale.</rdfs:comment>
         <rdfs:label>Chlorophyll activity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000127"/>
@@ -22158,10 +22158,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001265">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>The total rate of ammonium-based fertilizer loss from non-banded application areas due to soil erosion processes caused by surface water flow. This measurement quantifies agricultural nutrient losses that contribute to water quality degradation and represents economic losses of applied fertilizers in farming systems with inadequate erosion control measures.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of ammonium fertilizer lost through soil erosion from non-banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNH4Soil_Eros_2D</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonium fertilizer erosion non-band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
@@ -22200,10 +22200,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001267">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>The total rate of urea fertilizer loss from non-banded application areas through soil erosion processes driven by surface runoff and sediment transport. This parameter is important for quantifying agricultural pollution sources, assessing fertilizer use efficiency, and understanding the environmental impacts of nitrogen fertilizer management in cropland systems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of urea fertilizer lost through soil erosion from non-banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XUreaSoil_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}, mol-N basis rather than mol-urea).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total urea fertilizer erosion non-band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
@@ -22286,7 +22286,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
         <obo:IAO_0000115>Total molar nitrogen flux rate of urea fertilizer lost through soil erosion from banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XUreaBand_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}, mol-N basis rather than mol-urea).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total urea fertilizer erosion band</rdfs:label>
