@@ -79388,6 +79388,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Water total organic carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79407,6 +79408,7 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Water total carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79427,6 +79429,7 @@
         <rdfs:comment>Distinct from Dissolved inorganic carbon concentration (BERVO:0002192), which refers specifically to the filtered dissolved fraction.</rdfs:comment>
         <rdfs:label>Water total inorganic carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79503,12 +79506,14 @@
         <oboInOwl:hasRelatedSynonym>Particle volume concentration</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>conc_ul_l_size_cl</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Expressed in uL.L-1 following LISST laser-diffraction water-quality reporting conventions (equivalent to 10^-6 volume fraction).</rdfs:comment>
         <rdfs:label>Suspended particle volume concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
         <bervo:BERVO_has_unit>uL.L-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
     </Class>
     
 
@@ -79535,11 +79540,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004384">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Mass of organic carbon extracted into aqueous solution from sediment or soil per unit dry solid mass, commonly measured as non-purgeable organic carbon.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mass of organic carbon extracted into aqueous solution from sediment per unit dry sediment mass, commonly measured as non-purgeable organic carbon.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>WEOC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Extractable_NPOC_mg_per_kg</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Water-extractable NPOC</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Scoped to sediment to match Sediment variable and measured_ins = Sediment; soil water-extractable organic carbon can be curated under Soil biogeochemistry variable if needed.</rdfs:comment>
         <rdfs:label>Water-extractable organic carbon content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
@@ -79555,13 +79561,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004385">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Mass of total dissolved nitrogen extracted into aqueous solution from sediment or soil per unit dry solid mass.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mass of total dissolved nitrogen extracted into aqueous solution from sediment per unit dry sediment mass.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>WETN</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Extractable_TN_mg_per_kg</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Water-extractable TN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Scoped to sediment to match Sediment variable and measured_ins = Sediment; soil water-extractable total nitrogen can be curated under Soil biogeochemistry variable if needed.</rdfs:comment>
         <rdfs:label>Water-extractable total nitrogen content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
         <bervo:BERVO_has_unit>g{N}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mg{N}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79584,7 +79592,8 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001551"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000619"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001537"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001538"/>
     </Class>
     
 
@@ -79593,7 +79602,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004387">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
-        <obo:IAO_0000115>Molar ratio of magnesium to strontium in water, soil extract, or biological tissue, used alongside strontium isotopes to partition mineral weathering and atmospheric sources.</obo:IAO_0000115>
+        <obo:IAO_0000115>Molar ratio of magnesium to strontium in water or aqueous extracts, used alongside strontium isotopes to partition mineral weathering and atmospheric sources.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>Mg:Sr molar ratio</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Calculated_Mg-Sr</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Mg_Sr_molar</oboInOwl:hasRelatedSynonym>
@@ -79602,6 +79611,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001550"/>
         <bervo:BERVO_has_unit>mol{Mg}.mol-1{Sr}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000207"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000619"/>
     </Class>
@@ -79710,6 +79720,7 @@
         <oboInOwl:hasRelatedSynonym>Flow permanence</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Intermittent_or_Perennial</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Streamflow presence (BERVO:0003392), which records instantaneous presence or absence of flow rather than seasonal flow-permanence regime.</rdfs:comment>
         <rdfs:label>Stream flow permanence class</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -79725,8 +79736,8 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
         <obo:IAO_0000115>Categorical geomorphological classification of river or stream channel planform pattern (such as single-channel straight, single-channel meandering, or multi-channel braided).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Channel planform</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>Hydrogeomorphology</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Maps ESS-DIVE / WHONDRS column name &apos;Hydrogeomorphology&apos; (which encodes channel planform classes).</rdfs:comment>
         <rdfs:label>Stream channel planform class</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
@@ -79838,6 +79849,7 @@
         <oboInOwl:hasExactSynonym>SVP</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Saturation water vapor pressure</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Measured meteorological variable in kPa|Pa, distinct from EcoSIM constant Saturated water pressure (BERVO:0001296, MPa); parented under Meteorological variable alongside Dewpoint temperature (BERVO:0001912) and Vapor pressure deficit (BERVO:0001913).</rdfs:comment>
         <rdfs:label>Saturation vapor pressure</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
