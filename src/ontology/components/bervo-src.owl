@@ -79867,12 +79867,13 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004401">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
-        <obo:IAO_0000115>Temperature at the thermal boundary between the ground surface and an overlying snowpack or near-surface air layer, characterizing basal snowpack-ground thermal coupling.</obo:IAO_0000115>
+        <obo:IAO_0000115>Temperature at the thermal boundary between the ground surface and an overlying snowpack, characterizing basal snowpack-ground thermal coupling.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Ground-snow interface temperature</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Distinct from Surface skin temperature (BERVO:0001859), which refers to the exposed radiating and conducting land-atmosphere interface rather than the snow-insulated ground-snowpack basal interface.</rdfs:comment>
         <rdfs:label>Ground interface temperature</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
         <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -101596,6 +101597,7 @@
         <obo:IAO_0000115>Multi-way tensor decomposition method used to separate three-dimensional fluorescence excitation-emission matrices of dissolved organic matter into independent fluorophore components.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>PARAFAC</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Method concept provided for dataset metadata (e.g., DOM EEMs fluorescence decomposition associated with BERVO:0004375); variables are not restricted by method.</rdfs:comment>
         <rdfs:label>Parallel factor analysis</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
