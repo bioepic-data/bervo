@@ -20929,13 +20929,14 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001189">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000034"/>
         <obo:IAO_0000115>Maximum specific catabolic carbon transformation rate per unit methanogenic microbial biomass carbon during hydrogenotrophic methanogenesis from hydrogen and carbon dioxide.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Specific oxidation rates for hydrogenotrophic methanogens</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>VMXC</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>VMXCH4gH2</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Aligned to EcoSIM MethanogenMod.F90 (renamed VMXCH4gH2), where the parameter represents carbon transformation rate in g{C}.g-1{C}.h-1 and is multiplied by 8/12 (0.667) to obtain H2 consumption.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>NitroPars.txt</rdfs:comment>
-        <rdfs:label>Specific oxidation rates for hydrogenotrophic methanogens</rdfs:label>
-        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000277"/>
+        <rdfs:label>Specific carbon transformation rate for hydrogenotrophic methanogens</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>g{C}.g-1{C}.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000780"/>
     </Class>
