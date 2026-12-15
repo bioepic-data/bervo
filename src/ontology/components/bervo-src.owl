@@ -79001,6 +79001,872 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0004356 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004356">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Thickness of a single cell wall of a xylem tracheid measured in transverse wood section, across an entire growth ring or within earlywood or latewood.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Tracheid wall thickness</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>WT</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>WT_early</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>WT_late</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Wood interconduit wall thickness (BERVO:0002678), which measures the double cell wall shared by two adjacent conduits.</rdfs:comment>
+        <rdfs:label>Tracheid cell wall thickness</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001366"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004357 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004357">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Dimensionless mechanical reinforcement index of xylem tracheids calculated as the square of double cell wall thickness divided by tracheid lumen diameter, reflecting resistance to implosion under negative water potential.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>TSR</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>TSR_early</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>TSR_late</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Thickness-to-span ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Wood fibre wall thickness to lumen diameter ratio (BERVO:0002668), which applies to xylem fibres and is unsquared.</rdfs:comment>
+        <rdfs:label>Tracheid thickness-to-span ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001366"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004358 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004358">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Proportion of transverse xylem cross-sectional area occupied by tracheid lumina, evaluated across a growth ring or within earlywood or latewood.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>LF</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>LF_early</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>LF_late</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Wood tracheid area fraction (BERVO:0003595), which includes both cell walls and lumina, and Wood fibre lumen fraction (BERVO:0002672), which applies to xylem fibres.</rdfs:comment>
+        <rdfs:label>Tracheid lumen fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001366"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004359 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004359">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000049"/>
+        <obo:IAO_0000115>Dimensionless color index computed from red, green, and blue digital image channel intensities as green divided by the sum of red, green, and blue intensities, widely used to track canopy greenness and phenology from digital repeat photography.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>GCC</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Canopy green chromatic coordinate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>smoothGCC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Green chromatic coordinate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001546"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004360 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004360">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000035"/>
+        <obo:IAO_0000115>Day of year marking the onset of seasonal canopy green-up or active leaf emergence within an annual growth cycle.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>SOS DOY</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Leaf_SOS_DOY</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Start of season day of year</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Start of growing season day of year</rdfs:label>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001545"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001546"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004361 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004361">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000035"/>
+        <obo:IAO_0000115>Day of year marking maximum seasonal canopy greenness or peak vegetative development within an annual growth cycle.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>POS DOY</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Leaf_POS_DOY</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Peak of season day of year</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Peak of growing season day of year</rdfs:label>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001545"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001546"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004362 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004362">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000035"/>
+        <obo:IAO_0000115>Day of year marking completion of autumn canopy senescence or termination of active leaf function within an annual growth cycle.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>EOS DOY</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>End of season day of year</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Leaf_EOS_DOY</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>End of growing season day of year</rdfs:label>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001545"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001546"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004363 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004363">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002205"/>
+        <obo:IAO_0000115>Net rate of methane exchange across leaf surfaces per unit leaf area per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Leaf CH4 flux</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>flux_leaf_ch4</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Leaf methane flux</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000531"/>
+        <bervo:BERVO_has_unit>nmol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.m-2.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004364 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004364">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Modified double bond equivalent accounting for heteroatoms (oxygen, nitrogen, sulfur, phosphorus) to represent the minimum number of carbon-carbon double bonds plus rings in an organic molecular formula, calculated per Koch and Dittmar (2006, 2016).</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DBE_AI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>DBE-AI</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Double bond equivalent for aromaticity index</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Aromatic double bond equivalent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004365 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004365">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Difference between double bond equivalent and the number of oxygen atoms in an organic molecular formula, isolating carbon-carbon unsaturation by subtracting potential carbonyl double bonds.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DBE-O</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>DBE_O</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Double bond equivalent minus oxygen</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Oxygen-corrected double bond equivalent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004366 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004366">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Double bond equivalent divided by the number of carbon atoms in an organic molecular formula, expressing degree of unsaturation per carbon atom.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DBE/C</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>DBE_C</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Double bond equivalent per carbon</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Carbon-normalized double bond equivalent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004367 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004367">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Molar ratio of nitrogen atoms to carbon atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>N:C molar ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>N/C ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>NtoC_ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Organic matter nitrogen to carbon molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000225"/>
+        <bervo:BERVO_has_unit>mol{N}.mol-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004368 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004368">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Molar ratio of phosphorus atoms to carbon atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>P:C molar ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>P/C ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>PtoC_ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Organic matter phosphorus to carbon molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000211"/>
+        <bervo:BERVO_has_unit>mol{P}.mol-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004369 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004369">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Molar ratio of nitrogen atoms to phosphorus atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>N:P molar ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>N/P ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>NtoP_ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Organic matter nitrogen to phosphorus molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001297"/>
+        <bervo:BERVO_has_unit>mol{N}.mol-1{P}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004370 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004370">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Exact IUPAC molecular mass rescaled by setting the mass of a chosen repeating chemical unit (commonly CH2, 14.01565 u) to its integer nominal mass (14 u) to align homologous series in high-resolution mass spectrometry.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>CH2 Kendrick mass</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>kmass.CH2</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Kendrick mass</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>u</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004371 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004371">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Difference between nominal integer Kendrick mass and exact Kendrick mass for an organic molecular ion, remaining constant across members of a homologous series.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>KMD</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Kendrick defect</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>kdefect.CH2</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Kendrick mass defect</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
+        <bervo:BERVO_has_unit>u</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004372 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004372">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Dimensionless stoichiometric coupling parameter (lambda) expressing the number of catabolic organic carbon oxidation reactions required to thermodynamically drive one unit of anabolic microbial biomass synthesis (Song et al., 2020).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Thermodynamic efficiency lambda</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>lamO2</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>lamO20</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Carbon oxidation thermodynamic efficiency</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004373 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004373">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
+        <obo:IAO_0000115>Gibbs free energy change of the organic carbon oxidation half-reaction expressed per mole of organic compound rather than per mole of elemental carbon.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>delGd</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>delGd0</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Complements Carbon oxidation Gibbs free energy (BERVO:0003505), which is normalized per mole of carbon.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Carbon oxidation Gibbs free energy per mole of compound</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000288"/>
+        <bervo:BERVO_has_unit>kJ.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004374 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004374">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Dimensionless optical ratio of dissolved organic matter fluorescence intensity to ultraviolet-visible light absorbance at specified wavelengths, indicating relative fluorescence quantum yield.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>RFE</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Relative fluorescence efficiency</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000236"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000505"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000800"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004375 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004375">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Relative contribution of an individual parallel factor analysis (PARAFAC) fluorophore component to total modeled fluorescence intensity of dissolved organic matter.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PARAFAC component percentage</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>comp1_per</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Dissolved organic matter PARAFAC component relative abundance</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000505"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000800"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004376 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004376">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total concentration of dissolved and particulate organic carbon per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>TOC concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Water TOC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Water total organic carbon concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004377 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004377">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total concentration of organic and inorganic carbon in dissolved and particulate forms per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total carbon concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Water TC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Water total carbon concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004378 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004378">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total concentration of dissolved and particulate inorganic carbon species per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total inorganic carbon concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Water TIC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Dissolved inorganic carbon concentration (BERVO:0002192), which refers specifically to the filtered dissolved fraction.</rdfs:comment>
+        <rdfs:label>Water total inorganic carbon concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001414"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004379 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004379">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Concentration of suspended particulate organic carbon retained by filtration per unit volume of water.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Water POC</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>poc_mg_l</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Matrix-general freshwater and coastal counterpart to Sea water particulate organic carbon molar concentration (BERVO:0003147).</rdfs:comment>
+        <rdfs:label>Water particulate organic carbon concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>mg{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{C}.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000802"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004380 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004380">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Mass or molar ratio of dissolved organic carbon concentration to total dissolved nitrogen concentration in water.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DOC:TDN ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>doc_tdn</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>doc_to_tdn</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Dissolved organic carbon to total dissolved nitrogen ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000109"/>
+        <bervo:BERVO_has_unit>g{C}.g-1{N}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{C}.mol-1{N}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000800"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004381 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004381">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Mass or molar ratio of particulate organic carbon concentration to total nitrogen concentration in suspended particulate matter in water.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>POC:TN ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>poc_to_tn</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Particulate organic carbon to total nitrogen ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000109"/>
+        <bervo:BERVO_has_unit>g{C}.g-1{N}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{C}.mol-1{N}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000801"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004382 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004382">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Total or size-class volume of suspended particles per unit volume of water, typically measured by in situ laser diffraction.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Particle volume concentration</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>conc_ul_l_size_cl</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Suspended particle volume concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000190"/>
+        <bervo:BERVO_has_unit>uL.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004383 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004383">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
+        <obo:IAO_0000115>Rate of dissolved oxygen consumption by aerobic microbial respiration per unit volume of sediment or sediment-water incubation mixture per unit time.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Normalized_Respiration_Rate_mg_DO_per_H_per_L_sediment</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Sediment oxygen consumption rate</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Sediment aerobic respiration rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>mg{O2}.L-1.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000539"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004384 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004384">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
+        <obo:IAO_0000115>Mass of organic carbon extracted into aqueous solution from sediment or soil per unit dry solid mass, commonly measured as non-purgeable organic carbon.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>WEOC</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Extractable_NPOC_mg_per_kg</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Water-extractable NPOC</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Water-extractable organic carbon content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>g{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mg{C}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004385 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004385">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
+        <obo:IAO_0000115>Mass of total dissolved nitrogen extracted into aqueous solution from sediment or soil per unit dry solid mass.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>WETN</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Extractable_TN_mg_per_kg</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Water-extractable TN</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Water-extractable total nitrogen content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>g{N}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mg{N}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004386 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004386">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000047"/>
+        <obo:IAO_0000115>Ratio of radiogenic strontium-87 to stable strontium-86 in water, soil, rock, or biological tissue, used to trace mineral weathering sources and plant nutrient uptake depth.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>87Sr/86Sr</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>87Sr_86Sr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Strontium isotope ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Strontium-87 to strontium-86 isotope ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001551"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000619"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004387 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004387">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Molar ratio of magnesium to strontium in water, soil extract, or biological tissue, used alongside strontium isotopes to partition mineral weathering and atmospheric sources.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Mg:Sr molar ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Calculated_Mg-Sr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Mg_Sr_molar</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Magnesium to strontium molar ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001550"/>
+        <bervo:BERVO_has_unit>mol{Mg}.mol-1{Sr}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000207"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000619"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004388 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004388">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000052"/>
+        <obo:IAO_0000115>Calendar-year age before present (1950 CE) obtained by calibrating a conventional radiocarbon age against an atmospheric or marine radiocarbon calibration curve.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Calibrated 14C age</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>cal BP</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>cal_median_BP</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Distinct from Conventional radiocarbon age (BERVO:0003491), which is expressed in uncalibrated radiocarbon years before 1950 CE.</rdfs:comment>
+        <rdfs:label>Calibrated radiocarbon age</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001392"/>
+        <bervo:BERVO_has_unit>a</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001425"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004389 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004389">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Dimensionless positive integer rank indicating the hierarchical position of a stream or river reach within a branching drainage network (such as Strahler stream order).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>RA_SO</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Strahler stream order</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Stream order</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004390 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004390">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Longitudinal slope of a stream or river channel reach, expressed as change in bed or water-surface elevation per unit channel length.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Stream gradient</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>River gradient</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>sgr_dk_rav</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Stream channel gradient</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000031"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m.km-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004391 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004391">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Wetted cross-sectional area of a stream or river channel measured perpendicular to the direction of flow.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Channel cross-sectional area</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>RA_xam2</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Stream cross-sectional area</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000079"/>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004392 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004392">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Dimensionless fraction of a river reach&apos;s total annual discharge volume that can be withheld by upstream dams and reservoirs.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>DOR</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Degree of dam regulation</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>dor_pc_pva</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Degree of river regulation</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004393 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004393">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Categorical classification of a stream reach according to the seasonal persistence of surface flow (such as perennial, intermittent, or ephemeral).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Flow permanence</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Intermittent_or_Perennial</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Stream flow permanence class</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004394 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004394">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Categorical geomorphological classification of river or stream channel planform pattern (such as single-channel straight, single-channel meandering, or multi-channel braided).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Channel planform</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Hydrogeomorphology</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Stream channel planform class</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004395 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004395">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Ordinal categorical estimate of the proportion of streambed or substrate surface covered by benthic algal mats.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Algal mat cover</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Algal_Mat_Coverage</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Benthic algal mat cover class</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001548"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004396 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004396">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Ordinal categorical estimate of the proportion of a stream channel or water body occupied by aquatic macrophytes.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Macrophyte cover</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Macrophyte_Coverage</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Aquatic macrophyte cover class</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001547"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004397 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004397">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
+        <obo:IAO_0000115>Mass of soil detached and eroded per unit land surface area per unit time, aggregated across a hillslope, reach catchment, or watershed.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Soil erosion rate</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ero_kh_cav</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ero_kh_uav</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Area-normalized counterpart to EcoSIM grid-cell-step Erosion rate (BERVO:0001254).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Catchment soil erosion rate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>kg.har-1.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>t.har-1.a-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001494"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004398 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004398">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
+        <obo:IAO_0000115>Dimensionless meteorological drought index expressing cumulative precipitation over a specified timescale as standard deviations from the median of a fitted long-term probability distribution.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>SPI</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Standardized precipitation index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001228"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004399 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004399">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
+        <obo:IAO_0000115>Dimensionless climatic water-balance index comparing annual precipitation to potential evapotranspiration (Willmott and Feddema formulation, ranging from -1 in arid climates to +1 in wet climates).</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>CMI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>cmi_ix_cyr</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>cmi_ix_uyr</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Climate moisture index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004400 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004400">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
+        <obo:IAO_0000115>Equilibrium partial pressure exerted by water vapor in air at saturation for a given air temperature.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>SVP</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Saturation water vapor pressure</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Saturation vapor pressure</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000518"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_has_unit>Pa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>kPa</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000118"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004401 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004401">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
+        <obo:IAO_0000115>Temperature measured at or immediately above the soil-air or soil-snow interface (typically 1-5 cm above the ground surface), capturing the thermal boundary between the soil and overlying snowpack or near-surface air.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Ground-snow interface temperature</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Ground interface temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000060"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000060"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
@@ -100517,6 +101383,236 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), issue #315</rdfs:comment>
         <rdfs:comment>No cross-reference: NCBITaxon, ENVO, and ODM2 have no exact picophytoplankton size-class concept (issue #315).</rdfs:comment>
         <rdfs:label>Picophytoplankton</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001536 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001536">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000468"/>
+        <obo:IAO_0000115>Stable isotope of oxygen with atomic mass number 17, containing eight protons and nine neutrons.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_33819"/>
+        <oboInOwl:hasExactSynonym>17O</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Oxygen-17</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001537 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001537">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000468"/>
+        <obo:IAO_0000115>Stable non-radiogenic isotope of strontium with atomic mass number 86, used as the reference denominator in radiogenic strontium isotope ratios.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>86Sr</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Strontium-86</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001538 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001538">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000468"/>
+        <obo:IAO_0000115>Stable radiogenic isotope of strontium with atomic mass number 87, produced in part by beta decay of rubidium-87.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>87Sr</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Strontium-87</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001539 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001539">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000220"/>
+        <obo:IAO_0000115>Metalloid chemical element with atomic number 32 and symbol Ge, occurring in trace concentrations in natural waters and silicate minerals.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_30441"/>
+        <oboInOwl:hasExactSynonym>Ge</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Germanium</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001540 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001540">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000220"/>
+        <obo:IAO_0000115>Alkali metal chemical element with atomic number 37 and symbol Rb, occurring in trace concentrations in silicate rocks and natural waters.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_33322"/>
+        <oboInOwl:hasExactSynonym>Rb</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Rubidium</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001541 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001541">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000220"/>
+        <obo:IAO_0000115>Alkali metal chemical element with atomic number 55 and symbol Cs, occurring in trace concentrations in crustal minerals and natural waters.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_30514"/>
+        <oboInOwl:hasExactSynonym>Caesium</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Cs</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Cesium</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001542 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001542">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000220"/>
+        <obo:IAO_0000115>Lanthanide rare-earth chemical element with atomic number 63 and symbol Eu, used as a geochemical tracer of redox and mineral weathering processes.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_32999"/>
+        <oboInOwl:hasExactSynonym>Eu</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Europium</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001543 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001543">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8001510"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Portion of a wood growth ring formed during the early part of a growing season, typically characterized by larger conduit lumina and thinner cell walls than latewood.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/PO_0004515"/>
+        <oboInOwl:hasExactSynonym>Early wood</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Springwood</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Earlywood</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001544 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001544">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8001510"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Portion of a wood growth ring formed during the later part of a growing season, typically characterized by narrower conduit lumina and thicker cell walls than earlywood.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/PO_0004516"/>
+        <oboInOwl:hasExactSynonym>Late wood</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Summerwood</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Latewood</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001545 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001545">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000238"/>
+        <obo:IAO_0000115>Portion of the annual cycle during which climatic and environmental conditions permit active plant growth and physiological development.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Growing season</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001546 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001546">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000558"/>
+        <obo:IAO_0000115>Seasonal timing and progression of recurring plant life-cycle events such as budburst, leaf-out, flowering, peak greenness, and senescence.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Phenology</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Plant phenology</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001547 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001547">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
+        <obo:IAO_0000115>Macroscopic vascular plant or macroalga growing in or near water bodies, either emergent, floating, or submerged.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Macrophyte</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Aquatic macrophyte</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001548 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001548">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000402"/>
+        <obo:IAO_0000115>Cohesive benthic layer or biofilm dominated by algae and associated microorganisms growing on submerged sediments, rocks, or streambeds.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_01001189"/>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Algal mat</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001549 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001549">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000303"/>
+        <obo:IAO_0000115>Multi-way tensor decomposition method used to separate three-dimensional fluorescence excitation-emission matrices of dissolved organic matter into independent fluorophore components.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>PARAFAC</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Parallel factor analysis</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001550 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001550">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <obo:IAO_0000115>Ratio of magnesium abundance to strontium abundance in a water, soil, rock, or biological sample.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>Mg/Sr ratio</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Mg:Sr ratio</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Magnesium to strontium ratio</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001551 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001551">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <obo:IAO_0000115>Ratio of radiogenic strontium-87 abundance to stable non-radiogenic strontium-86 abundance.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>87Sr/86Sr ratio</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Strontium-87 to strontium-86 ratio</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
