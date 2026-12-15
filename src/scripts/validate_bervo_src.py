@@ -85,26 +85,38 @@ ID_BLOCKS = {
 IDRANGES_PREFIX_RE = re.compile(r'idprefix:\s*"([^"]+)"')
 IDRANGES_HEADER_RE = re.compile(r"^\s*(idrange:\d+)\b")
 IDRANGES_ALLOC_RE = re.compile(r'allocatedto:\s*"([^"]+)"')
-IDRANGES_FACET_RE = re.compile(r"xsd:integer\[\s*>=\s*(\d+)\s*,\s*<=\s*(\d+)\s*\]")
+IDRANGES_FACET_RE = re.compile(
+    r"xsd:integer\[\s*(?:"
+    r">=\s*(?P<lo1>\d+)\s*,\s*<=\s*(?P<hi1>\d+)"
+    r"|<=\s*(?P<hi2>\d+)\s*,\s*>=\s*(?P<lo2>\d+)"
+    r")\s*\]"
+)
 
 
-def load_id_ranges(path: Path) -> tuple[str | None, list[tuple[int, int, str]]]:
-    """Parse ``idprefix`` and declared ``(lo, hi, label)`` ranges from a Manchester idranges file."""
+def load_id_ranges(
+    path: Path,
+) -> tuple[str | None, list[tuple[int, int, str]], list[str]]:
+    """Parse ``idprefix``, declared ``(lo, hi, label)`` ranges, and unparsed ``idrange:N`` names."""
     text = path.read_text(encoding="utf-8")
     prefix_match = IDRANGES_PREFIX_RE.search(text)
     id_prefix = prefix_match.group(1) if prefix_match else None
     ranges: list[tuple[int, int, str]] = []
+    unparsed: list[str] = []
     for chunk in re.split(r"(?m)^\s*Datatype:", text)[1:]:
         header_match = IDRANGES_HEADER_RE.match(chunk)
         if not header_match:
             continue
+        block_name = header_match.group(1)
         facet_match = IDRANGES_FACET_RE.search(chunk)
         if not facet_match:
+            unparsed.append(block_name)
             continue
+        lo = int(facet_match.group("lo1") or facet_match.group("lo2"))
+        hi = int(facet_match.group("hi1") or facet_match.group("hi2"))
         alloc_match = IDRANGES_ALLOC_RE.search(chunk)
-        label = alloc_match.group(1) if alloc_match else header_match.group(1)
-        ranges.append((int(facet_match.group(1)), int(facet_match.group(2)), label))
-    return id_prefix, ranges
+        label = alloc_match.group(1) if alloc_match else block_name
+        ranges.append((lo, hi, label))
+    return id_prefix, ranges, unparsed
 
 
 VALID_TYPES = {"Class", "owl:Class", "owl:AnnotationProperty", "owl:ObjectProperty"}
@@ -353,12 +365,22 @@ def validate(
     )
     idranges_path = path.parent / DEFAULT_IDRANGES_NAME
     if idranges_path.exists():
-        id_prefix, id_ranges = load_id_ranges(idranges_path)
-        if id_prefix != EXPECTED_ID_PREFIX:
+        id_prefix, id_ranges, unparsed_blocks = load_id_ranges(idranges_path)
+        if id_prefix is None:
+            report.error(
+                None,
+                f"{idranges_path.name} declares no idprefix; expected {EXPECTED_ID_PREFIX!r}",
+            )
+        elif id_prefix != EXPECTED_ID_PREFIX:
             report.error(
                 None,
                 f"{idranges_path.name} declares idprefix {id_prefix!r}; "
                 f"expected {EXPECTED_ID_PREFIX!r}",
+            )
+        for block_name in unparsed_blocks:
+            report.error(
+                None,
+                f"{idranges_path.name} has unparseable xsd:integer facet in {block_name}",
             )
         if not id_ranges:
             report.error(None, f"{idranges_path.name} declares no numeric ID ranges")

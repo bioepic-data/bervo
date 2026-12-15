@@ -857,8 +857,9 @@ class TestIdRanges(ValidatorTestCase):
 
     def test_checked_in_idranges_matches_bervo_scheme(self):
         idranges = REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl"
-        id_prefix, ranges = validator.load_id_ranges(idranges)
+        id_prefix, ranges, unparsed = validator.load_id_ranges(idranges)
         self.assertEqual(id_prefix, validator.EXPECTED_ID_PREFIX)
+        self.assertEqual(unparsed, [])
         self.assertEqual(
             ranges,
             [
@@ -887,12 +888,28 @@ class TestIdRanges(ValidatorTestCase):
         self.assertTrue(any("idprefix" in e for e in report.errors), report.errors)
         self.assertFalse(any(e.startswith("row 1:") for e in report.errors), report.errors)
 
+    def test_missing_idprefix_reports_clear_error(self):
+        csv_path = self.write([ROOT, row("BERVO:0000001", "Valid term")])
+        text = (REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl").read_text(encoding="utf-8")
+        stripped = validator.re.sub(r'\s*idprefix:\s*"[^"]+",?\n', "\n", text)
+        self.assertNotEqual(stripped, text)
+        (csv_path.parent / "bervo-idranges.owl").write_text(stripped, encoding="utf-8")
+        report = validator.validate(csv_path)
+        self.assertTrue(any("declares no idprefix" in e for e in report.errors), report.errors)
+
     def test_idranges_block_without_allocatedto_still_parses(self):
         text = (REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl").read_text(encoding="utf-8")
-        stripped = text.replace('    Annotations: \n        allocatedto: "variables"\n', "")
+        stripped = validator.re.sub(
+            r'^\s*Annotations:\s*\n\s*allocatedto:\s*"variables"\s*\n',
+            "",
+            text,
+            flags=validator.re.MULTILINE,
+        )
+        self.assertNotEqual(stripped, text)
         tmp = Path(self.tmp.name) / "no-alloc-idranges.owl"
         tmp.write_text(stripped, encoding="utf-8")
-        _, ranges = validator.load_id_ranges(tmp)
+        _, ranges, unparsed = validator.load_id_ranges(tmp)
+        self.assertEqual(unparsed, [])
         self.assertEqual(
             ranges,
             [
@@ -901,6 +918,26 @@ class TestIdRanges(ValidatorTestCase):
                 (9000000, 9999999, "grouping classes"),
             ],
         )
+
+    def test_reversed_bound_order_parses_cleanly(self):
+        text = (REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl").read_text(encoding="utf-8")
+        flipped = text.replace(">= 8000000 , <= 8999999", "<= 8999999 , >= 8000000")
+        self.assertNotEqual(flipped, text)
+        tmp = Path(self.tmp.name) / "flipped-idranges.owl"
+        tmp.write_text(flipped, encoding="utf-8")
+        _, ranges, unparsed = validator.load_id_ranges(tmp)
+        self.assertEqual(unparsed, [])
+        self.assertIn((8000000, 8999999, "concepts"), ranges)
+
+    def test_unparseable_idrange_block_is_an_error(self):
+        csv_path = self.write([ROOT, row("BERVO:0000001", "Valid term")])
+        text = (REPO_ROOT / "src" / "ontology" / "bervo-idranges.owl").read_text(encoding="utf-8")
+        broken = text.replace("xsd:integer[>= 8000000 , <= 8999999]", "xsd:integer[> 8000000]")
+        self.assertNotEqual(broken, text)
+        (csv_path.parent / "bervo-idranges.owl").write_text(broken, encoding="utf-8")
+        report = validator.validate(csv_path)
+        self.assertTrue(any("unparseable xsd:integer facet in idrange:2" in e for e in report.errors), report.errors)
+        self.assertFalse(any(e.startswith("row 1:") for e in report.errors), report.errors)
 
 
 if __name__ == "__main__":
