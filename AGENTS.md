@@ -230,8 +230,8 @@ Numeric IDs are 7 digits, allocated in blocks by term kind:
 
 | Block | Range | Kind | Approx. count |
 | --- | --- | --- | --- |
-| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~4,240 |
-| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,505 |
+| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~4,290 |
+| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,520 |
 | `9xxxxxx` | `BERVO:9000000`–`BERVO:9999999` | Grouping classes | ~53 |
 
 A grouping of concepts takes an `8xxxxxx` ID, like the concepts it groups: `Mineral`
