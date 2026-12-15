@@ -79167,12 +79167,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004364">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
-        <obo:IAO_0000115>Modified double bond equivalent accounting for heteroatoms (oxygen, nitrogen, sulfur, phosphorus) to represent the minimum number of carbon-carbon double bonds plus rings in an organic molecular formula, calculated per Koch and Dittmar (2006, 2016).</obo:IAO_0000115>
+        <obo:IAO_0000115>Modified double bond equivalent accounting for oxygen and sulfur heteroatoms (1 + C - O - S - 0.5H) to represent the minimum number of carbon-carbon double bonds plus rings in an organic molecular formula, forming the numerator of the Koch and Dittmar (2006, 2016) aromaticity index.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>DBE_AI</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>Aromatic double bond equivalent</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>DBE-AI</oboInOwl:hasRelatedSynonym>
-        <oboInOwl:hasRelatedSynonym>Double bond equivalent for aromaticity index</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:label>Aromatic double bond equivalent</rdfs:label>
+        <rdfs:label>Aromaticity index double bond equivalent</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000237"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79222,8 +79222,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004367">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
         <obo:IAO_0000115>Molar ratio of nitrogen atoms to carbon atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
-        <oboInOwl:hasExactSynonym>N:C molar ratio</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>N/C ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>N:C molar ratio</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>NtoC_ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Organic matter nitrogen to carbon molar ratio</rdfs:label>
@@ -79240,8 +79239,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004368">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
         <obo:IAO_0000115>Molar ratio of phosphorus atoms to carbon atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
-        <oboInOwl:hasExactSynonym>P:C molar ratio</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>P/C ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>P:C molar ratio</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>PtoC_ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Organic matter phosphorus to carbon molar ratio</rdfs:label>
@@ -79258,8 +79256,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004369">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
         <obo:IAO_0000115>Molar ratio of nitrogen atoms to phosphorus atoms in an organic molecular formula or organic matter pool.</obo:IAO_0000115>
-        <oboInOwl:hasExactSynonym>N:P molar ratio</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasRelatedSynonym>N/P ratio</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>N:P molar ratio</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>NtoP_ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Organic matter nitrogen to phosphorus molar ratio</rdfs:label>
@@ -79315,6 +79312,7 @@
         <oboInOwl:hasRelatedSynonym>lamO2</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>lamO20</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Higher lambda values indicate more catabolic oxidation reactions required per unit of anabolic biomass synthesis (i.e., lower thermodynamic efficiency); label follows Song et al. (2020) and WHONDRS CoreMS data dictionaries.</rdfs:comment>
         <rdfs:label>Carbon oxidation thermodynamic efficiency</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
