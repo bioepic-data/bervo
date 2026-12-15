@@ -360,8 +360,10 @@ queries that ODK runs during `make test`.
    unresolvable parent. The validator catches it; ROBOT does not.
 4. **Labels must be unique.** Case-insensitively, and after normalising whitespace,
    punctuation, and diacritics. The ontology has had duplicate-label bugs before.
-5. **Keep `bervo-idranges.owl` in sync with the ID block table.** `just validate` checks
-   its `idprefix` and numeric ranges against `bervo-src.csv`.
+5. **Keep `bervo-idranges.owl` in sync with the ID block table.** `bervo-idranges.owl` is
+   the source of truth for declared numeric ranges: `just validate` checks `bervo-src.csv`
+   IDs and `idprefix` against it, and `just test` checks the file against the documented
+   block table.
 6. **Don't add release artefacts to a content PR.** `bervo-full.owl` alone is 3.5 MB.
 7. **Docker is required for full ODK QC.** `just validate` and `just test` run without it;
    `just qc` does not.
