@@ -62,7 +62,7 @@ Across the 38 variable-supplying datasets, the large majority of scientific obse
 
 ## New supporting concepts added
 
-Sixteen supporting concepts (`BERVO:8001536`–`BERVO:8001551`) were added covering isotopes, trace elements, wood growth-ring zones, plant phenology, aquatic biota/mats, PARAFAC decomposition, and geochemical ratios:
+Fifteen supporting concepts (`BERVO:8001536`–`BERVO:8001545`, `BERVO:8001547`–`BERVO:8001551`; `BERVO:8001546` was retired during PR review in favor of existing `Phenological progress` `BERVO:8000011`) were added covering isotopes, trace elements, wood growth-ring zones, growing season, aquatic biota/mats, PARAFAC decomposition, and geochemical ratios:
 
 | BERVO term | ID | Parent | Cross-reference |
 | --- | --- | --- | --- |
@@ -76,9 +76,8 @@ Sixteen supporting concepts (`BERVO:8001536`–`BERVO:8001551`) were added cover
 | Earlywood | `BERVO:8001543` | Wood | `PO:0004515` |
 | Latewood | `BERVO:8001544` | Wood | `PO:0004516` |
 | Growing season | `BERVO:8001545` | Time |  |
-| Plant phenology | `BERVO:8001546` | Biological process |  |
 | Aquatic macrophyte | `BERVO:8001547` | Plant |  |
-| Algal mat | `BERVO:8001548` | Environmental material | `ENVO:01001189` |
+| Algal mat | `BERVO:8001548` | Environmental material |  |
 | Parallel factor analysis | `BERVO:8001549` | Method |  |
 | Magnesium to strontium ratio | `BERVO:8001550` | Ratio |  |
 | Strontium-87 to strontium-86 ratio | `BERVO:8001551` | Ratio |  |
@@ -91,9 +90,9 @@ Forty-six variable terms (`BERVO:0004356`–`BERVO:0004401`) were added across f
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `WT`, `WT_early`, `WT_late` (`#19`) | Tracheid cell wall thickness (`BERVO:0004356`) | Plant trait variable | `um` |
-| `TSR`, `TSR_early`, `TSR_late` (`#19`) | Tracheid thickness-to-span ratio (`BERVO:0004357`) | Plant trait variable | `1` |
-| `LF`, `LF_early`, `LF_late` (`#19`) | Tracheid lumen fraction (`BERVO:0004358`) | Plant trait variable | `1` |
+| `WT`, `WT_early`, `WT_late` (`#19`) | Wood tracheid cell wall thickness (`BERVO:0004356`) | Plant trait variable | `um` |
+| `TSR`, `TSR_early`, `TSR_late` (`#19`) | Wood tracheid thickness-to-span ratio (`BERVO:0004357`) | Plant trait variable | `1` |
+| `LF`, `LF_early`, `LF_late` (`#19`) | Wood tracheid lumen fraction (`BERVO:0004358`) | Plant trait variable | `1` |
 | `gcc`, `smoothGCC` (`#32`) | Green chromatic coordinate (`BERVO:0004359`) | Spectral vegetation index | `1` |
 | `Leaf_SOS_DOY` (`#32`) | Start of growing season day of year (`BERVO:0004360`) | Plant variable | `1` |
 | `Leaf_POS_DOY` (`#32`) | Peak of growing season day of year (`BERVO:0004361`) | Plant variable | `1` |
@@ -104,7 +103,7 @@ Forty-six variable terms (`BERVO:0004356`–`BERVO:0004401`) were added across f
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `DBE_AI` (`#3`, `#11`, `#20`) | Aromatic double bond equivalent (`BERVO:0004364`) | Molecular composition variable | `1` |
+| `DBE_AI` (`#3`, `#11`, `#20`) | Aromaticity index double bond equivalent (`BERVO:0004364`) | Molecular composition variable | `1` |
 | `DBE_O` (`#11`) | Oxygen-corrected double bond equivalent (`BERVO:0004365`) | Molecular composition variable | `1` |
 | `DBE_C` (`#3`, `#20`) | Carbon-normalized double bond equivalent (`BERVO:0004366`) | Molecular composition variable | `1` |
 | `NtoC_ratio` (`#11`) | Organic matter nitrogen to carbon molar ratio (`BERVO:0004367`) | Molecular composition variable | `mol{N}.mol-1{C}` |
@@ -155,7 +154,7 @@ Forty-six variable terms (`BERVO:0004356`–`BERVO:0004401`) were added across f
 
 ## Points to note
 
-- **Wood anatomy disambiguation (`#19`, `BERVO:0004356`–`BERVO:0004358`).** `D`/`D_early`/`D_late` and `TD`/`TD_early`/`TD_late` map directly to existing `Stem conduit diameter` (`BERVO:0002409`, `um`) and `Stem conduit density` (`BERVO:0002410`, `mm-2`), with new `Earlywood` (`BERVO:8001543`, `PO:0004515`) and `Latewood` (`BERVO:8001544`, `PO:0004516`) concepts (both `part_ofs = Wood growth ring`) capturing intra-ring zones. Three genuinely distinct tracheid metrics are added: single-wall `Tracheid cell wall thickness` (`BERVO:0004356`, distinct from double-wall `BERVO:0002678`), Hacke's squared `Tracheid thickness-to-span ratio` (`BERVO:0004357`, distinct from unsquared xylem-fibre `BERVO:0002668`), and `Tracheid lumen fraction` (`BERVO:0004358`, distinct from whole-tracheid `BERVO:0003595` and fibre-specific `BERVO:0002672`).
+- **Wood anatomy disambiguation (`#19`, `BERVO:0004356`–`BERVO:0004358`).** `D`/`D_early`/`D_late` and `TD`/`TD_early`/`TD_late` map directly to existing `Stem conduit diameter` (`BERVO:0002409`, `um`) and `Stem conduit density` (`BERVO:0002410`, `mm-2`), with new `Earlywood` (`BERVO:8001543`, `PO:0004515`) and `Latewood` (`BERVO:8001544`, `PO:0004516`) concepts (both `part_ofs = Wood growth ring`) provided for dataset `contexts` to capture intra-ring zones without minting separate earlywood/latewood variable triples. Three genuinely distinct tracheid metrics are added: single-wall `Wood tracheid cell wall thickness` (`BERVO:0004356`, distinct from double-wall `BERVO:0002678`), Hacke's $(t/b)^2$ `Wood tracheid thickness-to-span ratio` (`BERVO:0004357`, distinct from unsquared xylem-fibre `BERVO:0002668`), and `Wood tracheid lumen fraction` (`BERVO:0004358`, distinct from whole-tracheid `BERVO:0003595` and fibre-specific `BERVO:0002672`).
 - **Completing the CoreMS / FT-ICR-MS molecular-composition suite (`#3`, `#11`, `#20`).** Building on `Molecular composition variable` (`BERVO:9000053`, PR #324), this survey adds the remaining standard CoreMS / WHONDRS metrics: `DBE_AI`, `DBE_O`, and `DBE_C` (`BERVO:0004364`–`BERVO:0004366`), the `N:C`, `P:C`, and `N:P` organic-matter molar ratios (`BERVO:0004367`–`BERVO:0004369`), `Kendrick mass` and `Kendrick mass defect` (`BERVO:0004370`–`BERVO:0004371`, UCUM `u`), Song et al.'s `Carbon oxidation thermodynamic efficiency` (`BERVO:0004372`), and compound-normalized `Carbon oxidation Gibbs free energy per mole of compound` (`BERVO:0004373`, `kJ.mol-1`).
 - **Freshwater/coastal carbon concentrations and calibrated radiocarbon (`#3`, `#7`, `#14`, `#21`).** Bulk `Water total organic carbon concentration` (`BERVO:0004376`), `Water total carbon concentration` (`BERVO:0004377`), `Water total inorganic carbon concentration` (`BERVO:0004378`, unfiltered TIC distinct from dissolved `BERVO:0002192`), and matrix-general `Water particulate organic carbon concentration` (`BERVO:0004379`, counterpart to seawater-only `BERVO:0003147`) fill key gaps in aquatic carbon reporting, while `Calibrated radiocarbon age` (`BERVO:0004388`) complements `Conventional radiocarbon age` (`BERVO:0003491`).
 - **Unmapped survey columns:** PhenoCam camera serial/battery/image-count logs (`#1`, `#8`, `#37`), spectrometer foreoptic/overlap/white-reference settings (`#2`, `#18`), LI-6400XT cuvette/IRGA match diagnostics (`#17`), FT-ICR-MS per-sample peak intensity matrices and CoreMS calibration scores (`#3`, `#11`, `#20`), UAS GNSS/IMU PPK flight telemetry (`#38`), RiverAtlas socioeconomic/ML ensemble diagnostics (`#14`), ESS-DIVE data-management template headers (`#5`), and sample/plot/contact metadata were left unmapped as instrument diagnostics or package bookkeeping.
