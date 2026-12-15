@@ -2694,10 +2694,11 @@
         <oboInOwl:hasRelatedSynonym>DUKM</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:comment>Either &quot;Km&quot; or &quot;Michaelis constant&quot; is the attribute.  Should be &quot;urea hydrolyis&quot; (equation) similar to the equilibrium constants above</rdfs:comment>
+        <rdfs:comment>In EcoSIM SoluteMod.F90:185-191, DUKM is added directly to molar urea N concentration (mol{N}.m-3); the [g m-3] comment in SoluteParMod.F90 is stale.</rdfs:comment>
         <rdfs:comment>SoluteParMod.txt</rdfs:comment>
         <rdfs:label>Km for urea hydrolysis</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000268"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000165"/>
     </Class>
     
@@ -2707,14 +2708,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000139">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000033"/>
-        <obo:IAO_0000115>The inhibition constant for product inhibition of urea hydrolysis following Michaelis-Menten kinetics in soil systems. This parameter quantifies how hydrolysis products reduce the rate of continued urea breakdown and is important for modeling nitrogen release patterns and ammonia volatilization from urea fertilizers in agricultural environments.</obo:IAO_0000115>
+        <obo:IAO_0000115>Inhibition constant for microbial heterotrophic activity concentration regulating urea hydrolysis rate in soil via the inhibition factor 1 / (1 + COMA / DUKI) in EcoSIM (SoluteMod.F90:156,160).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DUKI</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>Either &quot;Ki&quot; or &quot;Inhibition constant&quot; should be the attribute.  Same comment regarding hydrolysis as above.</rdfs:comment>
         <rdfs:comment>SoluteParMod.txt</rdfs:comment>
         <rdfs:label>Ki for urea hydrolysis</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000269"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000165"/>
     </Class>
     
@@ -3594,14 +3595,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000192">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>The upper boundary of carbon to nitrogen ratios that constrains the minimum nitrogen flow accompanying nonstructural carbon transfers between plant storage pools. This stoichiometric constraint ensures coupled carbon-nitrogen cycling within plants and affects nutrient allocation and plant growth responses to changing resource availability.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upper boundary of the nitrogen-to-carbon mass ratio constraining nitrogen flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CNMX = 0.20).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CNMX</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
-        <rdfs:label>Maximum C:N ratio for nonstructural nitrogen transfer</rdfs:label>
+        <rdfs:label>Maximum N:C ratio for nonstructural nitrogen transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{N}.g-1{C}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000225"/>
     </Class>
@@ -3612,14 +3613,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000193">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>The upper boundary of carbon to phosphorus ratios that constrains the minimum phosphorus flow accompanying nonstructural carbon transfers between plant storage pools. This stoichiometric constraint maintains coupled carbon-phosphorus cycling within plants and influences nutrient allocation patterns and plant responses to phosphorus limitation.</obo:IAO_0000115>
+        <obo:IAO_0000115>Upper boundary of the phosphorus-to-carbon mass ratio constraining phosphorus flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CPMX = 0.020).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CPMX</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
-        <rdfs:label>Maximum C:P ratio for nonstructural phosphorus transfer</rdfs:label>
+        <rdfs:label>Maximum P:C ratio for nonstructural phosphorus transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{P}.g-1{C}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000211"/>
     </Class>
@@ -3630,14 +3631,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000194">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>The lower boundary of carbon to nitrogen ratios that constrains the maximum nitrogen flow accompanying nonstructural carbon transfers between plant storage pools. This stoichiometric constraint prevents excessive nitrogen allocation and maintains balanced nutrient cycling within plant tissues and storage compartments.</obo:IAO_0000115>
+        <obo:IAO_0000115>Lower boundary of the nitrogen-to-carbon mass ratio constraining nitrogen flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CNMN = 0.050).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CNMN</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
-        <rdfs:label>Minimum C:N ratio for nonstructural nitrogen transfer</rdfs:label>
+        <rdfs:label>Minimum N:C ratio for nonstructural nitrogen transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000252"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{N}.g-1{C}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000225"/>
     </Class>
@@ -3648,14 +3649,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000195">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>The lower boundary of carbon to phosphorus ratios that constrains the maximum phosphorus flow accompanying nonstructural carbon transfers between plant storage pools. This stoichiometric constraint prevents excessive phosphorus allocation and maintains balanced nutrient cycling within plant tissues and storage systems.</obo:IAO_0000115>
+        <obo:IAO_0000115>Lower boundary of the phosphorus-to-carbon mass ratio constraining phosphorus flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CPMN = 0.005).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CPMN</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
-        <rdfs:label>Minimum C:P ratio for nonstructural phosphorus transfer</rdfs:label>
+        <rdfs:label>Minimum P:C ratio for nonstructural phosphorus transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000252"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{P}.g-1{C}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000211"/>
     </Class>
@@ -7930,7 +7931,7 @@
         <rdfs:label>Surface irrigation ammonium concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000135"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000113"/>
     </Class>
@@ -7949,7 +7950,7 @@
         <rdfs:label>Surface irrigation nitrate concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000135"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
     </Class>
@@ -7968,7 +7969,7 @@
         <rdfs:label>Surface irrigation dihydrogen phosphate concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000135"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000157"/>
     </Class>
@@ -8622,7 +8623,7 @@
         <rdfs:label>Surface irrigation hydrogen phosphate concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000135"/>
-        <bervo:BERVO_has_unit>g.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000073"/>
     </Class>
@@ -9627,13 +9628,15 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The maximum carboxylation rate of Ribulose-1,5-bisphosphate carboxylase/oxygenase enzyme at reference temperature. This Rubisco carboxylase activity determines the upper limit of photosynthetic carbon fixation and is a key parameter for modeling plant photosynthetic capacity under varying environmental conditions.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VmaxRubCarboxyRef_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>VmaxSpecRubCarboxyRef_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantInfoMod.F90:1274-1305 and PhotoSynsMod.F90 use [umol CO2 (gC rubisco)-1 s-1]; the [umol g-1 h-1] comment in PlantPhotosynthesisAPIData.F90 is stale.</rdfs:comment>
         <rdfs:label>Rubisco carboxylase activity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000127"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000249"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>umol.g-1.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{CO2}.g-1{C}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000213"/>
     </Class>
@@ -9646,13 +9649,15 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The rate of oxygen fixation by Ribulose-1,5-bisphosphate carboxylase/oxygenase enzyme leading to photorespiration at reference temperature. This competing oxygenase reaction reduces photosynthetic efficiency and is temperature-dependent, making it crucial for modeling C3 plant responses to climate warming.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VmaxRubOxyRef_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>VmaxSpecRubOxyRef_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantInfoMod.F90:1274-1305 and PhotoSynsMod.F90 use [umol O2 (gC rubisco)-1 s-1]; the [umol g-1 h-1] comment in PlantPhotosynthesisAPIData.F90 is stale.</rdfs:comment>
         <rdfs:label>Rubisco oxygenase activity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000127"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000249"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>umol.g-1.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{O2}.g-1{C}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
     </Class>
     
@@ -9664,13 +9669,15 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The maximum carboxylation rate of phosphoenolpyruvate carboxylase enzyme at reference temperature in C4 photosynthetic plants. This enzyme activity determines the initial carbon dioxide fixation step in the C4 pathway and influences C4 plant productivity in warm climate ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VmaxPEPCarboxyRef_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>VmaxSpecPEPCarboxyRef_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantInfoMod.F90:1274-1305 and PhotoSynsMod.F90 use [umol CO2 (gC PEPC)-1 s-1]; the [umol g-1 h-1] comment in PlantPhotosynthesisAPIData.F90 is stale.</rdfs:comment>
         <rdfs:label>Phosphoenolpyruvate carboxylase activity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000127"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000249"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>umol.g-1.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{CO2}.g-1{C}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000061"/>
     </Class>
@@ -9782,13 +9789,15 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
         <obo:IAO_0000115>The light absorption activity per unit mass of chlorophyll protein controlling the light-dependent reactions in photosynthesis at reference temperature. This chlorophyll activity parameter determines the efficiency of photon capture and electron transport chain initiation, influencing overall photosynthetic performance under varying light conditions.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>SpecChloryfilAct_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>SpecLeafChlAct_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>CanopyDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantInfoMod.F90:1274-1305 and PhotoSynsMod.F90 use [umol e- (gC chl)-1 s-1]; the [umol g-1 h-1] comment in PlantPhotosynthesisAPIData.F90 is stale.</rdfs:comment>
         <rdfs:label>Chlorophyll activity</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000127"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000249"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>umol.g-1.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol{electron}.g-1{C}.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000214"/>
     </Class>
@@ -13171,12 +13180,14 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>The carbon to nitrogen mass ratio in nonstructural plant compounds that can be redistributed within the plant, including sugars, amino acids, and lipids not bound in structural tissues. This carbon to nitrogen ratio in remobilizable nonstructural biomass affects plant resource allocation and stress response capacity.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>rCNNonstRemob_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>rProteinC2LeafN_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>In current EcoSIM (PlantInfoMod.F90), rCNNonstRemob_pft was replaced by rProteinC2LeafN_pft with units of g protein C per g N (g{C}.g-1{N}).</rdfs:comment>
         <rdfs:comment>PlantTraitDataType.txt</rdfs:comment>
         <rdfs:label>C:N ratio in remobilizable nonstructural biomass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.g-1{N}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000109"/>
     </Class>
@@ -13189,12 +13200,14 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>The carbon to phosphorus mass ratio in nonstructural plant compounds that can be redistributed within the plant, representing the stoichiometry of mobile nutrient reserves. This carbon to phosphorus ratio in remobilizable nonstructural biomass influences plant growth response and nutrient use efficiency under varying resource conditions.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>rCPNonstRemob_pft</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>rProteinC2LeafP_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>In current EcoSIM (PlantInfoMod.F90), rCPNonstRemob_pft was replaced by rProteinC2LeafP_pft with units of g protein C per g P (g{C}.g-1{P}).</rdfs:comment>
         <rdfs:comment>PlantTraitDataType.txt</rdfs:comment>
         <rdfs:label>C:P ratio in remobilizable nonstructural biomass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000785"/>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.g-1{P}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000072"/>
     </Class>
@@ -20549,10 +20562,11 @@
         <obo:IAO_0000115>The maximum fraction of nitrogen that can be remobilized from microbial biomass during nutrient stress or death. This parameter controls nitrogen cycling efficiency and determines how much microbial nitrogen becomes available for plant uptake or other biogeochemical processes.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RCCX</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Dimensionless upper-limit remobilization fraction (0.833) in EcoSIM NitroPars.F90:26.</rdfs:comment>
         <rdfs:comment>NitroPars.txt</rdfs:comment>
         <rdfs:label>Maximum remobilization of microbial nitrogen</rdfs:label>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000167"/>
     </Class>
@@ -20583,10 +20597,11 @@
         <obo:IAO_0000115>The maximum fraction of phosphorus that can be remobilized from microbial biomass during nutrient limitation or cell death. This parameter controls phosphorus availability for plant uptake and affects the overall phosphorus cycling dynamics in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>RCCY</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Dimensionless upper-limit remobilization fraction (0.833) in EcoSIM NitroPars.F90:29.</rdfs:comment>
         <rdfs:comment>NitroPars.txt</rdfs:comment>
         <rdfs:label>Maximum remobilization of microbial phosphorus</rdfs:label>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
     </Class>
@@ -20912,13 +20927,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001189">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000034"/>
-        <obo:IAO_0000115>The maximum rate of hydrogen oxidation per unit methanogenic biomass during methane production from hydrogen and carbon dioxide. This parameter determines the efficiency of hydrogenotrophic methanogenesis in anaerobic environments where hydrogen gas is available as an electron donor.</obo:IAO_0000115>
+        <obo:IAO_0000115>Maximum specific catabolic carbon transformation rate per unit methanogenic microbial biomass carbon during hydrogenotrophic methanogenesis from hydrogen and carbon dioxide.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>VMXC</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <oboInOwl:hasRelatedSynonym>VMXCH4gH2</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Aligned to EcoSIM MethanogenMod.F90 (renamed VMXCH4gH2), where the parameter represents carbon transformation rate in g{C}.g-1{C}.h-1 and is multiplied by 8/12 (0.667) to obtain H2 consumption.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>NitroPars.txt</rdfs:comment>
         <rdfs:label>Specific oxidation rates for hydrogenotrophic methanogens</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000277"/>
-        <bervo:BERVO_has_unit>g.g-1{C}.h-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.g-1{C}.h-1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000780"/>
     </Class>
     
@@ -22142,6 +22159,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
         <obo:IAO_0000115>The total rate of ammonium-based fertilizer loss from non-banded application areas due to soil erosion processes caused by surface water flow. This measurement quantifies agricultural nutrient losses that contribute to water quality degradation and represents economic losses of applied fertilizers in farming systems with inadequate erosion control measures.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNH4Soil_Eros_2D</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonium fertilizer erosion non-band</rdfs:label>
@@ -22149,7 +22167,7 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000113"/>
     </Class>
@@ -22160,16 +22178,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001266">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>The total mass flux rate of ammonia fertilizer lost through erosion from non-banded application areas. This parameter quantifies nitrogen loss from agricultural systems and affects both soil fertility and water quality in downstream environments.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of ammonia fertilizer lost through soil erosion from non-banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNH3Soil_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonia fertilizer erosion non-band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
     </Class>
@@ -22182,6 +22201,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
         <obo:IAO_0000115>The total rate of urea fertilizer loss from non-banded application areas through soil erosion processes driven by surface runoff and sediment transport. This parameter is important for quantifying agricultural pollution sources, assessing fertilizer use efficiency, and understanding the environmental impacts of nitrogen fertilizer management in cropland systems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XUreaSoil_Eros_2D</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total urea fertilizer erosion non-band</rdfs:label>
@@ -22189,7 +22209,7 @@
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000165"/>
     </Class>
@@ -22200,16 +22220,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001268">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Total NO3 fertilizer erosion non-band refers to the total amount of nitrate (NO3) from non-banded fertilizer applications that is lost due to erosion. Non-banded fertilizer applications are those in which the fertilizer is distributed across the soil surface, rather than being applied in a band or strip. Erosion, usually caused by rainfall and runoff, can carry away these surface-applied nutrients, potentially leading to decreased fertilizer efficiency, reduced plant growth and yield, and environmental pollution due to nutrient runoff.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of nitrate fertilizer lost through soil erosion from non-banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNO3Soil_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total nitrate fertilizer erosion non-band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000556"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
     </Class>
@@ -22220,16 +22241,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001269">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Total NH4 fertilizer erosion band refers to the loss of ammonium (NH4) nutrient from the soil due to erosion. This generally occurs when the NH4 fertilizer has been applied in a banding method (a specific method of applying fertilizer in soil), and erosion happens due to factors such as heavy rain, wind, or other environmental conditions. The amount of erosion can affect the availability of NH4 for plants and can have a significant impact on crop productivity and environmental quality.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of ammonium fertilizer lost through soil erosion from banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNH4Band_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonium fertilizer erosion band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000175"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000113"/>
     </Class>
@@ -22240,16 +22262,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001270">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>The total mass flux rate of ammonia fertilizer lost through erosion from banded application areas. This parameter helps assess the effectiveness of banded fertilizer application methods in reducing nutrient losses compared to broadcast applications.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of ammonia fertilizer lost through soil erosion from banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNH3Band_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total ammonia fertilizer erosion band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000175"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000015"/>
     </Class>
@@ -22260,16 +22283,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001271">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>Total urea fertilizer erosion band refers to the total amount of urea fertilizer that has been eroded from a specific area or &apos;band&apos; as a result of various processes such as rainfall, wind, or human activity. This can be an important parameter in agricultural and environmental studies as it can provide information about the effectiveness of fertilizer application practices and the potential for nutrient losses and environmental contamination.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of urea fertilizer lost through soil erosion from banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XUreaBand_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total urea fertilizer erosion band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000175"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000165"/>
     </Class>
@@ -22280,16 +22304,17 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001272">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000019"/>
-        <obo:IAO_0000115>The total mass flux rate of nitrate fertilizer lost through erosion from banded application areas. This parameter quantifies nitrogen losses from precision fertilizer placement methods and affects agricultural sustainability and environmental quality.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total molar nitrogen flux rate of nitrate fertilizer lost through soil erosion from banded application areas across a grid cell.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>XNO3Band_Eros_2D</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Converted in EcoSIM SedimentDataType.F90 to *_molN_2D molar nitrogen erosion flux (mol{N}.h-1/{grid}).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>SedimentDataType.txt</rdfs:comment>
         <rdfs:label>Total nitrate fertilizer erosion band</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000020"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000153"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000175"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
-        <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mol{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000160"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000168"/>
     </Class>
@@ -28498,15 +28523,15 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001657">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000030"/>
-        <obo:IAO_0000115>The mass of organic carbon per unit mass of soil, representing carbon content from decomposed plant and animal matter. This parameter controls soil fertility, structure, and carbon storage capacity, fundamental for soil quality assessment and carbon cycle modeling.</obo:IAO_0000115>
+        <obo:IAO_0000115>Total mass of organic carbon stored in a vertically resolved soil layer across a grid cell, initialized from SoilOrgM_vr(ielmc, ...) in EcoSIM (StartsMod.F90:793, Hour1Mod.F90:946).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>SOC concentration</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>ORGCX_vr</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>Label retains legacy EcoSIM phrasing &apos;concentration&apos;, but ORGCX_vr holds grid-cell layer organic carbon mass in g{C}/{grid}.</rdfs:comment>
         <rdfs:comment>SOMDataType.txt</rdfs:comment>
         <rdfs:label>Soil organic carbon concentration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
-        <bervo:BERVO_has_unit>g.Mg-1</bervo:BERVO_has_unit>
-        <bervo:BERVO_has_unit>g.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
     </Class>
@@ -31096,10 +31121,11 @@
         <obo:IAO_0000115>The volumetric water content present within the smallest pore spaces in soil, typically less than 30 micrometers in diameter, where water is held at high matric potentials. This water fraction is relatively immobile and represents the portion of soil water that is tightly held against gravitational drainage, affecting plant water availability and solute transport in structured soils.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>ThetaSat_vr</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
+        <rdfs:comment>Saturated volumetric water content in EcoSIM SoilWaterDataType.F90:84 ([m3 m-3]).</rdfs:comment>
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Micropore class water content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
-        <bervo:BERVO_has_unit>g/{grid}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m3.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
