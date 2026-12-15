@@ -79052,7 +79052,7 @@
         <oboInOwl:hasRelatedSynonym>LF_early</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LF_late</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Distinct from Wood tracheid area fraction (BERVO:0003595), which includes both cell walls and lumina, and Wood fibre lumen fraction (BERVO:0002672), which applies to xylem fibres.</rdfs:comment>
+        <rdfs:comment>Denominator is the whole transverse xylem cross-sectional area (parallel to Wood tracheid area fraction, BERVO:0003595, which includes both walls and lumina), whereas Wood fibre lumen fraction (BERVO:0002672) is a within-cell fraction (lumen area over whole-fibre area) for xylem fibres.</rdfs:comment>
         <rdfs:label>Wood tracheid lumen fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
@@ -79167,7 +79167,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004364">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000053"/>
-        <obo:IAO_0000115>Modified double bond equivalent accounting for oxygen and sulfur heteroatoms (1 + C - O - S - 0.5H) to represent the minimum number of carbon-carbon double bonds plus rings in an organic molecular formula, forming the numerator of the Koch and Dittmar (2006, 2016) aromaticity index.</obo:IAO_0000115>
+        <obo:IAO_0000115>Modified double bond equivalent accounting for oxygen and sulfur heteroatoms (1 + C - O - S - 0.5H) to represent the minimum number of carbon-carbon double bonds plus rings in an organic molecular formula, forming the numerator of the original Koch and Dittmar (2006) aromaticity index (the 2016 corrigendum&apos;s modified aromaticity index halves the oxygen term).</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>DBE_AI</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Aromatic double bond equivalent</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>DBE-AI</oboInOwl:hasRelatedSynonym>
@@ -79335,7 +79335,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000288"/>
         <bervo:BERVO_has_unit>kJ.mol-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000286"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
     </Class>
     
 
@@ -79719,9 +79719,10 @@
         <obo:IAO_0000115>Categorical classification of a stream reach according to the seasonal persistence of surface flow (such as perennial, intermittent, or ephemeral).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Flow permanence</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Intermittent_or_Perennial</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Stream flow permanence class</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Distinct from Streamflow presence (BERVO:0003392), which records instantaneous presence or absence of flow rather than seasonal flow-permanence regime.</rdfs:comment>
-        <rdfs:label>Stream flow permanence class</rdfs:label>
+        <rdfs:label>Streamflow permanence class</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000246"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
