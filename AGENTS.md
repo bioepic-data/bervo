@@ -230,8 +230,8 @@ Numeric IDs are 7 digits, allocated in blocks by term kind:
 
 | Block | Range | Kind | Approx. count |
 | --- | --- | --- | --- |
-| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~4,240 |
-| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,505 |
+| `0xxxxxx` | `BERVO:0000000`–`BERVO:0999999` | Variables (the core parameter terms) | ~4,290 |
+| `8xxxxxx` | `BERVO:8000000`–`BERVO:8999999` | Concepts (units, qualifiers, attributes, contexts) | ~1,520 |
 | `9xxxxxx` | `BERVO:9000000`–`BERVO:9999999` | Grouping classes | ~53 |
 
 A grouping of concepts takes an `8xxxxxx` ID, like the concepts it groups: `Mineral`
@@ -273,11 +273,8 @@ and a `replaced_by` where one applies. When a newly proposed row is dropped from
 `src/ontology/bervo-retired-ids.tsv` (keeping the file sorted by ID) so `just next-id`
 skips it and `just validate` rejects reuse.
 
-> **Known inconsistency:** `src/ontology/bervo-idranges.owl` still declares only
-> `0`–`999999` and `1000000`–`1999999`, and uses the old `purl.obolibrary.org/obo/BERVO_`
-> prefix rather than the `w3id.org` base actually in use. The `8xxxxxx` and `9xxxxxx`
-> blocks are undeclared there. The table above reflects actual practice. Reconciling the
-> two is tracked work; do not "fix" the CSV to match the stale idranges file.
+The declared ranges live in `src/ontology/bervo-idranges.owl` (checked by `just validate`
+and by ODK's `validate_idranges`).
 
 ## Adding or editing a term
 
@@ -363,8 +360,10 @@ queries that ODK runs during `make test`.
    unresolvable parent. The validator catches it; ROBOT does not.
 4. **Labels must be unique.** Case-insensitively, and after normalising whitespace,
    punctuation, and diacritics. The ontology has had duplicate-label bugs before.
-5. **Don't touch `bervo-idranges.owl`** to make it agree with the CSV without discussing it
-   — see the note under ID allocation.
+5. **Keep `bervo-idranges.owl` in sync with the ID block table.** `bervo-idranges.owl` is
+   the source of truth for declared numeric ranges: `just validate` checks `bervo-src.csv`
+   IDs and `idprefix` against it, and `just test` checks the file against the documented
+   block table.
 6. **Don't add release artefacts to a content PR.** `bervo-full.owl` alone is 3.5 MB.
 7. **Docker is required for full ODK QC.** `just validate` and `just test` run without it;
    `just qc` does not.
