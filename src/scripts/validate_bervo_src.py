@@ -71,12 +71,34 @@ MNEMONIC_IDS = {
 # only when the property is declared in the template (issue #201).
 EXTERNAL_PROPERTY_IDS = {"BFO:0000050"}
 
-# Numeric IDs are allocated in blocks by term kind. See AGENTS.md.
+# Numeric IDs are allocated in blocks by term kind. See AGENTS.md and
+# src/ontology/bervo-idranges.owl (which the validator reads when present,
+# falling back to ID_BLOCKS for standalone synthetic templates).
+EXPECTED_ID_PREFIX = "https://w3id.org/bervo/BERVO_"
+DEFAULT_IDRANGES_NAME = "bervo-idranges.owl"
 ID_BLOCKS = {
     0: "variable",
     8: "concept",
     9: "grouping class",
 }
+
+IDRANGES_PREFIX_RE = re.compile(r'idprefix:\s*"([^"]+)"')
+IDRANGES_BLOCK_RE = re.compile(
+    r'Datatype:\s*idrange:\d+.*?allocatedto:\s*"([^"]+)".*?'
+    r'xsd:integer\[\s*>=\s*(\d+)\s*,\s*<=\s*(\d+)\s*\]',
+    re.DOTALL,
+)
+
+
+def load_id_ranges(path: Path) -> tuple[str | None, list[tuple[int, int, str]]]:
+    """Parse ``idprefix`` and declared ``(lo, hi, label)`` ranges from a Manchester idranges file."""
+    text = path.read_text(encoding="utf-8")
+    prefix_match = IDRANGES_PREFIX_RE.search(text)
+    id_prefix = prefix_match.group(1) if prefix_match else None
+    ranges: list[tuple[int, int, str]] = []
+    for label, lo, hi in IDRANGES_BLOCK_RE.findall(text):
+        ranges.append((int(lo), int(hi), label))
+    return id_prefix, ranges
 
 VALID_TYPES = {"Class", "owl:Class", "owl:AnnotationProperty", "owl:ObjectProperty"}
 
@@ -322,6 +344,22 @@ def validate(
         retired_ids_path if retired_ids_path is not None else path.parent / DEFAULT_RETIRED.name,
         must_exist=retired_ids_path is not None,
     )
+    idranges_path = path.parent / DEFAULT_IDRANGES_NAME
+    if idranges_path.exists():
+        id_prefix, id_ranges = load_id_ranges(idranges_path)
+        if id_prefix != EXPECTED_ID_PREFIX:
+            report.error(
+                1,
+                f"{idranges_path.name} declares idprefix {id_prefix!r}; "
+                f"expected {EXPECTED_ID_PREFIX!r}",
+            )
+        if not id_ranges:
+            report.error(1, f"{idranges_path.name} declares no numeric ID ranges")
+    else:
+        id_ranges = [
+            (block * 1_000_000, (block + 1) * 1_000_000 - 1, kind)
+            for block, kind in sorted(ID_BLOCKS.items())
+        ]
 
     if len(types) != width:
         report.error(2, f"ROBOT type row has {len(types)} fields but the header has {width}")
@@ -389,12 +427,12 @@ def validate(
                     f"ID {term_id!r} is neither a 7-digit BERVO CURIE nor a known property ID",
                 )
             elif NUMERIC_ID.match(term_id):
-                block = int(term_id.split(":")[1]) // 1_000_000
-                if block not in ID_BLOCKS:
+                num = int(term_id.split(":")[1])
+                if id_ranges and not any(lo <= num <= hi for lo, hi, _ in id_ranges):
+                    desc = ", ".join(f"{lo:07d}-{hi:07d}={kind}" for lo, hi, kind in id_ranges)
                     report.warn(
                         line,
-                        f"ID {term_id} falls outside the allocated blocks "
-                        f"({', '.join(f'{k}xxxxxx={v}' for k, v in sorted(ID_BLOCKS.items()))})",
+                        f"ID {term_id} falls outside the allocated blocks ({desc})",
                     )
 
         if not label:

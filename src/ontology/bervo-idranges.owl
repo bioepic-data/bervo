@@ -11,12 +11,12 @@ Prefix: rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix: idrange: <http://purl.obolibrary.org/obo/ro/idrange/>
 Prefix: owl: <http://www.w3.org/2002/07/owl#>
 
-Ontology: <http://purl.obolibrary.org/obo/bervo/bervo-idranges.owl>
+Ontology: <https://w3id.org/bervo/bervo-idranges.owl>
 
 
 Annotations: 
     idsfor: "BERVO",
-    idprefix: "http://purl.obolibrary.org/obo/BERVO_",
+    idprefix: "https://w3id.org/bervo/BERVO_",
     iddigits: 7
 
 AnnotationProperty: idprefix:
@@ -33,7 +33,7 @@ AnnotationProperty: allocatedto:
 Datatype: idrange:1
 
     Annotations: 
-        allocatedto: "ONTOLOGY-CREATOR"
+        allocatedto: "variables"
     
     EquivalentTo: 
         xsd:integer[>= 0 , <= 999999]
@@ -42,12 +42,20 @@ Datatype: idrange:1
 Datatype: idrange:2
 
     Annotations: 
-        allocatedto: "ADDITIONAL EDITOR"
+        allocatedto: "concepts"
     
     EquivalentTo: 
-        xsd:integer[>= 1000000 , <= 1999999]
+        xsd:integer[>= 8000000 , <= 8999999]
+
     
+Datatype: idrange:3
+
+    Annotations: 
+        allocatedto: "grouping classes"
+    
+    EquivalentTo: 
+        xsd:integer[>= 9000000 , <= 9999999]
+
     
 Datatype: xsd:integer
 Datatype: rdf:PlainLiteral
-
