@@ -2690,7 +2690,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000138">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000033"/>
-        <obo:IAO_0000115>Michaelis-Menten half-saturation constant for urea hydrolysis by urease enzymes in soil, expressed on a molar urea-nitrogen basis (mol{N}.m-3) matching FertN_mole_soil_vr in EcoSIM (SoluteMod.F90:185-191).</obo:IAO_0000115>
+        <obo:IAO_0000115>Michaelis-Menten half-saturation constant for urea hydrolysis by urease enzymes in soil, expressed on a molar urea-nitrogen basis.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DUKM</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>Either &quot;Km&quot; or &quot;Michaelis constant&quot; is the attribute.  Should be &quot;urea hydrolyis&quot; (equation) similar to the equilibrium constants above</rdfs:comment>
@@ -2708,10 +2708,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000139">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000033"/>
-        <obo:IAO_0000115>Inhibition constant for active heterotrophic microbial biomass carbon concentration (COMA, in g{C}.m-3) regulating soil urea hydrolysis rate via the inhibition factor 1 / (1 + COMA / DUKI) in EcoSIM (SoluteMod.F90:156,160).</obo:IAO_0000115>
+        <obo:IAO_0000115>Inhibition constant for active heterotrophic microbial biomass carbon concentration regulating soil urea hydrolysis rate.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>DUKI</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
         <rdfs:comment>Either &quot;Ki&quot; or &quot;Inhibition constant&quot; should be the attribute.  Same comment regarding hydrolysis as above.</rdfs:comment>
+        <rdfs:comment>In EcoSIM SoluteMod.F90:156,160, microbial heterotrophic biomass carbon concentration COMA = TMicHeterActivity_vr / VWatMicrobAct_vr (g{C}.m-3) enters urea hydrolysis via 1 / (1 + COMA / DUKI).</rdfs:comment>
         <rdfs:comment>SoluteParMod.txt</rdfs:comment>
         <rdfs:label>Ki for urea hydrolysis</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000269"/>
@@ -3596,9 +3597,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000192">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>Upper boundary of the nitrogen-to-carbon mass ratio constraining nitrogen flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CNMX = 0.20).</obo:IAO_0000115>
+        <obo:IAO_0000115>Upper boundary of the nitrogen-to-carbon mass ratio constraining the maximum nitrogen flow accompanying nonstructural carbon transfers between plant organs.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CNMX</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantBGCPars.F90:279 (CNMX = 0.20, maximum N:C ratio in g{N}.g-1{C}).</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
         <rdfs:label>Maximum N:C ratio for nonstructural nitrogen transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
@@ -3614,9 +3616,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000193">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>Upper boundary of the phosphorus-to-carbon mass ratio constraining phosphorus flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CPMX = 0.020).</obo:IAO_0000115>
+        <obo:IAO_0000115>Upper boundary of the phosphorus-to-carbon mass ratio constraining the maximum phosphorus flow accompanying nonstructural carbon transfers between plant organs.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CPMX</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantBGCPars.F90:280 (CPMX = 0.020, maximum P:C ratio in g{P}.g-1{C}).</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
         <rdfs:label>Maximum P:C ratio for nonstructural phosphorus transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
@@ -3632,9 +3635,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000194">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>Lower boundary of the nitrogen-to-carbon mass ratio constraining nitrogen flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CNMN = 0.050).</obo:IAO_0000115>
+        <obo:IAO_0000115>Lower boundary of the nitrogen-to-carbon mass ratio constraining the minimum nitrogen flow accompanying nonstructural carbon transfers between plant organs.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CNMN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantBGCPars.F90:281 (CNMN = 0.050, minimum N:C ratio in g{N}.g-1{C}).</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
         <rdfs:label>Minimum N:C ratio for nonstructural nitrogen transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
@@ -3650,9 +3654,10 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000195">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000002"/>
-        <obo:IAO_0000115>Lower boundary of the phosphorus-to-carbon mass ratio constraining phosphorus flow accompanying nonstructural carbon transfers between plant organs in EcoSIM (PlantBGCPars.F90, CPMN = 0.005).</obo:IAO_0000115>
+        <obo:IAO_0000115>Lower boundary of the phosphorus-to-carbon mass ratio constraining the minimum phosphorus flow accompanying nonstructural carbon transfers between plant organs.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CPMN</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), from the EcoSIM source, issue #262</rdfs:comment>
+        <rdfs:comment>EcoSIM PlantBGCPars.F90:282 (CPMN = 0.005, minimum P:C ratio in g{P}.g-1{C}).</rdfs:comment>
         <rdfs:comment>GrosubPars.txt</rdfs:comment>
         <rdfs:label>Minimum P:C ratio for nonstructural phosphorus transfer</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
