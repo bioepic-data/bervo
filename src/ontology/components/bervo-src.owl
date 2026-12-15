@@ -79012,7 +79012,7 @@
         <oboInOwl:hasRelatedSynonym>WT_late</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Distinct from Wood interconduit wall thickness (BERVO:0002678), which measures the double cell wall shared by two adjacent conduits.</rdfs:comment>
-        <rdfs:label>Tracheid cell wall thickness</rdfs:label>
+        <rdfs:label>Wood tracheid cell wall thickness</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
         <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -79026,14 +79026,14 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004357">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Dimensionless mechanical reinforcement index of xylem tracheids calculated as the square of double cell wall thickness divided by tracheid lumen diameter, reflecting resistance to implosion under negative water potential.</obo:IAO_0000115>
+        <obo:IAO_0000115>Dimensionless mechanical reinforcement index of xylem tracheids calculated as the square of the ratio of double cell wall thickness to tracheid lumen diameter ((t/b)^2, Hacke et al., 2001), reflecting resistance to implosion under negative water potential.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>TSR</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TSR_early</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TSR_late</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Thickness-to-span ratio</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Distinct from Wood fibre wall thickness to lumen diameter ratio (BERVO:0002668), which applies to xylem fibres and is unsquared.</rdfs:comment>
-        <rdfs:label>Tracheid thickness-to-span ratio</rdfs:label>
+        <rdfs:label>Wood tracheid thickness-to-span ratio</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
@@ -79053,7 +79053,7 @@
         <oboInOwl:hasRelatedSynonym>LF_late</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Distinct from Wood tracheid area fraction (BERVO:0003595), which includes both cell walls and lumina, and Wood fibre lumen fraction (BERVO:0002672), which applies to xylem fibres.</rdfs:comment>
-        <rdfs:label>Tracheid lumen fraction</rdfs:label>
+        <rdfs:label>Wood tracheid lumen fraction</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
@@ -101503,6 +101503,7 @@
         <oboInOwl:hasExactSynonym>Early wood</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>Springwood</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Intra-ring zone concept provided for dataset contexts on wood anatomy variables (e.g., BERVO:0002409, BERVO:0002410, BERVO:0004356-BERVO:0004358) to avoid minting separate earlywood/latewood variable triples.</rdfs:comment>
         <rdfs:label>Earlywood</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -101524,6 +101525,7 @@
         <oboInOwl:hasExactSynonym>Late wood</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>Summerwood</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Intra-ring zone concept provided for dataset contexts on wood anatomy variables (e.g., BERVO:0002409, BERVO:0002410, BERVO:0004356-BERVO:0004358) to avoid minting separate earlywood/latewood variable triples.</rdfs:comment>
         <rdfs:label>Latewood</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
