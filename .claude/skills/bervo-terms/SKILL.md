@@ -385,6 +385,7 @@ worse than none.
 | `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` | 138 |
 | `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` | 11 |
 | `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` | 14 |
+| `CL` | Cells and cell types — *Cell* → `CL:0000000` | 1 |
 | `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` | 2 |
 | `GO` | Biological processes — *Biological process* → `GO:0008150` | 2 |
 | `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` | 1 |
