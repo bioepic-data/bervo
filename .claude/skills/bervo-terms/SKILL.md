@@ -225,6 +225,13 @@ parameter, a thermometer, or an unattributed lab notebook.
   label disambiguations/legacy names rather than method-restricted terms or a pattern to
   copy.
 
+## One organism or many
+
+Organism-level variables are in scope, and a variable does not say whether it describes one
+organism or cell or a population of them (issue #347). `Cell width` (`BERVO:0004404`) covers
+both. Do not mint individual and population versions; whoever uses the term adds a qualifier
+such as `Mean` or `Maximum`.
+
 ## Reference conditions go in `contexts`
 
 A condition a value is measured or reported under goes in `contexts`. It does not go in

@@ -224,6 +224,18 @@ written in a lab notebook with no context about how it was obtained.
   `BERVO:0000684`, `BERVO:0001066`, `BERVO:0001350`) are label disambiguations/legacy
   names rather than method-restricted terms or a pattern to copy.
 
+### Variables do not say how many organisms they describe
+
+**Organism-level variables are in scope, and BERVO does not distinguish one organism from
+many** (settled in issue #347). `Cell width` (`BERVO:0004404`) covers the width of a single
+cell and that of a whole population of cells. Using a BERVO term only says that this is
+something that was measured or observed.
+
+- **Do not split a variable into individual and population versions**, and do not word a
+  definition or `Comment` so that it excludes either.
+- **The statistic is for whoever uses the term to state**, with a qualifier such as `Mean`
+  (`BERVO:8000259`) or `Maximum` (`BERVO:8000253`).
+
 ## ID allocation
 
 Numeric IDs are 7 digits, allocated in blocks by term kind:
