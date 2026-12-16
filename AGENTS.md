@@ -228,11 +228,14 @@ written in a lab notebook with no context about how it was obtained.
 
 **Organism-level variables are in scope, and BERVO does not distinguish one organism from
 many** (settled in issue #347). `Cell width` (`BERVO:0004404`) covers the width of a single
-cell and that of a whole population of cells. Using a BERVO term only says that this is
-something that was measured or observed.
+cell and that of a whole population of cells. Using a BERVO term says which quantity a value
+is for, whether measured, observed or modelled, and not how many organisms are behind it.
 
-- **Do not split a variable into individual and population versions**, and do not word a
-  definition or `Comment` so that it excludes either.
+- **Do not split a variable by whether its value is for one organism or summarises many**,
+  and do not word a definition or `Comment` so that it excludes either.
+- **A different quantity is still a separate term.** A total, a count or an amount per unit
+  area is not a summary of individual values: `Individual leaf area` (`BERVO:0002368`) and
+  `Canopy leaf area` (`BERVO:0000692`) are rightly two terms.
 - **The statistic is for whoever uses the term to state**, with a qualifier such as `Mean`
   (`BERVO:8000259`) or `Maximum` (`BERVO:8000253`).
 
