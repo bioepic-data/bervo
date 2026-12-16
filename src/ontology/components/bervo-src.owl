@@ -79915,6 +79915,76 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0004402 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004402">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
+        <obo:IAO_0000115>Amount of cesium dissolved per unit volume of filtered water.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://vocabulary.odm2.org/variablename/cesiumDissolved"/>
+        <oboInOwl:hasExactSynonym>Dissolved caesium concentration</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347, after Dissolved lithium concentration (BERVO:0003384)</rdfs:comment>
+        <rdfs:label>Dissolved cesium concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>ug.L-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001541"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004403 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004403">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Length of a cell along its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/OBA_2040145"/>
+        <rdfs:comment>Applies to any cell, microbial or not. Distinct from Microbial radius (BERVO:0001161), which is a radius and assumes a spherical cell, and from Body length (BERVO:0001979), the length of a whole organism. The value may be for one cell or for a population of cells; a statistic such as a mean or maximum is for the user of the term to state.</rdfs:comment>
+        <rdfs:comment>Definition source - BRIDGE central schema (bridge_property), Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347</rdfs:comment>
+        <rdfs:label>Cell length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001552"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004404 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004404">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Width of a cell, measured at right angles to its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/OBA_2040146"/>
+        <rdfs:comment>Applies to any cell, microbial or not. Measured at right angles to Cell length (BERVO:0004403). The value may be for one cell or for a population of cells; a statistic such as a mean or maximum is for the user of the term to state.</rdfs:comment>
+        <rdfs:comment>Definition source - BRIDGE central schema (bridge_property), Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347</rdfs:comment>
+        <rdfs:label>Cell width</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000197"/>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001552"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004405 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004405">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Temperature of the medium or environment in which an organism grows.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Dec 16 2026), after BRIDGE central schema (bridge_property), issue #347</rdfs:comment>
+        <rdfs:comment>Reported for one or more organisms, for example for a strain in GOLD organism records. For the temperature of an environmental sample or site, use the term for its medium, such as Water temperature (BERVO:0002312). Does not say that the temperature is the optimum for growth. Distinct from Canopy growth temperature (BERVO:0000761), which covers plant canopies only and describes the conditions that support optimal growth. Organism is in contexts, not measurement_ofs, because the temperature is that of the medium and the organism is what the value is reported for.</rdfs:comment>
+        <rdfs:label>Growth temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000717"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>K</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
@@ -101658,6 +101728,20 @@
         <oboInOwl:hasExactSynonym>87Sr/86Sr ratio</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 14 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
         <rdfs:label>Strontium-87 to strontium-86 ratio</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001552 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001552">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000232"/>
+        <obo:IAO_0000115>Basic structural and functional unit of living organisms, enclosed by a plasma membrane, which may be a whole organism or part of a multicellular one.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CL_0000000"/>
+        <rdfs:comment>A biological cell, of any organism. Not a cell of a model grid, which is Grid cell (BERVO:8000216).</rdfs:comment>
+        <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Dec 16 2026), after the Cell Ontology (CL:0000000), issue #347</rdfs:comment>
+        <rdfs:label>Cell</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     

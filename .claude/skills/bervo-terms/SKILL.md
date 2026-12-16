@@ -225,6 +225,14 @@ parameter, a thermometer, or an unattributed lab notebook.
   label disambiguations/legacy names rather than method-restricted terms or a pattern to
   copy.
 
+## One organism or many
+
+Organism-level variables are in scope, and a variable does not say whether it describes one
+organism or cell or a population of them (issue #347). `Cell width` (`BERVO:0004404`) covers
+both. Do not mint a separate version for a population mean or maximum; whoever uses the term
+adds a qualifier such as `Mean` or `Maximum`. A different quantity, such as a total or an
+amount per unit area, is still a separate term.
+
 ## Reference conditions go in `contexts`
 
 A condition a value is measured or reported under goes in `contexts`. It does not go in
@@ -385,6 +393,8 @@ worse than none.
 | `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` | 138 |
 | `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` | 11 |
 | `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` | 14 |
+| `CL` | Cells and cell types — *Cell* → `CL:0000000` | 1 |
+| `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` | 2 |
 | `GO` | Biological processes — *Biological process* → `GO:0008150` | 2 |
 | `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` | 1 |
 | `MIXS` | Sequence-metadata standard fields | 9 |
