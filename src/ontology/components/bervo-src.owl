@@ -79933,6 +79933,55 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0004403 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004403">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Length of a cell along its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/OBA_2040145"/>
+        <rdfs:comment>Applies to any cell, microbial or not. Distinct from Microbial radius (BERVO:0001161), a model average that assumes spherical cells, and from Body length (BERVO:0001979), the length of a whole organism.</rdfs:comment>
+        <rdfs:comment>Definition source - BRIDGE central schema (bridge_property), Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347</rdfs:comment>
+        <rdfs:label>Cell length</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004404 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004404">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Width of a cell, measured at right angles to its longest axis.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/OBA_2040146"/>
+        <rdfs:comment>Applies to any cell, microbial or not. Measured at right angles to Cell length (BERVO:0004403).</rdfs:comment>
+        <rdfs:comment>Definition source - BRIDGE central schema (bridge_property), Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347</rdfs:comment>
+        <rdfs:label>Cell width</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000197"/>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004405 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004405">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000040"/>
+        <obo:IAO_0000115>Temperature at which an organism grows.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - BRIDGE central schema (bridge_property), Claude Opus 5.5 through Claude Code (Dec 16 2026), issue #347</rdfs:comment>
+        <rdfs:comment>Reported for an organism or strain, for example in GOLD organism records, not for an environmental sample. Does not say that the temperature is the optimum for growth. Distinct from Canopy growth temperature (BERVO:0000761), which covers plant canopies only.</rdfs:comment>
+        <rdfs:label>Growth temperature</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000133"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000717"/>
+        <bervo:BERVO_has_unit>Cel</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
