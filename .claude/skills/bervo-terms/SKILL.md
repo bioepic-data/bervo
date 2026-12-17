@@ -113,7 +113,7 @@ touches.
 ## EcoSIM provenance
 
 BERVO began as a catalogue of EcoSIM model parameters, and that origin is still the single
-biggest thing about the term set: **1,757 of 5,808 terms (30%) carry an
+biggest thing about the term set: **1,757 of 5,879 terms (30%) carry an
 `EcoSIM Variable Name` and a `File Name`** naming the EcoSIM source file they came from.
 
 These two columns are provenance, not logical content — `EcoSIM Variable Name` emits
@@ -358,8 +358,9 @@ filler is also the term's ancestor or descendant in `Category` or `Parents`.
 
 ## Cross-references to other ontologies
 
-The `DbXrefs` column maps a BERVO term to an equivalent term elsewhere. There are 2,620
-cross-references on 2,341 terms today — about 40% of the ontology.
+The `DbXrefs` column maps a BERVO term to an equivalent term elsewhere. There are 2,632
+cross-references on 2,353 terms today — about 40% of the ontology (run `just stats` for
+live counts).
 
 ### Map variables as well as concepts
 
@@ -367,8 +368,8 @@ cross-references on 2,341 terms today — about 40% of the ontology.
 look for an equivalent in the vocabularies BERVO aligns with as part of adding it, not as a
 later pass.
 
-Today 1,496 of the 2,341 cross-referenced terms are variables (`0xxxxxx`, largely via NVS
-P07 CF standard names and ODM2 variable names) and 845 are concepts (`8xxxxxx`, largely
+Today 1,499 of the 2,353 cross-referenced terms are variables (`0xxxxxx`, largely via NVS
+P07 CF standard names and ODM2 variable names) and 854 are concepts (`8xxxxxx`, largely
 via COMO, ODM2, CHEBI, and ENVO). Vocabularies of observables — such as NVS P07
 (`NVS.P07:<id>`) and ODM2 variable names (`docs/odm2-variablename.md`,
 `ODM2:variablename/<term>`) — map directly onto variables, while domain ontologies such as
@@ -381,29 +382,34 @@ or hourly, and a model-specific composite such as *Cumulative ecosystem heterotr
 respiration* may have no equivalent at all. A broader external term is not an exact
 equivalent.
 
-Most terms carry exactly one cross-reference; 216 carry two (typically a domain ontology
-plus an ODM2 concept) and eight carry three or more. Leave the column blank when no good match exists — a wrong mapping is
+Most terms carry exactly one cross-reference; 258 carry two (typically a domain ontology
+plus an ODM2 concept) and 10 carry three or more. Leave the column blank when no good match exists — a wrong mapping is
 worse than none.
 
 ### Which ontology to reach for
 
 | Prefix | Use for | Current count |
 | --- | --- | --- |
-| `CHEBI` | Chemical entities — *Nitrous oxide* → `CHEBI:17045` | 155 |
-| `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` | 138 |
-| `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` | 11 |
-| `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` | 14 |
-| `CL` | Cells and cell types — *Cell* → `CL:0000000` | 1 |
-| `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` | 2 |
-| `GO` | Biological processes — *Biological process* → `GO:0008150` | 2 |
-| `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` | 1 |
-| `MIXS` | Sequence-metadata standard fields | 9 |
-| `COB` | Core Ontology for Biology and Biomedicine — *Organism* → `COB:0000022` | 1 |
-| `CHMO` | Chemical and analytical methods — *Raman spectroscopy* → `CHMO:0000656` | 2 |
-| `NCBITaxon` | Taxa — *Fungi* → `NCBITaxon:4751` | 5 |
-| `ENVTHES` | EnvThes, the LTER-Europe environmental thesaurus — *Crown fire* → `ENVTHES:20380` | 6 |
+| `NVS.P07` | NERC Vocabulary Server P07 CF standard names — observable variables | 1,254 |
+| `ODM2` | ODM2 controlled vocabularies, as `ODM2:<scheme>/<id>` — *Nitrite* → `ODM2:speciation/NO2`, *Rock* → `ODM2:medium/rock`, *Stream* → `ODM2:sitetype/stream`, *Albedo* → `ODM2:variablename/albedo` | 578 |
 | `COMO` | Measurement and experiment metadata concepts | 275 |
-| `ODM2` | ODM2 controlled vocabularies, as `ODM2:<scheme>/<id>` — *Nitrite* → `ODM2:speciation/NO2`, *Rock* → `ODM2:medium/rock`, *Stream* → `ODM2:sitetype/stream`, *Albedo* → `ODM2:variablename/albedo` | 526 |
+| `CHEBI` | Chemical entities — *Nitrous oxide* → `CHEBI:17045` | 203 |
+| `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` | 161 |
+| `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` | 67 |
+| `TO` | Plant Trait Ontology — plant morphological and physiological traits | 22 |
+| `CHMO` | Chemical and analytical methods — *Raman spectroscopy* → `CHMO:0000656` | 15 |
+| `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` | 14 |
+| `MIXS` | Sequence-metadata standard fields | 12 |
+| `GO` | Biological processes — *Biological process* → `GO:0008150` | 8 |
+| `ENVTHES` | EnvThes, the LTER-Europe environmental thesaurus — *Crown fire* → `ENVTHES:20380` | 6 |
+| `NCBITaxon` | Taxa — *Fungi* → `NCBITaxon:4751` | 6 |
+| `NCIT` | NCI Thesaurus — general scientific/measurement concepts | 4 |
+| `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` | 2 |
+| `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` | 1 |
+| `CL` | Cells and cell types — *Cell* → `CL:0000000` | 1 |
+| `COB` | Core Ontology for Biology and Biomedicine — *Organism* → `COB:0000022` | 1 |
+| `OBI` | Ontology for Biomedical Investigations — assay and data-transformation concepts | 1 |
+| `STATO` | Statistical Methods Ontology — statistical descriptors | 1 |
 
 `ODM2` covers the ODM2 speciation, medium, site type, and variable name vocabularies (see
 `docs/odm2-speciation.md`, `docs/odm2-medium.md`, `docs/odm2-sitetype.md`, and

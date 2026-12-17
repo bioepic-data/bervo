@@ -119,7 +119,7 @@ Columns that carry ontology semantics:
 | `replaced_by` | `AI IAO:0100001` | The ID of the term that supersedes an obsoleted one. Must name an existing term. |
 
 Remaining columns are provenance and curation bookkeeping. Two of them matter more than
-that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 5,808 terms
+that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 5,879 terms
 (30%)**, recording the model parameter and source file a term came from. `just find`
 searches both, so a request phrased in model terms (`just find "Eco_NetRad_col"`) resolves
 directly, and a term's EcoSIM source file predicts its `Category` for 33 of the 35 files.

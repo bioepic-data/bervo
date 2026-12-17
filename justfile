@@ -94,6 +94,25 @@ stats:
     print(f"\n{len(cats)} distinct categories; top 10:")
     for name, n in cats.most_common(10):
         print(f"  {n:>5}  {name}")
+    header = next(csv.reader(open("{{template}}", encoding="utf-8")))
+    dbx_col = header.index("DbXrefs")
+    prefixes = collections.Counter()
+    terms_with_xref = var_xref = con_xref = two_xref = three_plus = total_xrefs = 0
+    for r in rows:
+        dbx = [t.strip() for t in r[dbx_col].split("|") if t.strip()]
+        if dbx:
+            terms_with_xref += 1
+            total_xrefs += len(dbx)
+            if r[0].startswith("BERVO:0"): var_xref += 1
+            elif r[0].startswith("BERVO:8"): con_xref += 1
+            if len(dbx) == 2: two_xref += 1
+            elif len(dbx) >= 3: three_plus += 1
+            for t in dbx:
+                prefixes[t.split(":", 1)[0]] += 1
+    print(f"\n{total_xrefs} cross-references on {terms_with_xref} terms "
+          f"({var_xref} variables, {con_xref} concepts; {two_xref} with two, {three_plus} with 3+):")
+    for name, n in prefixes.most_common():
+        print(f"  {n:>5}  {name}")
 
 # Search IDs, labels, definitions, synonyms, and EcoSIM names. Usage: just find "soil carbon"
 find query:
