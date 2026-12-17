@@ -138,18 +138,18 @@ have guessed from the code identifier.
 
 ### The source file usually tells you the category
 
-There are 35 distinct EcoSIM source files, most of them data type files (`.txt`) and two of
+There are 36 distinct EcoSIM source files, most of them data type files (`.txt`) and three of
 them Fortran sources (`.F90`). **All but two map to one dominant BERVO `Category`**. The
-two exceptions are `EcoSimSumDataType.txt` and `SurfPhysData.F90`. The other Fortran
-source, `HydroThermData.F90`, maps cleanly. This is the strongest placement heuristic
+two exceptions are `EcoSimSumDataType.txt` and `SurfPhysData.F90`. The other two Fortran
+sources, `HydroThermData.F90` and `SoluteChemDataType.F90`, map cleanly. This is the strongest placement heuristic
 available.
 
-Shares run from 60% to 100% across the 33 that map (see below for the two that do not). The
+Shares run from 60% to 100% across the 34 that map (see below for the two that do not). The
 seven files below are simply the **largest by term count**; their shares are typical
-rather than exceptional — the median across all 35 files is 90%, and the mean of
+rather than exceptional — the median across all 36 files is 90%, and the mean of
 these seven is 89%. A file's absence from this table says nothing about how strong its prior
-is: `SoilPhysDataType.txt` (100%), `MicrobialDataType.txt` (98%) and `SOMDataType.txt`
-(97%) are all stronger than most of what is shown. The weaker end — `NitroPars.txt` and
+is: `MicrobialDataType.txt` (98%), `SOMDataType.txt` (97%) and `SoilPhysDataType.txt` (96%)
+are all stronger than most of what is shown. The weaker end — `NitroPars.txt` and
 `FlagDataType.txt` at 60%, `ChemTracerParsMod.txt` 62%, `AqueChemDatatype.txt` 66% —
 needs a judgement call. Check your own file rather than reading across from these:
 
@@ -284,7 +284,7 @@ would end up inside a subclass axiom. Leave the cell empty when the variable doe
 over chemicals.
 
 **The variable ranging over many chemicals is what earns the column; the filler is still one
-class.** All 50 uses today are the single generic `Chemical` — do not enumerate the
+class.** All 54 uses today are the single generic `Chemical` — do not enumerate the
 individual substances there. The column is `SPLIT=|` and each filler is checked
 independently, so several are possible, but nothing uses that yet and a specific substance
 belongs in `measurement_ofs`.
