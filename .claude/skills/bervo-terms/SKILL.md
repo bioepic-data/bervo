@@ -388,28 +388,30 @@ worse than none.
 
 ### Which ontology to reach for
 
-| Prefix | Use for | Current count |
-| --- | --- | --- |
-| `NVS.P07` | NERC Vocabulary Server P07 CF standard names — observable variables | 1,254 |
-| `ODM2` | ODM2 controlled vocabularies, as `ODM2:<scheme>/<id>` — *Nitrite* → `ODM2:speciation/NO2`, *Rock* → `ODM2:medium/rock`, *Stream* → `ODM2:sitetype/stream`, *Albedo* → `ODM2:variablename/albedo` | 578 |
-| `COMO` | Measurement and experiment metadata concepts | 275 |
-| `CHEBI` | Chemical entities — *Nitrous oxide* → `CHEBI:17045` | 203 |
-| `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` | 161 |
-| `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` | 67 |
-| `TO` | Plant Trait Ontology — plant morphological and physiological traits | 22 |
-| `CHMO` | Chemical and analytical methods — *Raman spectroscopy* → `CHMO:0000656` | 15 |
-| `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` | 14 |
-| `MIXS` | Sequence-metadata standard fields | 12 |
-| `GO` | Biological processes — *Biological process* → `GO:0008150` | 8 |
-| `ENVTHES` | EnvThes, the LTER-Europe environmental thesaurus — *Crown fire* → `ENVTHES:20380` | 6 |
-| `NCBITaxon` | Taxa — *Fungi* → `NCBITaxon:4751` | 6 |
-| `NCIT` | NCI Thesaurus — general scientific/measurement concepts | 4 |
-| `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` | 2 |
-| `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` | 1 |
-| `CL` | Cells and cell types — *Cell* → `CL:0000000` | 1 |
-| `COB` | Core Ontology for Biology and Biomedicine — *Organism* → `COB:0000022` | 1 |
-| `OBI` | Ontology for Biomedical Investigations — assay and data-transformation concepts | 1 |
-| `STATO` | Statistical Methods Ontology — statistical descriptors | 1 |
+Run `just stats` for live per-prefix cross-reference counts.
+
+| Prefix | Use for |
+| --- | --- |
+| `NVS.P07` | NERC Vocabulary Server P07 CF standard names — observable variables |
+| `ODM2` | ODM2 controlled vocabularies, as `ODM2:<scheme>/<id>` — *Nitrite* → `ODM2:speciation/NO2`, *Rock* → `ODM2:medium/rock`, *Stream* → `ODM2:sitetype/stream`, *Albedo* → `ODM2:variablename/albedo` |
+| `COMO` | Measurement and experiment metadata concepts |
+| `CHEBI` | Chemical entities — *Nitrous oxide* → `CHEBI:17045` |
+| `ENVO` | Environmental materials, features, landforms, biomes, soil water states, soil types and texture classes — *Runoff* → `ENVO:06105211`, *Stream* → `ENVO:00000023`, *Field capacity* → `ENVO:06105302` |
+| `PO` | Plant anatomy and development — *Leaf* → `PO:0025034` |
+| `TO` | Plant Trait Ontology — plant morphological and physiological traits |
+| `CHMO` | Chemical and analytical methods — *Raman spectroscopy* → `CHMO:0000656` |
+| `PATO` | Qualities and properties — *Concentration* → `PATO:0000033` |
+| `MIXS` | Sequence-metadata standard fields |
+| `GO` | Biological processes — *Biological process* → `GO:0008150` |
+| `ENVTHES` | EnvThes, the LTER-Europe environmental thesaurus — *Crown fire* → `ENVTHES:20380` |
+| `NCBITaxon` | Taxa — *Fungi* → `NCBITaxon:4751` |
+| `NCIT` | NCI Thesaurus — general scientific/measurement concepts |
+| `OBA` | Ontology of Biological Attributes, traits of an organism or its parts — *Cell length* → `OBA:2040145` |
+| `AGRO` | Agronomy — *Irrigation* → `AGRO:00000006` |
+| `CL` | Cells and cell types — *Cell* → `CL:0000000` |
+| `COB` | Core Ontology for Biology and Biomedicine — *Organism* → `COB:0000022` |
+| `OBI` | Ontology for Biomedical Investigations — assay and data-transformation concepts |
+| `STATO` | Statistical Methods Ontology — statistical descriptors |
 
 `ODM2` covers the ODM2 speciation, medium, site type, and variable name vocabularies (see
 `docs/odm2-speciation.md`, `docs/odm2-medium.md`, `docs/odm2-sitetype.md`, and
