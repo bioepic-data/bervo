@@ -74,7 +74,7 @@ just ameriflux-doc     # regenerate docs/ameriflux-alignment.md
 just try-doc           # rebuild the TRY alignment map, then docs/try-alignment.md
 just qc                # full ODK QC suite (needs Docker; slow)
 just docs              # build the mkdocs site locally
-just stats             # term counts by ID block and category
+just stats             # term counts by ID block/category and cross-reference counts by prefix
 ```
 
 The underlying commands, if you need them directly:
@@ -119,10 +119,10 @@ Columns that carry ontology semantics:
 | `replaced_by` | `AI IAO:0100001` | The ID of the term that supersedes an obsoleted one. Must name an existing term. |
 
 Remaining columns are provenance and curation bookkeeping. Two of them matter more than
-that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 5,808 terms
+that sounds: **`EcoSIM Variable Name` and `File Name` are populated on 1,757 of 5,879 terms
 (30%)**, recording the model parameter and source file a term came from. `just find`
 searches both, so a request phrased in model terms (`just find "Eco_NetRad_col"`) resolves
-directly, and a term's EcoSIM source file predicts its `Category` for 33 of the 35 files.
+directly, and a term's EcoSIM source file predicts its `Category` for 34 of the 36 files.
 See the "EcoSIM provenance" section of the `bervo-terms` skill.
 
 `EcoSIM Other Names` is populated on zero rows.
@@ -206,7 +206,7 @@ written in a lab notebook with no context about how it was obtained.
   the dataset's own metadata (e.g., ODM2 `MethodTypeCV` or ESS-DIVE method fields), not in
   the BERVO term or as a default `Observed` or modelled qualifier (no `Modelled` term
   exists in `bervo-src.csv`).
-- **BERVO models methods as concepts, not on variables.** `Method` (`BERVO:8000303`, 40
+- **BERVO models methods as concepts, not on variables.** `Method` (`BERVO:8000303`, 45
   descendants such as `X-ray diffraction` `BERVO:8000911` and `Grab sampling`
   `BERVO:8000970`) provides method concepts for datasets to reference in metadata;
   variables are never restricted by them.

@@ -68,7 +68,7 @@ just validate                # structural checks on bervo-src.csv
 just find "soil carbon"      # search IDs, labels, definitions, synonyms, EcoSIM names
 just next-id 0               # next free variable ID
 just show BERVO:0000001      # inspect one term
-just stats                   # term counts by ID block and category
+just stats                   # term counts by ID block/category and cross-reference counts by prefix
 just test                    # run the test suite
 just build                   # rebuild the OWL component from the CSV
 ```

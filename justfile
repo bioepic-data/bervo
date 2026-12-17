@@ -77,22 +77,43 @@ ci: validate test
 
 # --- Inspection -------------------------------------------------------------
 
-# Term counts by ID block and by category.
+# Term counts by ID block and category, plus cross-reference counts by prefix.
 stats:
     #!/usr/bin/env python3
     import csv, re, collections
-    rows = list(csv.reader(open("{{template}}", encoding="utf-8")))[2:]
+    with open("{{template}}", encoding="utf-8") as handle:
+        all_rows = list(csv.reader(handle))
+    header, rows = all_rows[0], all_rows[2:]
     blocks = {0: "variables", 8: "concepts", 9: "grouping classes"}
-    by_block = collections.Counter()
-    for r in rows:
-        m = re.fullmatch(r"BERVO:(\d{7})", r[0])
-        by_block[blocks.get(int(m.group(1)) // 1_000_000, "other") if m else "properties"] += 1
+    def block_of(term_id):
+        m = re.fullmatch(r"BERVO:(\d{7})", term_id)
+        return blocks.get(int(m.group(1)) // 1_000_000, "other") if m else "properties"
+    by_block = collections.Counter(block_of(r[0]) for r in rows)
     print(f"{len(rows)} terms total")
     for name, n in by_block.most_common():
         print(f"  {n:>5}  {name}")
     cats = collections.Counter(r[2] for r in rows if r[2].strip())
     print(f"\n{len(cats)} distinct categories; top 10:")
     for name, n in cats.most_common(10):
+        print(f"  {n:>5}  {name}")
+    dbx_col = header.index("DbXrefs")
+    prefixes = collections.Counter()
+    xref_by_block = collections.Counter()
+    terms_with_xref = two_xref = three_plus = total_xrefs = 0
+    for r in rows:
+        dbx = [t.strip() for t in r[dbx_col].split("|") if t.strip()]
+        if dbx:
+            terms_with_xref += 1
+            total_xrefs += len(dbx)
+            xref_by_block[block_of(r[0])] += 1
+            if len(dbx) == 2: two_xref += 1
+            elif len(dbx) >= 3: three_plus += 1
+            for t in dbx:
+                prefixes[t.split(":", 1)[0]] += 1
+    breakdown = ", ".join(f"{n} {name}" for name, n in xref_by_block.most_common())
+    print(f"\n{total_xrefs} cross-references on {terms_with_xref} terms "
+          f"({breakdown}; {two_xref} with two, {three_plus} with 3+):")
+    for name, n in prefixes.most_common():
         print(f"  {n:>5}  {name}")
 
 # Search IDs, labels, definitions, synonyms, and EcoSIM names. Usage: just find "soil carbon"
