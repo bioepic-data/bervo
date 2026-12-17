@@ -324,7 +324,8 @@ flag, a live term whose `Category`, `Parents`, `involves_chemicals` or `part_ofs
 obsolete term, a restriction filler that names its own term, and a cycle in `part_ofs`.
 
 **Warnings** (do not fail CI): missing `Type`, IDs outside the allocated blocks, orphan
-classes with no parent, mixed `Class`/`owl:Class` spelling, unresolvable relationship
+classes with no parent, mixed `Class`/`owl:Class` spelling, near-duplicate live labels
+differing by a single insertion/deletion or adjacent transposition, unresolvable relationship
 labels, annotation cells that reference an obsolete term, relationship cells that name
 the term's own ID or label (summarised once per column when multiple rows match; run
 `python3 src/scripts/validate_bervo_src.py --verbose` for per-row detail), a `replaced_by` that points at
