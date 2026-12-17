@@ -101,6 +101,7 @@ Errors always block. Warnings need a judgement call:
 | `has no Category and no Parents` | Give it a parent unless it is one of the two roots (`Variable`, `Concept`) or a property. |
 | `ID … outside the allocated blocks` | You allocated by hand. Use `just next-id`. |
 | `<id>.<column> names the term itself` / `N row(s) name themselves in <column>` | Clear self-references you introduced; for pre-existing concept rows in `attributes`, `contexts`, `qualifiers`, or `measured_ins`, check with a curator first. |
+| `near-duplicate label: '<A>' (row N) and '<B>' (row M) differ by one edit` | Check whether the two labels really name different quantities. Fix a genuine typo; if the pair is intentional (such as an IUPAC C1/C2 `meth-`/`eth-` pair), leave the labels alone and update the pin in `tests/test_validate_bervo_src.py`. |
 
 There is a known backlog of 72 self-referential concept cells across `attributes` (36),
 `contexts` (19), `qualifiers` (15), and `measured_ins` (2) left after issue #176 cleared
@@ -109,6 +110,15 @@ There is a known backlog of 72 self-referential concept cells across `attributes
 as a side effect of an unrelated task — they need curator judgement about whether each
 concept was meant to mark itself as usable in that role. Fix only the ones your change
 touches.
+
+Similarly, five pre-existing `near-duplicate label` warnings are pinned in
+`tests/test_validate_bervo_src.py` (`test_repository_near_duplicate_labels_are_pinned`) so
+newly introduced typos fail CI: row 399 (`BERVO:0000404` / `BERVO:0000407`, a genuine
+`take`/`taken` label problem that needs its own issue) and four intentional IUPAC
+`meth-`/`eth-` chemistry pairs (`Methylnaphthalene`/`Ethylnaphthalene`,
+`Chloromethane`/`Chloroethane`, `Dichloromethane`/`Dichloroethane`, and
+`Methane delta carbon-13`/`Ethane delta carbon-13`). Do not "fix" the four chemistry
+pairs.
 
 ## EcoSIM provenance
 
