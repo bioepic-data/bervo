@@ -1,7 +1,9 @@
 """Tests for the BERVO template validator (``src/scripts/validate_bervo_src.py``)."""
 
+import ast
 import csv
 import importlib.util
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -708,6 +710,38 @@ class TestRealTemplate(unittest.TestCase):
             "this pin deliberately if you cleaned up part of the issue #176 backlog.",
         )
 
+    def test_repository_near_duplicate_labels_are_pinned(self):
+        """Pin pre-existing near-duplicate warnings so new typos fail CI (issue #52)."""
+        report = validator.validate(REPO_ROOT / "src" / "ontology" / "bervo-src.csv")
+        pattern = re.compile(
+            r"near-duplicate label: (.+) \(row \d+\) and (.+) \(row \d+\) differ by one edit$"
+        )
+        found = set()
+        for warning in report.warnings:
+            if "near-duplicate label:" not in warning:
+                continue
+            match = pattern.search(warning)
+            self.assertIsNotNone(match, f"Unexpected near-duplicate warning format: {warning}")
+            found.add(frozenset((ast.literal_eval(match.group(1)), ast.literal_eval(match.group(2)))))
+
+        expected = {
+            frozenset((
+                "Total root internal oxygen flux taken away from root oxygen gas",
+                "Total root internal oxygen flux take away from root oxygen gas",
+            )),
+            frozenset(("Methylnaphthalene", "Ethylnaphthalene")),
+            frozenset(("Chloromethane", "Chloroethane")),
+            frozenset(("Dichloromethane", "Dichloroethane")),
+            frozenset(("Methane delta carbon-13", "Ethane delta carbon-13")),
+        }
+        self.assertEqual(
+            found,
+            expected,
+            "Near-duplicate label warnings changed; fix any newly introduced typo or update "
+            "this pin deliberately if you resolved an existing pair (e.g. BERVO:0000404/0000407) "
+            "or added an intentional near-duplicate such as a meth-/eth- pair.",
+        )
+
 
 class TestPartOf(ValidatorTestCase):
     """``part_ofs`` is a `some` restriction on the part's row (issue #201)."""
@@ -938,6 +972,85 @@ class TestIdRanges(ValidatorTestCase):
         report = validator.validate(csv_path)
         self.assertTrue(any("unparseable xsd:integer facet in idrange:2" in e for e in report.errors), report.errors)
         self.assertFalse(any(e.startswith("row 1:") for e in report.errors), report.errors)
+
+
+class TestNearDuplicateLabels(ValidatorTestCase):
+    """Edit-distance near-duplicate label warnings (issue #52)."""
+
+    def near_dup_warnings(self, rows):
+        report = validator.validate(self.write([ROOT, *rows]))
+        self.assertEqual(report.errors, [])
+        return [w for w in report.warnings if "near-duplicate label" in w]
+
+    def test_missing_letter_typo_warns(self):
+        # Exact regression from issue #52: 'Suburface irrigation' vs 'Subsurface irrigation'.
+        warnings = self.near_dup_warnings([
+            row("BERVO:8000258", "Suburface irrigation"),
+            row("BERVO:8000557", "Subsurface irrigation"),
+        ])
+        self.assertEqual(len(warnings), 1, warnings)
+        self.assertIn("Subsurface irrigation", warnings[0])
+        self.assertIn("Suburface irrigation", warnings[0])
+
+    def test_extra_letter_typo_warns(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "Soil moisture"),
+            row("BERVO:0000002", "Soil moisturee"),
+        ])
+        self.assertEqual(len(warnings), 1, warnings)
+
+    def test_adjacent_transposition_typo_warns(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "Soil temperature"),
+            row("BERVO:0000002", "Soil tempreature"),
+        ])
+        self.assertEqual(len(warnings), 1, warnings)
+
+    def test_digit_transposition_warns(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "Carbon-13 soil content"),
+            row("BERVO:0000002", "Carbon-31 soil content"),
+        ])
+        self.assertEqual(len(warnings), 1, warnings)
+
+    def test_single_char_domain_substitutions_do_not_warn(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "Soil nitrate content"),
+            row("BERVO:0000002", "Soil nitrite content"),
+            row("BERVO:0000003", "Micropore fraction"),
+            row("BERVO:0000004", "Macropore fraction"),
+            row("BERVO:0000005", "Sea ice x velocity"),
+            row("BERVO:0000006", "Sea ice y velocity"),
+        ])
+        self.assertEqual(warnings, [])
+
+    def test_short_transposition_altitude_latitude_does_not_warn(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:8000099", "Altitude"),
+            row("BERVO:8000395", "Latitude"),
+        ])
+        self.assertEqual(warnings, [])
+
+    def test_obsolete_typo_row_does_not_warn(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:8000258", "obsolete Suburface irrigation", category="", obsolete="true",
+                replaced_by="BERVO:8000557"),
+            row("BERVO:8000557", "Subsurface irrigation"),
+        ])
+        self.assertEqual(warnings, [])
+
+    def test_digit_edits_extra_tokens_and_equations_do_not_warn(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "PM1 ambient aerosol optical thickness"),
+            row("BERVO:0000002", "PM10 ambient aerosol optical thickness"),
+            row("BERVO:0000003", "Ultraviolet radiation"),
+            row("BERVO:0000004", "Ultraviolet A radiation"),
+            row("BERVO:0000005", "Plant tissue alkyl content"),
+            row("BERVO:0000006", "Plant tissue N-alkyl content"),
+            row("BERVO:0000007", "Equilibrium constant for CaSO4(s)=Ca(2+)+SO4(2-)"),
+            row("BERVO:0000008", "Equilibrium constant for CaSO4=Ca(2+)+SO4(2-)"),
+        ])
+        self.assertEqual(warnings, [])
 
 
 if __name__ == "__main__":

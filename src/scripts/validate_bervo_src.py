@@ -34,6 +34,74 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_TEMPLATE = REPO_ROOT / "src" / "ontology" / "bervo-src.csv"
 
 
+# Minimum normalised length for edit-distance near-duplicate label warnings (#52).
+# At >= 9, single-character insertions/deletions and adjacent transpositions catch
+# typos like 'Suburface irrigation' <-> 'Subsurface irrigation' while skipping short
+# unrelated transpositions such as 'Altitude' <-> 'Latitude' (length 8).
+# Single-character substitutions, digit insertions/deletions (PM1 vs PM10,
+# 2-day vs 20-day), chemical equations containing '=', and pairs with different
+# token counts (Ultraviolet radiation vs Ultraviolet A radiation, alkyl vs
+# N-alkyl) are excluded to keep the false-positive rate low on scientific
+# terminology. Adjacent digit transpositions (e.g. Carbon-13 vs Carbon-31) remain
+# flagged as plausible typos.
+NEAR_DUP_MIN_LEN = 9
+
+
+def _label_token_count(label: str) -> int:
+    text = unicodedata.normalize("NFKD", label)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return len(re.findall(r"[a-z0-9]+", text.casefold()))
+
+
+def _check_near_duplicate_labels(
+    live_norm_labels: dict[str, tuple[int, str]],
+    report: "Report",
+) -> None:
+    """Warn on live label pairs differing by one non-digit indel or adjacent transposition."""
+    token_counts = {k: _label_token_count(lbl) for k, (_, lbl) in live_norm_labels.items()}
+    reported: set[tuple[int, int]] = set()
+
+    def _record(line_a: int, label_a: str, line_b: int, label_b: str) -> None:
+        if "=" in label_a or "=" in label_b:
+            return
+        pair = (min(line_a, line_b), max(line_a, line_b))
+        if pair in reported:
+            return
+        reported.add(pair)
+        first_line, first_label = (line_a, label_a) if line_a < line_b else (line_b, label_b)
+        later_line, later_label = (line_b, label_b) if line_a < line_b else (line_a, label_a)
+        report.warn(
+            later_line,
+            f"near-duplicate label: {first_label!r} (row {first_line}) and "
+            f"{later_label!r} (row {later_line}) differ by one edit",
+        )
+
+    for norm_key, (line, label) in live_norm_labels.items():
+        if len(norm_key) < NEAR_DUP_MIN_LEN:
+            continue
+        tok_count = token_counts[norm_key]
+        # 1. Single non-digit deletion (catches every 1-edit insertion/deletion pair).
+        for i, ch in enumerate(norm_key):
+            if ch.isdigit():
+                continue
+            deleted = norm_key[:i] + norm_key[i + 1 :]
+            if (
+                len(deleted) >= NEAR_DUP_MIN_LEN
+                and deleted in live_norm_labels
+                and token_counts[deleted] == tok_count
+            ):
+                other_line, other_label = live_norm_labels[deleted]
+                _record(line, label, other_line, other_label)
+        # 2. Adjacent-character transposition.
+        for i in range(len(norm_key) - 1):
+            if norm_key[i] == norm_key[i + 1]:
+                continue
+            swapped = norm_key[:i] + norm_key[i + 1] + norm_key[i] + norm_key[i + 2 :]
+            if swapped in live_norm_labels and token_counts[swapped] == tok_count:
+                other_line, other_label = live_norm_labels[swapped]
+                _record(line, label, other_line, other_label)
+
+
 def _normalise_label(label: str) -> str:
     """Collapse case, whitespace, punctuation, and diacritics for near-duplicate detection.
 
@@ -409,6 +477,8 @@ def validate(
     labels: dict[str, int] = {}
     # normalised label (alphanumeric only, lowercased) -> (first_line, first_label)
     norm_labels: dict[str, tuple[int, str]] = {}
+    # Same index restricted to live rows, for near-duplicate edit-distance warnings (#52).
+    live_norm_labels: dict[str, tuple[int, str]] = {}
     known_labels: set[str] = set()
     # casefolded label -> canonical spelling, for "did you mean" hints.
     folded_labels: dict[str, str] = {}
@@ -483,6 +553,8 @@ def validate(
                         )
                     else:
                         norm_labels[norm_key] = (line, label)
+                        if not label.casefold().startswith(OBSOLETE_PREFIX):
+                            live_norm_labels[norm_key] = (line, label)
             known_labels.add(label)
             folded_labels.setdefault(key, label)
             if term_id:
@@ -515,6 +587,8 @@ def validate(
             f"Type column mixes 'Class' ({type_styles['Class']} rows) and "
             f"'owl:Class' ({type_styles['owl:Class']} rows); prefer one spelling",
         )
+
+    _check_near_duplicate_labels(live_norm_labels, report)
 
     # --- Pass 2: referential integrity, now that every term is known. ---
     xref_prefixes: Counter = Counter()
