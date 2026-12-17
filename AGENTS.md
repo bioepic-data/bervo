@@ -74,7 +74,7 @@ just ameriflux-doc     # regenerate docs/ameriflux-alignment.md
 just try-doc           # rebuild the TRY alignment map, then docs/try-alignment.md
 just qc                # full ODK QC suite (needs Docker; slow)
 just docs              # build the mkdocs site locally
-just stats             # term counts by ID block and category
+just stats             # term counts by ID block/category and cross-reference counts by prefix
 ```
 
 The underlying commands, if you need them directly:
