@@ -972,6 +972,13 @@ class TestNearDuplicateLabels(ValidatorTestCase):
         ])
         self.assertEqual(len(warnings), 1, warnings)
 
+    def test_digit_transposition_warns(self):
+        warnings = self.near_dup_warnings([
+            row("BERVO:0000001", "Carbon-13 soil content"),
+            row("BERVO:0000002", "Carbon-31 soil content"),
+        ])
+        self.assertEqual(len(warnings), 1, warnings)
+
     def test_single_char_domain_substitutions_do_not_warn(self):
         warnings = self.near_dup_warnings([
             row("BERVO:0000001", "Soil nitrate content"),

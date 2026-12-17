@@ -38,10 +38,12 @@ DEFAULT_TEMPLATE = REPO_ROOT / "src" / "ontology" / "bervo-src.csv"
 # At >= 9, single-character insertions/deletions and adjacent transpositions catch
 # typos like 'Suburface irrigation' <-> 'Subsurface irrigation' while skipping short
 # unrelated transpositions such as 'Altitude' <-> 'Latitude' (length 8).
-# Single-character substitutions, digit edits (PM1 vs PM10, 2-day vs 20-day),
-# chemical equations containing '=', and pairs with different token counts
-# (Ultraviolet radiation vs Ultraviolet A radiation, alkyl vs N-alkyl) are excluded
-# to keep the false-positive rate low on scientific terminology.
+# Single-character substitutions, digit insertions/deletions (PM1 vs PM10,
+# 2-day vs 20-day), chemical equations containing '=', and pairs with different
+# token counts (Ultraviolet radiation vs Ultraviolet A radiation, alkyl vs
+# N-alkyl) are excluded to keep the false-positive rate low on scientific
+# terminology. Adjacent digit transpositions (e.g. Carbon-13 vs Carbon-31) remain
+# flagged as plausible typos.
 NEAR_DUP_MIN_LEN = 9
 
 
@@ -60,8 +62,6 @@ def _check_near_duplicate_labels(
     reported: set[tuple[int, int]] = set()
 
     def _record(line_a: int, label_a: str, line_b: int, label_b: str) -> None:
-        if line_a == line_b:
-            return
         if "=" in label_a or "=" in label_b:
             return
         pair = (min(line_a, line_b), max(line_a, line_b))
@@ -72,8 +72,8 @@ def _check_near_duplicate_labels(
         later_line, later_label = (line_b, label_b) if line_a < line_b else (line_a, label_a)
         report.warn(
             later_line,
-            f"near-duplicate label {later_label!r} is one edit from "
-            f"{first_label!r} (row {first_line})",
+            f"near-duplicate label: {first_label!r} (row {first_line}) and "
+            f"{later_label!r} (row {later_line}) differ by one edit",
         )
 
     for norm_key, (line, label) in live_norm_labels.items():
