@@ -1,7 +1,9 @@
 """Tests for the BERVO template validator (``src/scripts/validate_bervo_src.py``)."""
 
+import ast
 import csv
 import importlib.util
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -710,9 +712,6 @@ class TestRealTemplate(unittest.TestCase):
 
     def test_repository_near_duplicate_labels_are_pinned(self):
         """Pin pre-existing near-duplicate warnings so new typos fail CI (issue #52)."""
-        import ast
-        import re
-
         report = validator.validate(REPO_ROOT / "src" / "ontology" / "bervo-src.csv")
         pattern = re.compile(
             r"near-duplicate label: (.+) \(row \d+\) and (.+) \(row \d+\) differ by one edit$"
@@ -723,17 +722,17 @@ class TestRealTemplate(unittest.TestCase):
                 continue
             match = pattern.search(warning)
             self.assertIsNotNone(match, f"Unexpected near-duplicate warning format: {warning}")
-            found.add((ast.literal_eval(match.group(1)), ast.literal_eval(match.group(2))))
+            found.add(frozenset((ast.literal_eval(match.group(1)), ast.literal_eval(match.group(2)))))
 
         expected = {
-            (
+            frozenset((
                 "Total root internal oxygen flux taken away from root oxygen gas",
                 "Total root internal oxygen flux take away from root oxygen gas",
-            ),
-            ("Methylnaphthalene", "Ethylnaphthalene"),
-            ("Chloromethane", "Chloroethane"),
-            ("Dichloromethane", "Dichloroethane"),
-            ("Methane delta carbon-13", "Ethane delta carbon-13"),
+            )),
+            frozenset(("Methylnaphthalene", "Ethylnaphthalene")),
+            frozenset(("Chloromethane", "Chloroethane")),
+            frozenset(("Dichloromethane", "Dichloroethane")),
+            frozenset(("Methane delta carbon-13", "Ethane delta carbon-13")),
         }
         self.assertEqual(
             found,

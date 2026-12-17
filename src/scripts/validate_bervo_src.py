@@ -77,7 +77,7 @@ def _check_near_duplicate_labels(
         )
 
     for norm_key, (line, label) in live_norm_labels.items():
-        if len(norm_key) < NEAR_DUP_MIN_LEN or "=" in label:
+        if len(norm_key) < NEAR_DUP_MIN_LEN:
             continue
         tok_count = token_counts[norm_key]
         # 1. Single non-digit deletion (catches every 1-edit insertion/deletion pair).
