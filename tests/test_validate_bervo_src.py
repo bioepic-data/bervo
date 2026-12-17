@@ -708,6 +708,41 @@ class TestRealTemplate(unittest.TestCase):
             "this pin deliberately if you cleaned up part of the issue #176 backlog.",
         )
 
+    def test_repository_near_duplicate_labels_are_pinned(self):
+        """Pin pre-existing near-duplicate warnings so new typos fail CI (issue #52)."""
+        import ast
+        import re
+
+        report = validator.validate(REPO_ROOT / "src" / "ontology" / "bervo-src.csv")
+        pattern = re.compile(
+            r"near-duplicate label: (.+) \(row \d+\) and (.+) \(row \d+\) differ by one edit$"
+        )
+        found = set()
+        for warning in report.warnings:
+            if "near-duplicate label:" not in warning:
+                continue
+            match = pattern.search(warning)
+            self.assertIsNotNone(match, f"Unexpected near-duplicate warning format: {warning}")
+            found.add((ast.literal_eval(match.group(1)), ast.literal_eval(match.group(2))))
+
+        expected = {
+            (
+                "Total root internal oxygen flux taken away from root oxygen gas",
+                "Total root internal oxygen flux take away from root oxygen gas",
+            ),
+            ("Methylnaphthalene", "Ethylnaphthalene"),
+            ("Chloromethane", "Chloroethane"),
+            ("Dichloromethane", "Dichloroethane"),
+            ("Methane delta carbon-13", "Ethane delta carbon-13"),
+        }
+        self.assertEqual(
+            found,
+            expected,
+            "Near-duplicate label warnings changed; fix any newly introduced typo or update "
+            "this pin deliberately if you resolved an existing pair (e.g. BERVO:0000404/0000407) "
+            "or added an intentional near-duplicate such as a meth-/eth- pair.",
+        )
+
 
 class TestPartOf(ValidatorTestCase):
     """``part_ofs`` is a `some` restriction on the part's row (issue #201)."""
