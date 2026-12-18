@@ -86790,6 +86790,710 @@
     
 
 
+    <!-- https://w3id.org/bervo/BERVO_0004760 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004760">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Molar amount of total microbial phospholipid fatty acids per unit dry mass of soil or peat, used as a proxy for living microbial biomass.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PLFA_total</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Total_biomass</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE datasets #19 (doi:10.25581/ORNLSFA.031/2274949) and #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil total PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000254"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004761 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004761">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004760"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of bacterial biomarker phospholipid fatty acids per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PLFA_bacteria</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil bacterial PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004762 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004762">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004760"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of fungal biomarker phospholipid fatty acids per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Fungi_abundance</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>PLFA_fungi</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE datasets #19 (doi:10.25581/ORNLSFA.031/2274949) and #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil fungal PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000783"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004763 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004763">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004761"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of Gram-negative bacterial biomarker phospholipid fatty acids per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Gram_neg_abundance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil Gram-negative bacterial PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001555"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004764 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004764">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004761"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of Gram-positive bacterial biomarker phospholipid fatty acids per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Gram_pos_abundance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil Gram-positive bacterial PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001556"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004765 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004765">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004764"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of actinomycete biomarker phospholipid fatty acids (such as 10-methyl branched fatty acids) per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Actinomycetes_abundance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil actinomycete PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001557"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004766 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004766">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000050"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_0004761"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Molar amount of anaerobic bacterial biomarker phospholipid fatty acids per unit dry mass of soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Anaerobes_abundance</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil anaerobic bacterial PLFA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>nmol.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001558"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004767 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004767">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Dimensionless molar ratio of fungal biomarker phospholipid fatty acids to bacterial biomarker phospholipid fatty acids in soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PLFA_fung_bact_ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil fungal to bacterial PLFA ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000783"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004768 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004768">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002214"/>
+        <obo:IAO_0000115>Stable carbon isotope ratio (delta-13C, relative to VPDB) of microbial phospholipid fatty acids extracted from soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Total_biomass_d13C</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil microbial PLFA delta carbon-13</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001067"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001069"/>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001063"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004769 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004769">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004768"/>
+        <obo:IAO_0000115>Stable carbon isotope ratio (delta-13C, relative to VPDB) of fungal biomarker phospholipid fatty acids extracted from soil or peat.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Fungi_d13C</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #24 (doi:10.25581/SPRUCE.101/1876044).</rdfs:comment>
+        <rdfs:label>Soil fungal PLFA delta carbon-13</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001067"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8001069"/>
+        <bervo:BERVO_has_unit>[ppth]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000783"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001063"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001553"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004770 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004770">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002152"/>
+        <obo:IAO_0000115>Number of bacterial marker gene copies (such as 16S rRNA genes quantified by qPCR) per unit dry mass of soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Bacteria_copy_dry</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil bacterial gene copy concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_has_unit>{copies}.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000331"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004771 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004771">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002152"/>
+        <obo:IAO_0000115>Number of fungal marker gene copies (such as ITS or 18S rRNA genes quantified by qPCR) per unit dry mass of soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Fungi_copy_dry</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil fungal gene copy concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_has_unit>{copies}.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000331"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000783"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004772 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004772">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0002152"/>
+        <obo:IAO_0000115>Number of archaeal marker gene copies (such as archaeal 16S rRNA genes quantified by qPCR) per unit dry mass of soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Archaea_copy_dry</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil archaeal gene copy concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000899"/>
+        <bervo:BERVO_has_unit>{copies}.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000331"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001554"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004773 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004773">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Dimensionless ratio of fungal marker gene copy number to bacterial marker gene copy number in a soil sample.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Fung_bact_copy_ratio</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949).</rdfs:comment>
+        <rdfs:label>Soil fungal to bacterial gene copy ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000331"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000783"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004774 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004774">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of extracted microbial deoxyribonucleic acid (DNA) per unit dry mass of soil.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>DNA_yield_dry</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #19 (doi:10.25581/ORNLSFA.031/2274949). Distinct from BERVO:0002032 (Soil bacterial DNA mass), which is restricted to bacterial DNA (despite carrying concentration units mg.kg-1).</rdfs:comment>
+        <rdfs:label>Soil microbial DNA concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>ng.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>ug.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000908"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004775 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004775">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000049"/>
+        <obo:IAO_0000115>Dimensionless ratio of the red channel digital number to the sum of red, green, and blue channel digital numbers (R / (R + G + B)) derived from repeat digital canopy photography, used to track autumn leaf coloration and senescence.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>RCC</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>midday_rcc</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>rcc_mean</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>smooth_rcc_mean</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #13 (doi:10.25581/spruce.125/2569521). Sibling of Green chromatic coordinate (BERVO:0004359).</rdfs:comment>
+        <rdfs:label>Red chromatic coordinate</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000716"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004776 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004776">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Dimensionless, detrended annual tree-ring growth index obtained by standardizing measured ring width against an age- and size-related growth curve.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>RWI</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #4 (doi:10.15485/17427402). Distinct from raw Tree ring width (BERVO:0002443, mm).</rdfs:comment>
+        <rdfs:label>Tree ring-width index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001182"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004777 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004777">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Change in tree stem radius over a measurement interval, typically recorded by a point dendrometer.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>radial_increment_corr_um</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>radial_increment_uncorr_um</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #25 (doi:10.15485/2345681).</rdfs:comment>
+        <rdfs:label>Stem radial growth increment</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000260"/>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>um</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004778 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004778">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Change in tree stem circumference over a measurement interval, typically recorded by a band dendrometer.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>increment_mm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #25 (doi:10.15485/2345681). Distinct from total Stem circumference (BERVO:0002650).</rdfs:comment>
+        <rdfs:label>Stem circumference growth increment</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000811"/>
+        <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000116"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004779 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004779">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000008"/>
+        <obo:IAO_0000115>Horizontal diameter across the crown of an individual shrub canopy.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>CanopyDiameter_cm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #28 (doi:10.15485/2341585).</rdfs:comment>
+        <rdfs:label>Shrub canopy diameter</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000444"/>
+        <bervo:BERVO_has_unit>cm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000007"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001157"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004780 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004780">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Mole fraction of methane in gas sampled from the interior of a tree stem.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>CH4_ppm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #39 (doi:10.15485/2588615).</rdfs:comment>
+        <rdfs:label>Stem methane concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>[ppm]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000024"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004781 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004781">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
+        <obo:IAO_0000115>Mole fraction of carbon dioxide in gas sampled from the interior of a tree stem.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>CO2_ppm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #39 (doi:10.15485/2588615).</rdfs:comment>
+        <rdfs:label>Stem carbon dioxide concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
+        <bervo:BERVO_has_unit>[ppm]</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>umol.mol-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000181"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000188"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004782 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004782">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001873"/>
+        <obo:IAO_0000115>Maximum snow water equivalent accumulated in a snowpack over a winter season or water year.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>pSWE</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Peak snow water equivalent</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004783 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004783">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000027"/>
+        <obo:IAO_0000115>Day of the calendar year or water year on which seasonal snow cover disappears from a site or catchment.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>SDD</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373), where day 1 is 1 October of the water year.</rdfs:comment>
+        <rdfs:label>Snow disappearance day of year</rdfs:label>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000204"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000103"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004784 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004784">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Dimensionless ratio of catchment streamflow (runoff) depth to total precipitation depth over a specified period, also termed runoff efficiency.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Q/P</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Runoff efficiency</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Catchment runoff ratio</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000000"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004785 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004785">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Dimensionless ratio of actual evapotranspiration depth to total precipitation depth over a catchment during a specified period.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>ET/P</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>ETP</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Catchment evaporative index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004786 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004786">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001993"/>
+        <obo:IAO_0000115>Lowest mean volumetric stream discharge sustained over any consecutive seven-day period within a year or season.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Q7dm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Seven-day minimum streamflow</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000252"/>
+        <bervo:BERVO_has_unit>m3.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004787 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004787">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Dimensionless fraction of total stream network channel length that is dry (lacking surface flow) at a given time or over an assessment period.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>fdry</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Dry stream network fraction</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004788 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004788">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Number of days within a year or season during which stream discharge falls below a defined low-flow threshold (such as the 20th percentile).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>LFD</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Low-flow duration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000065"/>
+        <bervo:BERVO_has_unit>d</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000730"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004789 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004789">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000041"/>
+        <obo:IAO_0000115>Net change in water stored in a subsurface aquifer over a specified time interval, expressed as equivalent water depth.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>dgwSmm</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #3 (doi:10.15485/2998373).</rdfs:comment>
+        <rdfs:label>Groundwater storage change</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000069"/>
+        <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>mm</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000799"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004790 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004790">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Volumetric fluid flux per unit bulk cross-sectional area of a porous medium (specific discharge).</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Specific discharge</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>darcy_velocity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #36 (doi:10.15485/3013427).</rdfs:comment>
+        <rdfs:label>Porous medium Darcy velocity</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000101"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004791 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004791">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
+        <obo:IAO_0000115>Measure of the ability of the solid matrix of a porous medium to transmit fluid flow, determined by pore geometry alone and independent of fluid density and viscosity.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>permeability</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #36 (doi:10.15485/3013427). Distinct from dimensionless Soil relative permeability (BERVO:0001871).</rdfs:comment>
+        <rdfs:label>Porous medium intrinsic permeability</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001562"/>
+        <bervo:BERVO_has_unit>m2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004792 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004792">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of phosphorus extracted from soil by a Mehlich acid-fluoride/EDTA extractant per unit dry mass of soil, used as an index of plant-available phosphorus.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>mehlichp_ugg</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #37 (doi:10.15485/2583150).</rdfs:comment>
+        <rdfs:label>Mehlich-extractable soil phosphorus content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mg{P}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>ug{P}.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000001"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004793 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004793">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
+        <obo:IAO_0000115>Mass of iron extracted from soil or sediment by hydrochloric acid per unit dry mass of soil, representing reactive iron pools.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Fe_ugg</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #37 (doi:10.15485/2583150).</rdfs:comment>
+        <rdfs:label>Hydrochloric acid-extractable soil iron content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>mg{Fe}.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>ug{Fe}.g-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000182"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004794 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004794">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000026"/>
+        <obo:IAO_0000115>Dimensionless X-ray diffraction index quantifying the degree of structural crystallinity of mineral phases in a soil or sediment sample.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Crystallinity</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #37 (doi:10.15485/2583150).</rdfs:comment>
+        <rdfs:label>Soil mineral crystallinity index</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001508"/>
+        <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000720"/>
+    </Class>
+    
+
+
     <!-- https://w3id.org/bervo/BERVO_8000000 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000000">
@@ -97732,10 +98436,11 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000778">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000771"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001554"/>
         <obo:IAO_0000115>Anaerobic archaea that produce methane from acetate, from hydrogen and carbon dioxide, or from other simple substrates.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>methanogenic archaea</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5 through Claude Code (Sep 21 2026), concept gap review of the variable terms</rdfs:comment>
-        <rdfs:comment>In EcoSIM the acetotrophic and hydrogenotrophic kinds are two pathways of one methanogen pool rather than separate state variables. The two child terms exist for the parameters that name them and do not assert separate pools. Methanogens are archaea. BERVO has no Archaea term, so the group sits here as a metabolic role; if Archaea is added (NCBITaxon:2157) it is a second parent.</rdfs:comment>
+        <rdfs:comment>In EcoSIM the acetotrophic and hydrogenotrophic kinds are two pathways of one methanogen pool rather than separate state variables. The two child terms exist for the parameters that name them and do not assert separate pools. Methanogens are archaea; the group sits under Microbial functional group as a metabolic role and under Archaea (BERVO:8001554, NCBITaxon:2157) taxonomically.</rdfs:comment>
         <rdfs:label>Methanogens</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -108562,6 +109267,140 @@
         <rdfs:comment>A biological cell, of any organism. Not a cell of a model grid, which is Grid cell (BERVO:8000216).</rdfs:comment>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Dec 16 2026), after the Cell Ontology (CL:0000000), issue #347</rdfs:comment>
         <rdfs:label>Cell</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001553 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001553">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001317"/>
+        <obo:IAO_0000115>Fatty acid esterified to a glycerol-phosphate head group in living microbial cell membranes, widely used as a quantitative biomarker of microbial biomass and community composition.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>PLFA</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (datasets #19 and #24).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Phospholipid fatty acid</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001554 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001554">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000091"/>
+        <obo:IAO_0000115>Domain of single-celled prokaryotic microorganisms phylogenetically distinct from bacteria and eukaryotes, characterized by ether-linked membrane lipids.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/NCBITaxon_2157"/>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #19).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Archaea</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001555 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001555">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <obo:IAO_0000115>Bacteria characterized by a thin peptidoglycan cell wall surrounded by an outer lipopolysaccharide membrane that do not retain crystal violet dye during Gram staining.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #24).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Gram-negative bacteria</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001556 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001556">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <obo:IAO_0000115>Bacteria characterized by a thick peptidoglycan cell wall lacking an outer lipid membrane that retain crystal violet dye during Gram staining.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #24).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Gram-positive bacteria</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001557 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001557">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001556"/>
+        <obo:IAO_0000115>Filamentous, high-G+C Gram-positive bacteria (phylum Actinomycetota) common in soils and peatlands, commonly quantified via 10-methyl branched phospholipid fatty acid biomarkers.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Actinobacteria</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Actinomycetota</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #24).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Actinomycetes</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001558 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001558">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000081"/>
+        <obo:IAO_0000115>Bacteria capable of growth and metabolism in the absence of molecular oxygen through anaerobic respiration or fermentation.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #24).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Anaerobic bacteria</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001559 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001559">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000835"/>
+        <obo:IAO_0000115>Triclinic potassium feldspar mineral (KAlSi3O8) occurring in igneous and metamorphic rocks, soils, and sediments.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #37).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Microcline</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001560 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001560">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000848"/>
+        <obo:IAO_0000115>Dioctahedral phyllosilicate mica mineral (KAl2(AlSi3O10)(OH)2) common in metamorphic rocks, granites, and soils.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #37).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Muscovite</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001561 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001561">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000839"/>
+        <obo:IAO_0000115>Dark inosilicate amphibole mineral group common in igneous and metamorphic rocks and derived soils.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #37).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Hornblende</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001562 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001562">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000241"/>
+        <obo:IAO_0000115>Property of a porous medium quantifying its ability to transmit fluids independent of fluid density and viscosity, having dimensions of area.</obo:IAO_0000115>
+        <rdfs:comment>Added from ESS-DIVE Dec 18 2026 40-dataset survey (dataset #36).</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 18 2026), ESS-DIVE 40-dataset TROWEL survey</rdfs:comment>
+        <rdfs:label>Intrinsic permeability</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
