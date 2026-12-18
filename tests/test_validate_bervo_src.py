@@ -733,6 +733,12 @@ class TestRealTemplate(unittest.TestCase):
             frozenset(("Chloromethane", "Chloroethane")),
             frozenset(("Dichloromethane", "Dichloroethane")),
             frozenset(("Methane delta carbon-13", "Ethane delta carbon-13")),
+            frozenset(("Atmosphere methane mass content", "Atmosphere ethane mass content")),
+            frozenset(("Atmosphere methanol mass content", "Atmosphere ethanol mass content")),
+            frozenset(("Atmosphere CFC-113 mass content", "Atmosphere CFC-113a mass content")),
+            frozenset(("Atmosphere methane molar amount", "Atmosphere ethane molar amount")),
+            frozenset(("Atmosphere methanol molar amount", "Atmosphere ethanol molar amount")),
+            frozenset(("Atmosphere CFC-113 molar amount", "Atmosphere CFC-113a molar amount")),
         }
         self.assertEqual(
             found,
