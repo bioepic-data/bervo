@@ -64,18 +64,18 @@ Across the 33 variable-supplying datasets, the large majority of scientific obse
 
 Ten supporting concepts (`BERVO:8001553`–`BERVO:8001562`) were added covering phospholipid fatty acids, microbial taxonomic/physiological groups, rock-forming soil minerals, and porous-medium permeability:
 
-| BERVO term | ID | Parent |
-| --- | --- | --- |
-| Phospholipid fatty acid | `BERVO:8001553` | Lipid |
-| Archaea | `BERVO:8001554` | Microbes |
-| Gram-negative bacteria | `BERVO:8001555` | Bacteria |
-| Gram-positive bacteria | `BERVO:8001556` | Bacteria |
-| Actinomycetes | `BERVO:8001557` | Bacteria |
-| Anaerobic bacteria | `BERVO:8001558` | Bacteria |
-| Microcline | `BERVO:8001559` | Mineral |
-| Muscovite | `BERVO:8001560` | Mineral |
-| Hornblende | `BERVO:8001561` | Mineral |
-| Intrinsic permeability | `BERVO:8001562` | Physical property |
+| BERVO term | ID | Parent | Cross-reference |
+| --- | --- | --- | --- |
+| Phospholipid fatty acid | `BERVO:8001553` | Lipid |  |
+| Archaea | `BERVO:8001554` | Microbes | `NCBITaxon:2157` |
+| Gram-negative bacteria | `BERVO:8001555` | Bacteria |  |
+| Gram-positive bacteria | `BERVO:8001556` | Bacteria |  |
+| Actinomycetes | `BERVO:8001557` | Gram-positive bacteria |  |
+| Anaerobic bacteria | `BERVO:8001558` | Bacteria |  |
+| Microcline | `BERVO:8001559` | Alkali feldspar |  |
+| Muscovite | `BERVO:8001560` | Mica |  |
+| Hornblende | `BERVO:8001561` | Amphibole |  |
+| Intrinsic permeability | `BERVO:8001562` | Physical property |  |
 
 ## New variables added
 
@@ -107,17 +107,17 @@ Thirty-five variable terms (`BERVO:0004760`–`BERVO:0004794`) were added across
 | --- | --- | --- | --- |
 | `rcc_mean`, `midday_rcc`, `smooth_rcc_mean` (`#13`) | Red chromatic coordinate (`BERVO:0004775`) | Spectral vegetation index | `1` |
 | `APL*` RWI (`#4`) | Tree ring-width index (`BERVO:0004776`) | Plant trait variable | `1` |
-| `radial_increment_corr_um`, `radial_increment_uncorr_um` (`#25`) | Stem radial growth increment (`BERVO:0004777`) | Plant variable | `um\|mm` |
-| `increment_mm` (`#25`) | Stem circumference growth increment (`BERVO:0004778`) | Plant variable | `mm\|cm` |
+| `radial_increment_corr_um`, `radial_increment_uncorr_um` (`#25`) | Stem radial growth increment (`BERVO:0004777`) | Plant trait variable | `um\|mm` |
+| `increment_mm` (`#25`) | Stem circumference growth increment (`BERVO:0004778`) | Plant trait variable | `mm\|cm` |
 | `CanopyDiameter_cm` (`#28`) | Shrub canopy diameter (`BERVO:0004779`) | Canopy variable | `cm\|m` |
-| `CH4_ppm` (`#39`) | Stem methane concentration (`BERVO:0004780`) | Plant variable | `umol.mol-1\|[ppm]` |
-| `CO2_ppm` (`#39`) | Stem carbon dioxide concentration (`BERVO:0004781`) | Plant variable | `umol.mol-1\|[ppm]` |
+| `CH4_ppm` (`#39`) | Stem methane concentration (`BERVO:0004780`) | Plant trait variable | `umol.mol-1\|[ppm]` |
+| `CO2_ppm` (`#39`) | Stem carbon dioxide concentration (`BERVO:0004781`) | Plant trait variable | `umol.mol-1\|[ppm]` |
 
 ### 3. Hydrology, snow-to-streamflow, and porous-medium flow
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `pSWE` (`#3`) | Peak snow water equivalent (`BERVO:0004782`) | Snow variable | `mm\|kg.m-2` |
+| `pSWE` (`#3`) | Peak snow water equivalent (`BERVO:0004782`) | Snow water equivalent | `mm\|kg.m-2` |
 | `SDD` (`#3`) | Snow disappearance day of year (`BERVO:0004783`) | Snow variable | `1` |
 | `Q/P` (`#3`) | Catchment runoff ratio (`BERVO:0004784`) | Hydrology variable | `1` |
 | `ETP` (`#3`) | Catchment evaporative index (`BERVO:0004785`) | Hydrology variable | `1` |
