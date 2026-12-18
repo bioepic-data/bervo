@@ -117,7 +117,7 @@ Thirty-five variable terms (`BERVO:0004760`–`BERVO:0004794`) were added across
 
 | Survey names | BERVO term | Category | `has_units` |
 | --- | --- | --- | --- |
-| `pSWE` (`#3`) | Peak snow water equivalent (`BERVO:0004782`) | Snow water equivalent | `mm\|kg.m-2` |
+| `pSWE` (`#3`) | Peak snow water equivalent (`BERVO:0004782`) | Snow water equivalent | `m\|mm` |
 | `SDD` (`#3`) | Snow disappearance day of year (`BERVO:0004783`) | Snow variable | `1` |
 | `Q/P` (`#3`) | Catchment runoff ratio (`BERVO:0004784`) | Hydrology variable | `1` |
 | `ETP` (`#3`) | Catchment evaporative index (`BERVO:0004785`) | Hydrology variable | `1` |
