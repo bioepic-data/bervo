@@ -225,6 +225,35 @@ class MakefileIntegrationTest(unittest.TestCase):
             "Root turgor water potential should be part of Root total water potential",
         )
 
+    @requires_robot
+    def test_has_part_report_finds_every_has_parts_filler(self) -> None:
+        """The query returns nothing, without failing, if its BFO IRI is wrong (issue #60)."""
+        self.run_make("components/bervo-src.owl")
+        report = Path(self.tempdir.name) / "has-part-pairs.tsv"
+        subprocess.run(
+            [
+                "robot", "query",
+                "-i", str(self.ontology_dir / "components" / "bervo-src.owl"),
+                "-q", str(self.repo_copy / "src" / "sparql" / "has-part-pairs.sparql"),
+                str(report),
+            ],
+            text=True,
+            capture_output=True,
+            check=True,
+        )
+
+        with (self.ontology_dir / "bervo-src.csv").open(encoding="utf-8", newline="") as handle:
+            header, _template, *rows = csv.reader(handle)
+        column = header.index("has_parts")
+        fillers = sum(len(row[column].split("|")) for row in rows if row[column])
+
+        lines = report.read_text(encoding="utf-8").splitlines()[1:]
+        self.assertEqual(len(lines), fillers)
+        self.assertTrue(
+            any("BERVO_8000165>" in line and "BERVO_8000167>" in line for line in lines),
+            "Urea should have part Nitrogen",
+        )
+
     def test_export_google_sheet_copies_repo_tracked_template(self) -> None:
         template = self.ontology_dir / "bervo-src.csv"
         export_path = self.ontology_dir / "tmp" / "bervo-src-for-google-sheet.csv"
@@ -320,16 +349,29 @@ class MakefileIntegrationTest(unittest.TestCase):
             "id: BERVO:involves_chemicals",
             # Issue #131, end to end.
             "xref: http://vocabulary.odm2.org/variablename/sigma_t",
-            # Issue #201: the restriction, and transitivity from bervo-edit.owl.
-            "id: BFO:0000050",
-            "is_transitive: true",
+            # Issue #201: the restriction from bervo-src.csv.
             "relationship: BFO:0000050 BERVO:0001117 ! part of Root total water potential",
-            # Issue #60: has_parts restriction, transitivity, and inverse_of.
-            "id: BFO:0000051",
-            "inverse_of: BFO:0000051 ! has part",
+            # Issue #60: the has_parts restriction from bervo-src.csv.
             "relationship: BFO:0000051 BERVO:8000167 ! has part Nitrogen",
         ):
             self.assertTrue(expected in line_set, f"bervo.obo has no line {expected!r}")
+
+        # Stanza-scoped typedef checks so transitivity and inverse_of are pinned to each property.
+        stanzas: dict[str, set[str]] = {}
+        current_id: str | None = None
+        for line in lines:
+            if not line:
+                current_id = None
+            elif line.startswith("id: "):
+                current_id = line[4:]
+                stanzas[current_id] = {line}
+            elif current_id is not None:
+                stanzas[current_id].add(line)
+        self.assertIn("BFO:0000050", stanzas)
+        self.assertIn("is_transitive: true", stanzas["BFO:0000050"])
+        self.assertIn("inverse_of: BFO:0000051 ! has part", stanzas["BFO:0000050"])
+        self.assertIn("BFO:0000051", stanzas)
+        self.assertIn("is_transitive: true", stanzas["BFO:0000051"])
         self.assertTrue(
             any(line.startswith("property_value: BERVO:has_unit ") for line in lines),
             "bervo.obo has no BERVO:has_unit property values",
