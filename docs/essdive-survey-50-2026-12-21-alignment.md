@@ -122,7 +122,7 @@ Thirty-eight variable terms (`BERVO:0004795`–`BERVO:0004832`) were added acros
 | `Nitrogen Acc Rate` (`#33`) | Soil nitrogen accumulation rate (`BERVO:0004812`) | Soil biogeochemistry variable | `g{N}.m-2.a-1` |
 | `Phosphorus Acc Rate` (`#33`) | Soil phosphorus accumulation rate (`BERVO:0004813`) | Soil biogeochemistry variable | `g{P}.m-2.a-1` |
 | `Totalhydrolysablelipids` (`#32`) | Soil hydrolysable lipid concentration (`BERVO:0004814`) | Soil organic matter variable | `ug.g-1{C}\|mg.g-1{C}\|ug.g-1` |
-| `TotalFA` (`#32`) | Soil fatty acid concentration (`BERVO:0004815`) | Soil organic matter variable | `ug.g-1{C}\|ug.g-1` |
+| `TotalFA` (`#32`) | Soil hydrolysable fatty acid concentration (`BERVO:0004815`) | Soil organic matter variable | `ug.g-1{C}\|ug.g-1` |
 | `TotalOH` (`#32`) | Soil aliphatic alcohol concentration (`BERVO:0004816`) | Soil organic matter variable | `ug.g-1{C}\|ug.g-1` |
 | `TotalwOHacid` (`#32`) | Soil omega-hydroxy acid concentration (`BERVO:0004817`) | Soil organic matter variable | `ug.g-1{C}\|ug.g-1` |
 | `Totaldiacid` (`#32`) | Soil dicarboxylic acid concentration (`BERVO:0004818`) | Soil organic matter variable | `ug.g-1{C}\|ug.g-1` |
