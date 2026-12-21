@@ -83,9 +83,9 @@ Eight supporting concepts (`BERVO:8001563`–`BERVO:8001570`) were added coverin
 | Fatty acid | `BERVO:8001565` | Lipid | `CHEBI:35366` |
 | Dicarboxylic acid | `BERVO:8001566` | Organic compound | `CHEBI:35692` |
 | Zero-curtain period | `BERVO:8001567` | Time |  |
-| Aliphatic alcohol | `BERVO:8001568` | Hydrolysable lipid |  |
-| Omega-hydroxy fatty acid | `BERVO:8001569` | Hydrolysable lipid |  |
-| Mid-chain hydroxy fatty acid | `BERVO:8001570` | Hydrolysable lipid |  |
+| Fatty alcohol | `BERVO:8001568` | Lipid; Hydrolysable lipid | `CHEBI:24026` |
+| Omega-hydroxy fatty acid | `BERVO:8001569` | Fatty acid; Hydrolysable lipid | `CHEBI:10615` |
+| Mid-chain hydroxy fatty acid | `BERVO:8001570` | Fatty acid; Hydrolysable lipid |  |
 
 ## New variables added
 
