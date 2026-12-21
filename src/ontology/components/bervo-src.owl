@@ -41365,7 +41365,7 @@
         <oboInOwl:hasExactSynonym>area-based photosynthetic rate</oboInOwl:hasExactSynonym>
         <oboInOwl:hasRelatedSynonym>Photosynthesis rate per leaf area</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 22 2026), from the TRY trait of the same name, TRY alignment for issue #27</rdfs:comment>
-        <rdfs:comment>TRY trait ID: 53. Most TRY values are light-saturated rates at ambient carbon dioxide (Amax); the light, carbon dioxide and temperature of measurement should be reported with the value. TRY traits mapped here, with what narrows each one in contexts: 3364. TRY 3364 is measured along an A/Ci response curve, with intercellular CO2 concentration reported alongside the value.</rdfs:comment>
+        <rdfs:comment>TRY trait ID: 53. Most TRY values are light-saturated rates at ambient carbon dioxide (Asat, BERVO:0004826, though sometimes called Amax in TRY/Wright et al. literature); the light, carbon dioxide and temperature of measurement should be reported with the value. TRY traits mapped here, with what narrows each one in contexts: 3364. TRY 3364 is measured along an A/Ci response curve, with intercellular CO2 concentration reported alongside the value.</rdfs:comment>
         <rdfs:label>Leaf net photosynthetic rate per unit area</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_has_unit>umol{CO2}.m-2.s-1</bervo:BERVO_has_unit>
@@ -88116,7 +88116,7 @@
         <obo:IAO_0000115>Maximum net carbon dioxide assimilation rate per unit leaf area measured under both saturating irradiance and saturating CO2 concentration (Amax).</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Amax</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 21 2026), ESS-DIVE 50-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Surveyed in ESS-DIVE dataset #35 (doi:10.5440/1696801).</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #35 (doi:10.5440/1696801). Note: some sources (e.g. TRY/Wright et al.) use Amax for the light-saturated ambient-CO2 rate (BERVO:0004826, Asat).</rdfs:comment>
         <rdfs:label>Light- and CO2-saturated leaf net photosynthetic rate</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
         <bervo:BERVO_Qualifier rdf:resource="https://w3id.org/bervo/BERVO_8000253"/>
