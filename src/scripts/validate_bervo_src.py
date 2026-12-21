@@ -766,10 +766,12 @@ def validate(
         if not parented and not obsolete and term_id not in ROOTLESS_IDS:
             report.warn(line, f"{term_id} has no Category and no Parents; it will be an orphan class")
 
+    reported_cycle_sets: set[frozenset[str]] = set()
     for column in MEREOLOGY_COLUMNS:
         edges = mereology_edges[column]
         lines_by_term = mereology_lines[column]
         for cycle in _cycles(edges):
+            reported_cycle_sets.add(frozenset(cycle))
             report.error(
                 lines_by_term[cycle[0]],
                 f"{column} forms a cycle: {' -> '.join([*cycle, cycle[0]])}",
@@ -791,6 +793,35 @@ def validate(
                     f"{term_id}.{column} names {target}, which is also {relation} of the "
                     f"term in Category/Parents; a term is usually a kind or a part, not both",
                 )
+
+    # Because part_of (BFO:0000050) and has_part (BFO:0000051) are transitive inverses,
+    # their edges live in one whole -> part graph; check for same-row contradictions and
+    # mixed-column cycles across both columns.
+    part_of_edges = mereology_edges["part_ofs"]
+    has_part_edges = mereology_edges["has_parts"]
+    combined_whole_to_part: dict[str, list[str]] = defaultdict(list)
+    combined_lines: dict[str, int] = {}
+    for term_id, parts in has_part_edges.items():
+        combined_whole_to_part[term_id].extend(parts)
+        combined_lines.setdefault(term_id, mereology_lines["has_parts"][term_id])
+    for term_id, wholes in part_of_edges.items():
+        overlap = set(wholes) & set(has_part_edges.get(term_id, ()))
+        for filler in sorted(overlap):
+            report.error(
+                mereology_lines["part_ofs"][term_id],
+                f"{term_id} names {filler} in both part_ofs and has_parts",
+            )
+            reported_cycle_sets.add(frozenset((term_id, filler)))
+        for whole in wholes:
+            combined_whole_to_part[whole].append(term_id)
+            combined_lines.setdefault(whole, mereology_lines["part_ofs"][term_id])
+    for cycle in _cycles(combined_whole_to_part):
+        if frozenset(cycle) in reported_cycle_sets:
+            continue
+        report.error(
+            combined_lines[cycle[0]],
+            f"part_ofs/has_parts forms a mixed mereology cycle: {' -> '.join([*cycle, cycle[0]])}",
+        )
 
     # A `some X` restriction only says something when X has subclasses; with
     # none, a reasoner learns nothing from it (issue #56). One warning per

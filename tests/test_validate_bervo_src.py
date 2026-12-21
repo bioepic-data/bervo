@@ -925,6 +925,35 @@ class TestHasPart(ValidatorTestCase):
         self.assertEqual(len(warnings), 1, report.warnings)
         self.assertIn("names BERVO:8000167, which is also an ancestor", warnings[0])
 
+    def test_same_filler_in_part_ofs_and_has_parts_is_an_error(self):
+        report = validator.validate(self.write([
+            ROOT, self.PART,
+            row("BERVO:8000165", "Urea", part_ofs="Nitrogen", has_parts="Nitrogen"),
+        ]))
+        self.assertTrue(
+            any("names BERVO:8000167 in both part_ofs and has_parts" in e for e in report.errors),
+            report.errors,
+        )
+
+    def test_mixed_part_ofs_and_has_parts_cycle_is_an_error(self):
+        # Whole->part edges: A->B, B->C (has_parts) and A->C (C part_of A) form a DAG, not a cycle.
+        report = validator.validate(self.write([
+            ROOT,
+            row("BERVO:8000001", "Compound A", has_parts="Compound B"),
+            row("BERVO:8000002", "Compound B", has_parts="Compound C"),
+            row("BERVO:8000003", "Compound C", part_ofs="Compound A"),
+        ]))
+        self.assertEqual(report.errors, [])
+        # Whole->part edges: A->B, B->C (has_parts) and C->A (A part_of C) form C->A->B->C.
+        report = validator.validate(self.write([
+            ROOT,
+            row("BERVO:8000001", "Compound A", has_parts="Compound B", part_ofs="Compound C"),
+            row("BERVO:8000002", "Compound B", has_parts="Compound C"),
+            row("BERVO:8000003", "Compound C"),
+        ]))
+        cycles = [e for e in report.errors if "mixed mereology cycle" in e]
+        self.assertEqual(len(cycles), 1, report.errors)
+
 
 class TestUnits(ValidatorTestCase):
     """``has_units`` holds UCUM (issues #14, #88)."""
