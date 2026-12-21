@@ -227,6 +227,7 @@
       listBlock("Measured In", entry.measured_ins, true),
       listBlock("Measurement Of", entry.measurement_ofs, true),
       listBlock("Part Of", entry.part_ofs, true),
+      listBlock("Has Part", entry.has_parts, true),
       listBlock("Contexts", entry.contexts, true),
       listBlock("Value Types", entry.value_types, true),
       listBlock("Related Synonyms", entry.related_synonyms),
