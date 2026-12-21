@@ -87696,7 +87696,6 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004806">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000043"/>
         <obo:IAO_0000115>Rate of dissolved oxygen consumption per unit volume of water due to aerobic respiration within the open water column.</obo:IAO_0000115>
-        <oboInOwl:hasRelatedSynonym>Corrected_Value</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 21 2026), ESS-DIVE 50-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Surveyed in ESS-DIVE dataset #11 (doi:10.15485/2283171); water-column counterpart to Sediment aerobic respiration rate (BERVO:0004383).</rdfs:comment>
         <rdfs:label>Water column aerobic respiration rate</rdfs:label>
@@ -88160,6 +88159,7 @@
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000076"/>
         <bervo:BERVO_has_unit>m</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000724"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
     </Class>
     
@@ -88175,6 +88175,9 @@
         <rdfs:comment>Surveyed in ESS-DIVE dataset #27 (doi:10.15485/1998576).</rdfs:comment>
         <rdfs:label>Groundwater evapotranspiration</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8001386"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000114"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000895"/>
         <bervo:BERVO_has_unit>mm.a-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mm.d-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
@@ -88191,8 +88194,9 @@
         <obo:IAO_0000115>Lateral subsurface flow of water through the unsaturated or shallow perched saturated soil zone toward streams, expressed as equivalent water depth per unit time.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Interflow</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>QIF_mm</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Subsurface runoff</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 21 2026), ESS-DIVE 50-dataset TROWEL survey</rdfs:comment>
-        <rdfs:comment>Surveyed in ESS-DIVE dataset #27 (doi:10.15485/1998576).</rdfs:comment>
+        <rdfs:comment>Surveyed in ESS-DIVE dataset #27 (doi:10.15485/1998576). Depth-rate counterpart to Subsurface runoff mass flux (BERVO:0002993, kg.m-2.s-1).</rdfs:comment>
         <rdfs:label>Hillslope interflow</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_has_unit>mm.a-1</bervo:BERVO_has_unit>
