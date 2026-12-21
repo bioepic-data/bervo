@@ -327,9 +327,9 @@ instance here is a quantity of a particular system, not a measurement event: the
 potential of a soil is a term of that soil's total whether or not anyone measured the total.
 The members of a panel fail the test, so `part_ofs` is wrong for them: a panel is a grouping
 for reporting, and the quantity exists whether or not any panel was run. A panel with fixed
-contents needs `has part` (`BFO:0000051`) on the panel's row; BERVO has no panel terms and no
-such column yet, so raise that with the first one. A member that is only sometimes in a panel
-fits neither axiom.
+contents — or a chemical compound with fixed elemental/ionic constituents — uses the inverse
+column `has_parts` (`C BFO:0000051 some % SPLIT=|`, RO's `has part`) on the whole's row
+instead (issue #60). A member that is only sometimes in a panel fits neither axiom.
 
 The part must also fall within the scope of the whole, so a micropore total takes
 micropore-scoped parts, not soil-scoped ones.
@@ -358,13 +358,19 @@ or development, otherwise `Biological process`, and a collection of parts, such 
 | `Soil micropore osmotic water potential` | `Elevation adjusted total soil micropore total water potential` |
 | `Root turgor water potential` | `Root total water potential` |
 
-`part of` is transitive (declared in `bervo-edit.owl`), so name the nearest whole. BERVO
-imports neither RO nor BFO: the property has its own row in the template because ROBOT
-cannot parse the column without one, and RO's continuant and occurrent axioms do not apply.
-A term is usually a kind of a thing or a part of it, not both, so the validator warns when a
-filler is also the term's ancestor or descendant in `Category` or `Parents`.
-`NA` is an error here, a filler must not be obsolete, a term cannot be part of itself, and
-`part_ofs` cannot form a cycle. `src/sparql/part-of-pairs.sparql` lists every part and whole.
+`part of` and `has part` are transitive inverses (declared in `bervo-edit.owl`), so name the
+nearest whole in `part_ofs` and the nearest chemical constituents (ions/groups where BERVO
+has them, elements otherwise) in `has_parts`: e.g. `Iron phosphate` has `Iron|Phosphate` and
+`Phosphate` has `Phosphorus|Oxygen`, entailing `Iron phosphate has part some Phosphorus`.
+Class inheritance applies too (`Organic compound` has `Carbon`, inherited by all organic
+subclasses). BERVO imports neither RO nor BFO: each property has its own row in the template
+because ROBOT cannot parse the column without one, and RO's continuant and occurrent axioms
+do not apply. A term is usually a kind of a thing or a part of it, not both, so the validator
+warns when a `part_ofs` or `has_parts` filler is also the term's ancestor or descendant in
+`Category` or `Parents`. `NA` is an error here, a filler must not be obsolete, a term cannot
+be part of itself, and neither `part_ofs` nor `has_parts` can form a cycle.
+`src/sparql/part-of-pairs.sparql` and `src/sparql/has-part-pairs.sparql` list the asserted
+pairs.
 
 ## Cross-references to other ontologies
 

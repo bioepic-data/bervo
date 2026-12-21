@@ -21,7 +21,7 @@ HEADER = [
     "ID", "Label (description)", "Category", "Definition", "Type",
     "has_units", "qualifiers", "attributes", "measured_ins",
     "measurement_ofs", "contexts", "value_types", "Parents", "DbXrefs",
-    "involves_chemicals", "obsolete", "replaced_by", "part_ofs",
+    "involves_chemicals", "obsolete", "replaced_by", "part_ofs", "has_parts",
 ]
 TYPE_ROW = [
     "ID", "LABEL", "SC %", "A IAO:0000115", "TYPE",
@@ -31,7 +31,7 @@ TYPE_ROW = [
     "AI BERVO:has_value_type SPLIT=|", "SC % SPLIT=|",
     "AI oio:hasDbXref SPLIT=|", "C BERVO:involves_chemicals some % SPLIT=|",
     "AT owl:deprecated^^xsd:boolean", "AI IAO:0100001",
-    "C BFO:0000050 some % SPLIT=|",
+    "C BFO:0000050 some % SPLIT=|", "C BFO:0000051 some % SPLIT=|",
 ]
 
 
@@ -845,13 +845,85 @@ class TestPartOf(ValidatorTestCase):
         ]))
         self.assertEqual([w for w in report.warnings if "a kind or a part" in w], [])
 
-    def test_only_the_declared_external_property_is_accepted(self):
+    def test_only_the_declared_external_properties_are_accepted(self):
         property_row = dict(category="", type_="owl:ObjectProperty")
-        report = validator.validate(self.write([ROOT, row("BFO:0000050", "part of", **property_row)]))
-        self.assertEqual(report.errors, [])
-        self.assertEqual([w for w in report.warnings if "no Category" in w], [])
-        report = validator.validate(self.write([ROOT, row("BFO:0000051", "has part", **property_row)]))
+        for pid, label in (("BFO:0000050", "part of"), ("BFO:0000051", "has part")):
+            with self.subTest(pid=pid):
+                report = validator.validate(self.write([ROOT, row(pid, label, **property_row)]))
+                self.assertEqual(report.errors, [])
+                self.assertEqual([w for w in report.warnings if "no Category" in w], [])
+        report = validator.validate(self.write([ROOT, row("BFO:0000052", "undeclared", **property_row)]))
         self.assertTrue(any("known property ID" in e for e in report.errors))
+
+
+class TestHasPart(ValidatorTestCase):
+    """``has_parts`` is a `some` restriction on the whole's row (issue #60)."""
+
+    PART = row("BERVO:8000167", "Nitrogen")
+
+    def test_label_and_id_fillers_pass(self):
+        report = validator.validate(self.write([
+            ROOT, self.PART,
+            row("BERVO:8000165", "Urea", has_parts="Nitrogen"),
+            row("BERVO:8000015", "Ammonia", has_parts="BERVO:8000167"),
+        ]))
+        self.assertEqual(report.errors, [])
+
+    def test_a_part_with_no_subclasses_is_not_inert(self):
+        report = validator.validate(self.write([
+            ROOT, self.PART,
+            row("BERVO:8000165", "Urea", has_parts="Nitrogen"),
+        ]))
+        self.assertEqual([w for w in report.warnings if "has no subclasses" in w], [])
+
+    def test_unknown_filler_is_an_error(self):
+        report = validator.validate(self.write([
+            ROOT, row("BERVO:8000165", "Urea", has_parts="Nonexistent"),
+        ]))
+        self.assertTrue(any("has_parts restriction filler 'Nonexistent'" in e for e in report.errors))
+
+    def test_na_is_an_error(self):
+        report = validator.validate(self.write([
+            ROOT, row("BERVO:8000165", "Urea", has_parts="NA"),
+        ]))
+        self.assertTrue(any("has_parts is a restriction filler" in e for e in report.errors))
+
+    def test_obsolete_filler_is_an_error(self):
+        report = validator.validate(self.write([
+            ROOT,
+            row("BERVO:8000167", "obsolete Nitrogen", category="", obsolete="true"),
+            row("BERVO:8000165", "Urea", has_parts="obsolete Nitrogen"),
+        ]))
+        self.assertTrue(any("is an obsolete term" in e for e in report.errors))
+
+    def test_term_cannot_have_itself_as_part(self):
+        for filler in ("Urea", "BERVO:8000165"):
+            with self.subTest(filler=filler):
+                report = validator.validate(self.write([
+                    ROOT, row("BERVO:8000165", "Urea", has_parts=filler),
+                ]))
+                self.assertTrue(any("names the term itself" in e for e in report.errors))
+
+    def test_cycle_is_an_error(self):
+        report = validator.validate(self.write([
+            ROOT,
+            row("BERVO:8000001", "Compound A", has_parts="Compound B"),
+            row("BERVO:8000002", "Compound B", has_parts="BERVO:8000003"),
+            row("BERVO:8000003", "Compound C", has_parts="Compound A"),
+        ]))
+        cycles = [e for e in report.errors if "forms a cycle" in e]
+        self.assertEqual(len(cycles), 1, report.errors)
+        self.assertIn("BERVO:8000001 -> BERVO:8000002 -> BERVO:8000003 -> BERVO:8000001", cycles[0])
+
+    def test_part_that_is_also_an_ancestor_warns(self):
+        report = validator.validate(self.write([
+            ROOT, self.PART,
+            row("BERVO:8000165", "Urea", category="Nitrogen", has_parts="Nitrogen"),
+        ]))
+        self.assertEqual(report.errors, [])
+        warnings = [w for w in report.warnings if "a kind or a part" in w]
+        self.assertEqual(len(warnings), 1, report.warnings)
+        self.assertIn("names BERVO:8000167, which is also an ancestor", warnings[0])
 
 
 class TestUnits(ValidatorTestCase):

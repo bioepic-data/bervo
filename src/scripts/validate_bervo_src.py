@@ -135,9 +135,10 @@ MNEMONIC_IDS = {
 }
 
 # Published relations reused under their own IDs rather than minted as BERVO terms.
-# ``part of`` needs a template row because ROBOT can parse ``C BFO:0000050 some %``
-# only when the property is declared in the template (issue #201).
-EXTERNAL_PROPERTY_IDS = {"BFO:0000050"}
+# ``part of`` and ``has part`` need template rows because ROBOT can parse
+# ``C BFO:0000050 some %`` and ``C BFO:0000051 some %`` only when the properties
+# are declared in the template (issues #201, #60).
+EXTERNAL_PROPERTY_IDS = {"BFO:0000050", "BFO:0000051"}
 
 # Numeric IDs are allocated in blocks by term kind. See AGENTS.md and
 # src/ontology/bervo-idranges.owl (which the validator reads when present,
@@ -324,14 +325,16 @@ LABEL_OR_CURIE_COLUMNS = ("Category", "Parents")
 # Declared ``C <property> some %``: the value is the filler of an OWL restriction,
 # so it must name a class. Checked for resolution like a term reference, but it is
 # not a parent -- a term with only this filled in is still an orphan.
-CLASS_EXPRESSION_COLUMNS = ("involves_chemicals", "part_ofs")
+CLASS_EXPRESSION_COLUMNS = ("involves_chemicals", "part_ofs", "has_parts")
 
 # Of those, the columns that generalise over the filler's subclasses. ``part_ofs``
-# is not one: its filler is a specific whole, which needs no subclasses.
+# and ``has_parts`` are not: their fillers are specific wholes or parts, which need
+# no subclasses.
 GENERALISING_RESTRICTION_COLUMNS = ("involves_chemicals",)
 
-# ``part of`` is transitive, so a loop of these says each term is part of itself.
-PART_OF_COLUMN = "part_ofs"
+# ``part of`` and ``has part`` are transitive, so a loop in either says each term is
+# a part of itself.
+MEREOLOGY_COLUMNS = ("part_ofs", "has_parts")
 
 # Terms legitimately without a parent: the two roots and the properties. Variable
 # heads the 0xxxxxx block and Concept heads the 8xxxxxx block (issue #64).
@@ -596,8 +599,12 @@ def validate(
     fillers: dict[tuple[str, str], list[int]] = defaultdict(list)
     # column -> [(line, term_id), ...] for self-referential relationship cells.
     self_refs: dict[str, list[tuple[int, str]]] = defaultdict(list)
-    part_edges: dict[str, list[str]] = defaultdict(list)
-    part_lines: dict[str, int] = {}
+    mereology_edges: dict[str, dict[str, list[str]]] = {
+        col: defaultdict(list) for col in MEREOLOGY_COLUMNS
+    }
+    mereology_lines: dict[str, dict[str, int]] = {
+        col: {} for col in MEREOLOGY_COLUMNS
+    }
     parent_edges: dict[str, list[str]] = defaultdict(list)
 
     for offset, row in enumerate(data):
@@ -702,9 +709,9 @@ def validate(
                         f"{suggestion}",
                     )
                 else:
-                    if column == PART_OF_COLUMN:
-                        part_edges[term_id].append(label_ids.get(token, token))
-                        part_lines[term_id] = line
+                    if column in MEREOLOGY_COLUMNS:
+                        mereology_edges[column][term_id].append(label_ids.get(token, token))
+                        mereology_lines[column][term_id] = line
                     if not obsolete and column in GENERALISING_RESTRICTION_COLUMNS:
                         fillers[(column, token)].append(line)
 
@@ -759,28 +766,31 @@ def validate(
         if not parented and not obsolete and term_id not in ROOTLESS_IDS:
             report.warn(line, f"{term_id} has no Category and no Parents; it will be an orphan class")
 
-    for cycle in _cycles(part_edges):
-        report.error(
-            part_lines[cycle[0]],
-            f"{PART_OF_COLUMN} forms a cycle: {' -> '.join([*cycle, cycle[0]])}",
-        )
-
-    # A term is usually a kind of a thing or a part of it, not both. Only a warning:
-    # hierarchy repairs (issues #215, #237) can pass through this state.
-    for term_id, wholes in sorted(part_edges.items()):
-        ancestors = _ancestors(parent_edges, term_id)
-        for whole in wholes:
-            if whole in ancestors:
-                relation = "an ancestor"
-            elif term_id in _ancestors(parent_edges, whole):
-                relation = "a descendant"
-            else:
-                continue
-            report.warn(
-                part_lines[term_id],
-                f"{term_id}.{PART_OF_COLUMN} names {whole}, which is also {relation} of the "
-                f"term in Category/Parents; a term is usually a kind or a part, not both",
+    for column in MEREOLOGY_COLUMNS:
+        edges = mereology_edges[column]
+        lines_by_term = mereology_lines[column]
+        for cycle in _cycles(edges):
+            report.error(
+                lines_by_term[cycle[0]],
+                f"{column} forms a cycle: {' -> '.join([*cycle, cycle[0]])}",
             )
+
+        # A term is usually a kind of a thing or a part of it, not both. Only a warning:
+        # hierarchy repairs (issues #215, #237) can pass through this state.
+        for term_id, targets in sorted(edges.items()):
+            ancestors = _ancestors(parent_edges, term_id)
+            for target in targets:
+                if target in ancestors:
+                    relation = "an ancestor"
+                elif term_id in _ancestors(parent_edges, target):
+                    relation = "a descendant"
+                else:
+                    continue
+                report.warn(
+                    lines_by_term[term_id],
+                    f"{term_id}.{column} names {target}, which is also {relation} of the "
+                    f"term in Category/Parents; a term is usually a kind or a part, not both",
+                )
 
     # A `some X` restriction only says something when X has subclasses; with
     # none, a reasoner learns nothing from it (issue #56). One warning per

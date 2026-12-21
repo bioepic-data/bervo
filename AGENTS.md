@@ -116,6 +116,7 @@ Columns that carry ontology semantics:
 | `has_units`, `qualifiers`, `attributes`, `measured_ins`, `measurement_ofs`, `contexts`, `value_types` | `A`/`AI BERVO:…` | References to other BERVO terms, `SPLIT=\|` |
 | `involves_chemicals` | `C BERVO:involves_chemicals some % SPLIT=\|` | An OWL **existential restriction**, not an annotation. Each filler must name a class; `NA` is an error, so leave it empty when it does not apply. See "Variables that involve a set of chemicals" in the `bervo-terms` skill. |
 | `part_ofs` | `C BFO:0000050 some % SPLIT=\|` | Also an **existential restriction**: the term is part of some instance of each filler, which names the whole. Filled on the part's row, so a part may be absent from a given whole. See "Parts and wholes" in the `bervo-terms` skill. |
+| `has_parts` | `C BFO:0000051 some % SPLIT=\|` | The inverse **existential restriction** (`has part`): every instance of the term has some instance of each filler as a part. Filled on the whole's row — used for chemical composition of compounds, ions, minerals, and chemical pools (issue #60). See "Parts and wholes" in the `bervo-terms` skill. |
 | `obsolete` | `AT owl:deprecated^^xsd:boolean` | `true` on an obsoleted term, empty otherwise. Must agree with the `obsolete ` label prefix; the validator errors when they disagree. |
 | `replaced_by` | `AI IAO:0100001` | The ID of the term that supersedes an obsoleted one. Must name an existing term. |
 
@@ -182,7 +183,7 @@ Conventions:
 - Multi-valued cells are separated by `|` with no surrounding spaces.
 - In the term-reference columns (`qualifiers`, `attributes`, `measured_ins`,
   `measurement_ofs`, `contexts`, `value_types`, `replaced_by`) and in
-  `involves_chemicals` and `part_ofs`, leave a cell **empty** when no value applies. `NA` there is an
+  `involves_chemicals`, `part_ofs`, and `has_parts`, leave a cell **empty** when no value applies. `NA` there is an
   error: ROBOT turns each value into an IRI, so `NA` became a broken relative IRI, and
   most of the old `NA`s were a bulk default rather than a curator's decision (issue
   #127). An empty cell does not record whether anyone has reviewed the row.
@@ -268,7 +269,8 @@ Nine properties predate this scheme and keep mnemonic local names: `BERVO:has_un
 Do not invent new mnemonic IDs; if a new property is genuinely needed, raise it in an issue
 first, then add it to `MNEMONIC_IDS` in `src/scripts/validate_bervo_src.py`. A published
 relation reused under its own ID goes in `EXTERNAL_PROPERTY_IDS` instead; `part of`
-(`BFO:0000050`, from RO) is the only one, and BERVO imports neither RO nor BFO.
+(`BFO:0000050`, from RO) and its inverse `has part` (`BFO:0000051`, from RO) are the two
+reused properties, and BERVO imports neither RO nor BFO.
 
 **To allocate a new ID**, take the next unused, non-retired number in the appropriate block:
 
@@ -320,9 +322,9 @@ subtly broken ontology from a broken template, so run the validator first.
 and normalised for whitespace, punctuation, and diacritics), malformed IDs, missing labels, unrecognised `Type`, references to terms that do not exist,
 `Category`/`Parents` values that resolve to neither an ID nor a label, `DbXrefs` values
 that are not CURIE-shaped, `NA` (or `N/A`, `none`, in any capitalisation) in a term-reference column,
-`involves_chemicals`, `part_ofs`, `Category`, `Parents` or `DbXrefs`, an `obsolete ` label prefix that disagrees with the `obsolete`
-flag, a live term whose `Category`, `Parents`, `involves_chemicals` or `part_ofs` names an
-obsolete term, a restriction filler that names its own term, and a cycle in `part_ofs`.
+`involves_chemicals`, `part_ofs`, `has_parts`, `Category`, `Parents` or `DbXrefs`, an `obsolete ` label prefix that disagrees with the `obsolete`
+flag, a live term whose `Category`, `Parents`, `involves_chemicals`, `part_ofs` or `has_parts` names an
+obsolete term, a restriction filler that names its own term, and a cycle in `part_ofs` or `has_parts`.
 
 **Warnings** (do not fail CI): missing `Type`, IDs outside the allocated blocks, orphan
 classes with no parent, mixed `Class`/`owl:Class` spelling, near-duplicate live labels
@@ -332,8 +334,8 @@ labels, annotation cells that reference an obsolete term, relationship cells tha
 the term's own ID or label (summarised once per column when multiple rows match; run
 `python3 src/scripts/validate_bervo_src.py --verbose` for per-row detail), a `replaced_by` that points at
 another obsolete term, obsolete rows that still carry a parent, relationships or an
-`involves_chemicals` or `part_ofs` filler, an `involves_chemicals` filler with no subclasses (the
-restriction then generalises nothing; reported once per filler), a `part_ofs` filler that
+`involves_chemicals`, `part_ofs` or `has_parts` filler, an `involves_chemicals` filler with no subclasses (the
+restriction then generalises nothing; reported once per filler), a `part_ofs` or `has_parts` filler that
 is also the term's ancestor or descendant in `Category`/`Parents`, and `DbXrefs` prefixes
 ROBOT cannot expand (reported once per prefix, not per row).
 

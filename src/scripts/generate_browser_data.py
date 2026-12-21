@@ -45,6 +45,7 @@ FIELD_MAP = {
     "obsolete": "obsolete",
     "replaced_by": "replaced_by",
     "part_ofs": "part_ofs",
+    "has_parts": "has_parts",
 }
 
 BOOL_FIELDS = {"obsolete"}
@@ -60,6 +61,7 @@ LIST_FIELDS = {
     "contexts",
     "value_types",
     "part_ofs",
+    "has_parts",
     "parents",
 }
 

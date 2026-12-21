@@ -324,6 +324,10 @@ class MakefileIntegrationTest(unittest.TestCase):
             "id: BFO:0000050",
             "is_transitive: true",
             "relationship: BFO:0000050 BERVO:0001117 ! part of Root total water potential",
+            # Issue #60: has_parts restriction, transitivity, and inverse_of.
+            "id: BFO:0000051",
+            "inverse_of: BFO:0000051 ! has part",
+            "relationship: BFO:0000051 BERVO:8000167 ! has part Nitrogen",
         ):
             self.assertTrue(expected in line_set, f"bervo.obo has no line {expected!r}")
         self.assertTrue(
