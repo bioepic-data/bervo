@@ -74,7 +74,7 @@ Across the 47 variable-supplying datasets, the vast majority of scientific obser
 
 ## New supporting concepts added
 
-Five supporting concepts (`BERVO:8001563`–`BERVO:8001567`) were added covering ATP biomass biomarkers, soil hydrolysable lipids, fatty acids, dicarboxylic acids, and permafrost zero-curtain periods:
+Eight supporting concepts (`BERVO:8001563`–`BERVO:8001570`) were added covering ATP biomass biomarkers, soil hydrolysable lipids and their constituent compound classes, fatty acids, dicarboxylic acids, and permafrost zero-curtain periods:
 
 | BERVO term | ID | Parent | Cross-reference |
 | --- | --- | --- | --- |
@@ -83,6 +83,9 @@ Five supporting concepts (`BERVO:8001563`–`BERVO:8001567`) were added covering
 | Fatty acid | `BERVO:8001565` | Lipid | `CHEBI:35366` |
 | Dicarboxylic acid | `BERVO:8001566` | Organic compound | `CHEBI:35692` |
 | Zero-curtain period | `BERVO:8001567` | Time |  |
+| Aliphatic alcohol | `BERVO:8001568` | Hydrolysable lipid |  |
+| Omega-hydroxy fatty acid | `BERVO:8001569` | Hydrolysable lipid |  |
+| Mid-chain hydroxy fatty acid | `BERVO:8001570` | Hydrolysable lipid |  |
 
 ## New variables added
 
@@ -156,4 +159,5 @@ Thirty-eight variable terms (`BERVO:0004795`–`BERVO:0004832`) were added acros
 - **Cumulative ESS-DIVE tracking (`src/scripts/essdive/surveyed_datasets.tsv`).** All six surveys (195 sampled datasets + 16 skipped candidates = 211 unique DOIs) are now logged in `src/scripts/essdive/surveyed_datasets.tsv` so future surveys can draw cleanly from the remaining eligible pool without regex-scraping Markdown docs or re-probing un-extractable packages.
 - **Completing East River ICP-MS dissolved trace metals (`#23`, `BERVO:0004795`–`0004805`).** All 11 remaining dissolved trace elements reported in the East River cation suite (`Sb`, `Be`, `Eu`, `Ge`, `Rb`, `Se`, `Ag`, `Th`, `Sn`, `U`, `V`) now have `Water quality variable` terms (`ug.L-1`) matching `BERVO:0003376`–`0003389` and `BERVO:0004402`.
 - **Hydrolysable lipid parts vs. totals (`#32`, `BERVO:0004814`–`0004819`) and PLFA re-parenting.** Following the PLFA pattern from PR #354, the five hydrolysable lipid compound-class concentrations (`TotalFA`, `TotalOH`, `TotalwOHacid`, `Totaldiacid`, `TotalMidchainacid`) link to `Soil hydrolysable lipid concentration` via `part_ofs` rather than `Category`, because each class is a constituent fraction of the total hydrolysable lipid pool. With `Fatty acid` (`BERVO:8001565`, `CHEBI:35366`) added here, pre-existing `Phospholipid fatty acid` (`BERVO:8001553`) was also re-parented from `Lipid` to `Fatty acid`.
+- **Pre-existing terms updated (`BERVO:8001553`, `BERVO:0002384`).** With `Fatty acid` (`BERVO:8001565`, `CHEBI:35366`) added here, `Phospholipid fatty acid` (`BERVO:8001553`) was re-parented from `Lipid` to `Fatty acid`. On `Leaf net photosynthetic rate per unit area` (`BERVO:0002384`), the `Comment` was updated to cross-reference `BERVO:0004826` (`Asat`) and disambiguate the TRY/Wright et al. `Amax` convention from light- and CO₂-saturated `Amax` (`BERVO:0004827`).
 - **Unmapped survey columns:** Individual hydrolysable lipid monomer peak columns (`#32`), relative metabolomics peak intensities (`#18`), SHAP/bootstrap ML diagnostics (`#14`), urban building-energy simulation parameters (`#2`, `#44`, `#48` — outside core ecological/biogeochemical scope), CoreMS calibration scores (`#5`), PhenoCam image-count/CI logs (`#19`, `#25`), SESAR/IGSN and JGI/GOLD accession metadata (`#8`, `#31`, `#37`–`#39`), and QA/QC flags (`#7`, `#27`) were left unmapped.
