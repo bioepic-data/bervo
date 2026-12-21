@@ -49,6 +49,7 @@ Files that **are** hand-edited:
   `docs/try-alignment.md`. The AmeriFlux page's prose lives in
   `src/scripts/ameriflux/page_template.md`, and its tables come from the AmeriFlux notes in
   the `Comment` column; `tests/test_ameriflux_doc.py` fails if it is stale.
+- `src/scripts/essdive/surveyed_datasets.tsv` — cumulative registry of ESS-DIVE DOIs already sampled or skipped in TROWEL alignment surveys; exclude listed DOIs when drawing new ESS-DIVE samples and append newly processed/skipped DOIs here.
 - `src/scripts/build_try_alignment.py` — the TRY trait map's rules and hand-curated rows
   (issue #27); it writes `src/scripts/try/try_alignment.tsv`. The TRY page is built from
   that and from its prose in `src/scripts/try/page_template.md`;
