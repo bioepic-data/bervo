@@ -77,17 +77,17 @@ duplicate and near-duplicate terms are the hardest problem to unwind later.
 - To obsolete: prefix the label with `obsolete `, set `obsolete` to `true`, clear
   `Category` and `Parents` so the term leaves the hierarchy, empty the row's own
   relationship cells (`qualifiers`, `attributes`, `measured_ins`, `measurement_ofs`,
-  `contexts`, `value_types`, `involves_chemicals`, `part_ofs`), and put the successor's ID in
+  `contexts`, `value_types`, `involves_chemicals`, `part_ofs`, `has_parts`), and put the successor's ID in
   `replaced_by` where one exists. Move any `DbXrefs` and useful synonyms to the successor, and re-point every
   relationship cell on other rows that named the old label. Keep the row and its
   definition; never delete it and never reuse the ID.
 - The validator enforces this: the label prefix and the `obsolete` flag must agree
-  (error); a live term whose `Category`, `Parents`, `involves_chemicals` or `part_ofs` names an
-  obsolete term is an error, because those four columns emit logical axioms; a reference
+  (error); a live term whose `Category`, `Parents`, `involves_chemicals`, `part_ofs` or `has_parts` names an
+  obsolete term is an error, because those five columns emit logical axioms; a reference
   to an obsolete term from any annotation column (`qualifiers`, `attributes`,
   `measured_ins`, `measurement_ofs`, `contexts`, `value_types`), a `replaced_by` that
   points at another obsolete term, or an obsolete row that still carries relationships or
-  an `involves_chemicals` or `part_ofs` filler, is a warning.
+  an `involves_chemicals`, `part_ofs` or `has_parts` filler, is a warning.
 
 ## Interpreting validator output
 
@@ -284,7 +284,7 @@ a substance:
 | `Gaseous argon diffusivity` | `Argon` | *(blank)* |
 | `Gaseous diffusivity` | `Gas` | `Chemical` |
 
-`involves_chemicals` is a **`C … some % SPLIT=|`** column, as `part_ofs` is: it emits an OWL
+`involves_chemicals` is a **`C … some % SPLIT=|`** column, as `part_ofs` and `has_parts` are: it emits an OWL
 existential restriction rather than an annotation, so its value must name a class. `Chemical`
 (`BERVO:8000586`) is the general filler. Do not put a literal or a bare adjective there —
 `just validate` reports an unresolvable filler as a hard error.
@@ -359,18 +359,23 @@ or development, otherwise `Biological process`, and a collection of parts, such 
 | `Root turgor water potential` | `Root total water potential` |
 
 `part of` and `has part` are transitive inverses (declared in `bervo-edit.owl`), so name the
-nearest whole in `part_ofs` and the nearest chemical constituents (ions/groups where BERVO
-has them, elements otherwise) in `has_parts`: e.g. `Iron phosphate` has `Iron|Phosphate` and
-`Phosphate` has `Phosphorus|Oxygen`, entailing `Iron phosphate has part some Phosphorus`.
-Class inheritance applies too (`Organic compound` has `Carbon`, inherited by all organic
-subclasses). BERVO imports neither RO nor BFO: each property has its own row in the template
-because ROBOT cannot parse the column without one, and RO's continuant and occurrent axioms
-do not apply. A term is usually a kind of a thing or a part of it, not both, so the validator
-warns when a `part_ofs` or `has_parts` filler is also the term's ancestor or descendant in
-`Category` or `Parents`. `NA` is an error here, a filler must not be obsolete, a term cannot
-be part of itself, and neither `part_ofs` nor `has_parts` can form a cycle.
-`src/sparql/part-of-pairs.sparql` and `src/sparql/has-part-pairs.sparql` list the asserted
-pairs.
+nearest whole in `part_ofs` and the nearest chemical constituents in `has_parts` (sorted
+alphabetically): ionic compounds and salts take the ion where BERVO has it (e.g. `Iron
+phosphate` has `Iron|Phosphate`, and `Phosphate` has `Oxygen|Phosphorus`, entailing `Iron
+phosphate has part some Phosphorus`), while molecular compounds such as oxyacids take elements
+(e.g. `Phosphoric acid` has `Hydrogen|Oxygen|Phosphorus`). Class inheritance applies too
+(`Organic compound` has `Carbon`, inherited by all organic subclasses). Note that ELK (OWL 2
+EL, the release reasoner) reasons over transitivity and class inheritance cleanly but ignores
+`InverseObjectProperties`, so queries traversing a `has_parts` assertion in the `part of`
+direction are not entailed in the reasoned release. BERVO imports neither RO nor BFO: each
+property has its own row in the template because ROBOT cannot parse the column without one,
+and RO's continuant and occurrent axioms do not apply. A term is usually a kind of a thing or
+a part of it, not both, so the validator warns when a `part_ofs` or `has_parts` filler is also
+the term's ancestor or descendant in `Category` or `Parents`. `NA` is an error here, a filler
+must not be obsolete, a term cannot be part of itself, a row cannot name the same filler in
+both `part_ofs` and `has_parts`, and neither column nor their combined mereological graph can
+form a cycle. `src/sparql/part-of-pairs.sparql` and `src/sparql/has-part-pairs.sparql` list
+the asserted pairs.
 
 ## Cross-references to other ontologies
 
