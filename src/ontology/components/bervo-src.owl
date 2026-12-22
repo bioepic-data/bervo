@@ -23729,6 +23729,7 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001370">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000021"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>The temperature of the ambient air at a specified height above ground level. This fundamental meteorological parameter controls rates of biological processes, evapotranspiration, soil respiration, and chemical reactions in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023"/>
         <oboInOwl:hasRelatedSynonym>TA</oboInOwl:hasRelatedSynonym>
@@ -24120,7 +24121,7 @@
         <obo:IAO_0000115>Atmospheric N2O concentration refers to the quantity of nitrous oxide (N2O) present in each unit volume of air in the atmosphere. Also known as laughing gas, N2O is a powerful greenhouse gas that is released into the atmosphere through soil cultivation practices, especially the use of commercial and organic fertilizers, fossil fuel combustion, nitric acid production, and biomass burning. Monitoring the atmospheric N2O concentration is important for climate modeling and understanding global warming potential.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Z2OE_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>atm_n2o</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: atm_n2o, a scalar property passed to EcoSIM by the EcoSIM PK.</rdfs:comment>
+        <rdfs:comment>ATS: atm_n2o, a scalar property passed to EcoSIM by the EcoSIM PK. EcoSIM atmospheric boundary-condition mole fraction (umol.mol-1) without wet-air vs. dry-air basis specified; see Nitrous oxide mole fraction in wet air (BERVO:0002230) and Nitrous oxide mole fraction in dry air (BERVO:0002231) for basis-specific CF terms.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Atmospheric nitrous oxide concentration</rdfs:label>
@@ -24160,7 +24161,7 @@
         <obo:IAO_0000115>The molar concentration of ammonia gas in the atmosphere, representing a key reactive nitrogen species. This parameter is essential for modeling atmospheric nitrogen deposition, soil acidification processes, and ecosystem nitrogen inputs that affect plant nutrition and soil chemistry.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>ZNH3E_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>atm_nh3</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: atm_nh3, a scalar property passed to EcoSIM by the EcoSIM PK.</rdfs:comment>
+        <rdfs:comment>ATS: atm_nh3, a scalar property passed to EcoSIM by the EcoSIM PK. EcoSIM atmospheric boundary-condition mole fraction (umol.mol-1) without wet-air vs. dry-air basis specified; see Ammonia mole fraction in wet air (BERVO:0003205) for the wet-air CF term.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Atmospheric ammonia concentration</rdfs:label>
@@ -24180,7 +24181,7 @@
         <obo:IAO_0000115>The abundance of methane (CH4) gas in the Earth&apos;s atmosphere. It is expressed as the volume of CH4 per unit volume of air (parts per million, ppm) or as a mixing ratio. Methane is an important greenhouse gas and contributes to climate change. Monitoring and understanding changes in atmospheric CH4 concentration is crucial for climate models and Earth system simulations.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CH4E_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>atm_ch4</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: atm_ch4, a scalar property passed to EcoSIM by the EcoSIM PK.</rdfs:comment>
+        <rdfs:comment>ATS: atm_ch4, a scalar property passed to EcoSIM by the EcoSIM PK. EcoSIM atmospheric boundary-condition mole fraction (umol.mol-1) without wet-air vs. dry-air basis specified; see Methane mole fraction in wet air (BERVO:0002228) and Methane mole fraction in dry air (BERVO:0002229) for basis-specific CF terms.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Atmospheric methane concentration</rdfs:label>
@@ -24220,7 +24221,7 @@
         <obo:IAO_0000115>The amount of carbon dioxide present in the atmosphere. It is an important parameter in earth science and biochemistry. The concentration of CO2 in the atmosphere can affect global warming and climate change, as CO2 is a greenhouse gas that traps heat in the earth&apos;s atmosphere.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>CO2E_col</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>atm_co2</oboInOwl:hasRelatedSynonym>
-        <rdfs:comment>ATS: atm_co2, a scalar property passed to EcoSIM by the EcoSIM PK.</rdfs:comment>
+        <rdfs:comment>ATS: atm_co2, a scalar property passed to EcoSIM by the EcoSIM PK. EcoSIM atmospheric boundary-condition mole fraction (umol.mol-1) without wet-air vs. dry-air basis specified; see Carbon dioxide mole fraction in wet air (BERVO:0002226) and Carbon dioxide mole fraction in dry air (BERVO:0002227) for basis-specific CF terms.</rdfs:comment>
         <rdfs:comment>ClimForcDataType.txt</rdfs:comment>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
         <rdfs:label>Atmospheric carbon dioxide concentration</rdfs:label>
@@ -56382,6 +56383,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003186 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003186">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001370"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Ambient atmospheric air temperature at the upper boundary (top) of a cloud layer.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0025"/>
@@ -56534,7 +56536,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -56554,7 +56556,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -56616,7 +56618,7 @@
         <bervo:BERVO_has_unit>ug.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -56675,7 +56677,7 @@
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -56713,7 +56715,7 @@
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -57614,6 +57616,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003249 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003249">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0001370"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Ambient atmospheric air temperature at the tropopause.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0100"/>
@@ -77074,7 +77077,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -77214,7 +77217,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -77234,7 +77237,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -77292,7 +77295,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -77877,7 +77880,7 @@
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -77896,7 +77899,7 @@
         <bervo:BERVO_has_unit>kg.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -77916,7 +77919,7 @@
         <bervo:BERVO_has_unit>kg{S}.m-2</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -78098,7 +78101,7 @@
         <bervo:BERVO_has_unit>m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -78402,7 +78405,7 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -78422,7 +78425,7 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -78482,7 +78485,7 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -80167,7 +80170,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80186,7 +80189,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80205,7 +80208,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80224,7 +80227,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80243,7 +80246,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80262,7 +80265,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80281,7 +80284,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80300,7 +80303,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80775,7 +80778,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80794,7 +80797,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80813,7 +80816,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80832,7 +80835,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80851,7 +80854,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80870,7 +80873,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80889,7 +80892,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -80908,7 +80911,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81383,7 +81386,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81402,7 +81405,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81421,7 +81424,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81440,7 +81443,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81459,7 +81462,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81478,7 +81481,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81497,7 +81500,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -81516,7 +81519,7 @@
         <bervo:BERVO_has_unit>m-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -82219,7 +82222,7 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82239,7 +82242,8 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82259,7 +82263,8 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82279,7 +82284,8 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82299,7 +82305,8 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82339,7 +82346,8 @@
         <bervo:BERVO_has_unit>kg.m-3</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -82359,7 +82367,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -82419,7 +82427,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
     </Class>
     
 
@@ -82779,7 +82787,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -82799,7 +82807,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -82819,7 +82828,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001573"/>
     </Class>
     
 
@@ -82839,7 +82849,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82859,7 +82869,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82879,7 +82890,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82899,7 +82911,7 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82919,7 +82931,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001571"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -82939,7 +82952,8 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000050"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000199"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000943"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001572"/>
     </Class>
     
 
@@ -102767,6 +102781,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000942">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Fine, carbon-rich particles formed by the incomplete combustion of organic material.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_03000021"/>
         <rdfs:comment>Definition source - Claude Opus 5.5 through Claude Code (Oct 6 2026), fire terms for issue #134</rdfs:comment>
@@ -110620,11 +110640,16 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8001457">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000075"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Light-absorbing carbonaceous particulate matter composed predominantly of graphitic elemental carbon produced by incomplete combustion.</obo:IAO_0000115>
-        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/CHEBI_33415"/>
         <oboInOwl:hasRelatedSynonym>Black carbon</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 04 2026), NVS P07 (CF Standard Names) alignment for issue #304, slice 7</rdfs:comment>
-        <rdfs:comment>Distinct from Soot (BERVO:8000942, ENVO:03000021), which denotes the bulk combustion-derived particulate environmental material; elemental carbon denotes the refractory graphitic carbon fraction quantified operationally (e.g. by thermal-optical analysis) and named in CF aerosol standard names.</rdfs:comment>
+        <rdfs:comment>Distinct from Soot (BERVO:8000942, ENVO:03000021), which denotes the bulk combustion-derived particulate environmental material; elemental carbon denotes the refractory graphitic carbon fraction quantified operationally (e.g. by thermal-optical analysis) and named in CF aerosol standard names. Black carbon is retained only as a related synonym because optical-absorption black carbon and thermal-optical elemental carbon are distinct operational quantities. CHEBI:33415 is not asserted as an exact xref because it denotes chemical elemental carbon broadly rather than combustion-derived particulate matter.</rdfs:comment>
         <rdfs:label>Elemental carbon</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -112367,6 +112392,69 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 21 2026), ESS-DIVE 50-dataset TROWEL survey</rdfs:comment>
         <rdfs:comment>Released by hydrolysis of soil organic matter lipids in ESS-DIVE Dec 21 2026 50-dataset survey (dataset #32).</rdfs:comment>
         <rdfs:label>Mid-chain hydroxy fatty acid</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001571 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001571">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8000722"/>
+        <obo:IAO_0000115>Particulate matter made up of particles 10 micrometres or less in aerodynamic diameter.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref rdf:resource="http://purl.obolibrary.org/obo/ENVO_01000405"/>
+        <oboInOwl:hasExactSynonym>PM10</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>Respirable suspended particulate matter</oboInOwl:hasExactSynonym>
+        <rdfs:comment>Added in issue #317 to replace broad Particulate matter fallbacks on PM10 aerosol variables.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 22 2026), issue #317</rdfs:comment>
+        <rdfs:label>PM10 particulate matter</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001572 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001572">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000036"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000143"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Atmospheric aerosol composed of salt particles generated by wind-driven sea spray and bubble bursting at the ocean surface.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Sea salt</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>Sea salt particulate matter</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Added in issue #317 to replace generic Salt fallbacks on sea salt aerosol variables.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 22 2026), issue #317</rdfs:comment>
+        <rdfs:label>Sea salt aerosol</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_8001573 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_8001573">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001455"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000051"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000228"/>
+            </Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Atmospheric aerosol composed of suspended particulate sulfate compounds, such as ammonium sulfate and sulfuric acid droplets, formed primarily by atmospheric oxidation of sulfur-containing gases.</obo:IAO_0000115>
+        <oboInOwl:hasRelatedSynonym>Sulfate particulate matter</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Added in issue #317 to replace free Sulfate ion fallbacks on sulfate aerosol variables.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 22 2026), issue #317</rdfs:comment>
+        <rdfs:label>Sulfate aerosol</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
