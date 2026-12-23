@@ -9582,7 +9582,7 @@
         <bervo:BERVO_has_unit>g{C}/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000002"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000033"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000156"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000169"/>
     </Class>
     
 
@@ -90792,10 +90792,12 @@
     <!-- https://w3id.org/bervo/BERVO_8000156 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000156">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
         <obo:IAO_0000115>A type of photosynthetic pathway that concentrates carbon dioxide around the enzyme Rubisco to improve photosynthetic efficiency under hot and dry conditions. This metabolic adaptation reduces photorespiration, enhances water use efficiency, and represents an important evolutionary strategy for plants in arid and semi-arid environments.</obo:IAO_0000115>
+        <obo:IAO_0100001 rdf:resource="https://w3id.org/bervo/BERVO_8000169"/>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
-        <rdfs:label>C4</rdfs:label>
+        <rdfs:comment>Obsoleted in PR #360 as duplicate of C4 photosynthesis (BERVO:8000169).</rdfs:comment>
+        <rdfs:label>obsolete C4</rdfs:label>
+        <deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</deprecated>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
     
@@ -91029,6 +91031,7 @@
     <Class rdf:about="https://w3id.org/bervo/BERVO_8000169">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_8001484"/>
         <obo:IAO_0000115>A specialized form of photosynthesis that concentrates carbon dioxide around the enzyme Rubisco to minimize photorespiration and enhance carbon assimilation efficiency. This metabolic pathway is particularly advantageous in hot, dry conditions and represents an important adaptation that affects ecosystem productivity and species distributions.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>C4</oboInOwl:hasExactSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 26 2025)</rdfs:comment>
         <rdfs:label>C4 photosynthesis</rdfs:label>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000564"/>
