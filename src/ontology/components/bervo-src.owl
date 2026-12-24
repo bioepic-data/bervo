@@ -58106,7 +58106,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003274 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003274">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004836"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004833"/>
         <obo:IAO_0000115>Rate at which biomass is consumed by fire, expressed as the mass of carbon the biomass contains, per unit horizontal area and time.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0735"/>
         <oboInOwl:hasRelatedSynonym>biomass_burning_carbon_flux</oboInOwl:hasRelatedSynonym>
@@ -88259,8 +88259,9 @@
                 <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
             </Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>Mass or molar rate of exchange of a chemical species or aerosol between the land surface, vegetation, or combustion zone and the atmosphere due to fire.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mass rate or cumulative mass transfer of a chemical species or aerosol consumed from fuel pools or exchanged between the land surface, vegetation, and atmosphere due to fire.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 23 2026), Fire variable hierarchy Slice 3</rdfs:comment>
+        <rdfs:comment>Groups both cumulative grid-cell fire transfers (g/{grid}, e.g. EcoSIM branches) and instantaneous areal fire mass fluxes (kg.m-2.s-1, e.g. CF branches).</rdfs:comment>
         <rdfs:label>Fire chemical flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
