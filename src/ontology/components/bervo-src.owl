@@ -88262,7 +88262,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Mass rate or cumulative mass transfer of a chemical species or aerosol consumed from fuel pools or exchanged between the land surface, vegetation, and atmosphere due to fire.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 23 2026), Fire variable hierarchy Slice 3</rdfs:comment>
-        <rdfs:comment>Groups both cumulative grid-cell fire transfers (g/{grid}, e.g. EcoSIM branches) and instantaneous areal fire mass fluxes (kg.m-2.s-1, e.g. CF branches).</rdfs:comment>
+        <rdfs:comment>Groups both cumulative grid-cell fire transfers (g/{grid}, e.g. EcoSIM branches) and instantaneous areal fire mass fluxes (kg.m-2.s-1, e.g. CF branches); BERVO:0003274 expresses fuel-pool carbon consumption rather than atmospheric emission.</rdfs:comment>
         <rdfs:label>Fire chemical flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
@@ -88350,8 +88350,9 @@
                 <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
             </Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>Mass emission rate per unit horizontal area of a trace gas or aerosol species into the atmosphere from biomass burning and wildfire.</obo:IAO_0000115>
+        <obo:IAO_0000115>Atmospheric column mass content tendency per unit horizontal area due to emission of a trace gas or aerosol species from biomass burning and wildfire.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 23 2026), Fire variable hierarchy Slice 3</rdfs:comment>
+        <rdfs:comment>Groups CF tendency_of_atmosphere_mass_content_of_*_due_to_emission_from_fires terms, distinct from surface-boundary upward fluxes under BERVO:0004836.</rdfs:comment>
         <rdfs:label>Atmosphere emission mass flux from fires</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000040"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000172"/>
