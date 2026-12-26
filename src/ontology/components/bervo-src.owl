@@ -113700,6 +113700,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Cryosphere variable describing the physical, thermodynamic, mechanical, or biogeochemical state, motion, or flux of sea ice.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Cryosphere variable hierarchy Slice 5</rdfs:comment>
+        <rdfs:comment>Excludes the generic floating-ice family (BERVO:0003306, 0003878, 0003879, 0003883 and children 0003880-0003882) and iceberg variables (0003885, 0003886), which remain directly under Cryosphere variable because they span lake ice, ice shelves, and icebergs as well as sea ice. Includes Sea ice and surface snow mass content (BERVO:0003796) as a sea-ice-centric variable.</rdfs:comment>
         <rdfs:label>Sea ice variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -113712,6 +113713,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000050"/>
         <obo:IAO_0000115>Cryosphere variable describing the physical, thermodynamic, kinematic, or mass-balance state, motion, or flux of land ice, including glaciers, ice caps, ice sheets, and ice shelves.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Cryosphere variable hierarchy Slice 5</rdfs:comment>
+        <rdfs:comment>Includes Floating ice shelf area fraction (BERVO:0003071) under Land ice area fraction (0003062), while Floating ice shelf area (BERVO:0003882) sits under Floating ice area (0003879) directly beneath Cryosphere variable. Combined land-ice-and-snow variables (BERVO:0003696, 0003697) remain directly under Cryosphere variable because they span land ice and snowpack.</rdfs:comment>
         <rdfs:label>Land ice variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
