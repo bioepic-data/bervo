@@ -64090,7 +64090,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003595 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003595">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000061"/>
         <obo:IAO_0000115>Fraction of the transverse cross-sectional area of wood occupied by tracheids.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 10 2026), TRY alignment for issue #27, slice 27</rdfs:comment>
         <rdfs:comment>TRY traits mapped here, with what narrows each one in contexts: 3679. Organ goes in contexts.</rdfs:comment>
@@ -65141,7 +65141,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003656 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003656">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000061"/>
         <obo:IAO_0000115>Binary indicator of whether vasicentric tracheids surround xylem vessels in secondary xylem.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Wood vessels surrounded by tracheids (vasicentric tracheids)</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>Xylem vasicentric tracheid presence/absence</oboInOwl:hasRelatedSynonym>
@@ -79009,7 +79009,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004356 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004356">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000061"/>
         <obo:IAO_0000115>Thickness of a single cell wall of a xylem tracheid measured in transverse wood section, across an entire growth ring or within earlywood or latewood.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>Tracheid wall thickness</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>WT</oboInOwl:hasRelatedSynonym>
@@ -79030,7 +79030,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004357 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004357">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000061"/>
         <obo:IAO_0000115>Dimensionless mechanical reinforcement index of xylem tracheids calculated as the square of the ratio of double cell wall thickness to tracheid lumen diameter ((t/b)^2, Hacke et al., 2001), reflecting resistance to implosion under negative water potential.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>TSR</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>TSR_early</oboInOwl:hasRelatedSynonym>
@@ -79051,7 +79051,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004358 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004358">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000061"/>
         <obo:IAO_0000115>Proportion of transverse xylem cross-sectional area occupied by tracheid lumina, evaluated across a growth ring or within earlywood or latewood.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>LF</oboInOwl:hasRelatedSynonym>
         <oboInOwl:hasRelatedSynonym>LF_early</oboInOwl:hasRelatedSynonym>
@@ -114128,6 +114128,19 @@
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 8</rdfs:comment>
         <rdfs:comment>Sub-grouping of Wood trait variable grouping fibre-scoped wood anatomical traits. Joint tracheid/parenchyma/vessel-fibre traits (BERVO:0003612, 0003614, 0003676, 0003690) remain directly under Wood trait variable.</rdfs:comment>
         <rdfs:label>Wood fibre trait variable</rdfs:label>
+        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_9000061 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_9000061">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000057"/>
+        <obo:IAO_0000115>Wood trait variable describing the dimensions, wall thickness, lumen fraction, area fraction, or occurrence of xylem tracheids in wood.</obo:IAO_0000115>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 8</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Wood trait variable grouping tracheid-scoped wood anatomical traits. Joint Wood tracheid and fibre characteristics (BERVO:0003612) remains directly under Wood trait variable.</rdfs:comment>
+        <rdfs:label>Wood tracheid trait variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
 </rdf:RDF>
