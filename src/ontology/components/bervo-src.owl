@@ -88886,11 +88886,13 @@
             </Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>Inhibition constant (Ki) quantifying the inhibitor concentration or content at which a specific enzymatic, microbial, or physiological biochemical process is half-maximally inhibited.</obo:IAO_0000115>
-        <rdfs:comment>Abstract intermediate parent grouping reaction-specific inhibition constants (Ki); has_units is NA because child constants span mass concentrations (g.m-3) and elemental mass ratios (g.g-1{C}). Includes Ki for urea hydrolysis (BERVO:0000139), moved from parent Constants for specific chemical reactions.</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Constants hierarchy Slice 7</rdfs:comment>
+        <rdfs:comment>Intermediate parent grouping reaction-specific inhibition constants (Ki). Includes Ki for urea hydrolysis (BERVO:0000139), moved from parent Constants for specific chemical reactions.</rdfs:comment>
         <rdfs:label>Biochemical reaction inhibition constant</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000269"/>
-        <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{C}.m-3</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{N}.g-1{C}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_unit>g{P}.g-1{C}</bervo:BERVO_has_unit>
     </Class>
     
 
