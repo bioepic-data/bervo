@@ -69165,7 +69165,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003865 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003865">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000055"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004854"/>
         <obo:IAO_0000115>Rate of change over time of sea ice thickness caused by horizontal motion, advection, and mechanical ridging of sea ice.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFV8N120"/>
         <oboInOwl:hasRelatedSynonym>tendency_of_sea_ice_thickness_due_to_dynamics</oboInOwl:hasRelatedSynonym>
@@ -69184,7 +69184,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003866 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003866">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000055"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004854"/>
         <obo:IAO_0000115>Rate of change over time of sea ice thickness caused by thermodynamic surface and basal freezing, melting, and sublimation.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0151"/>
         <oboInOwl:hasRelatedSynonym>tendency_of_sea_ice_thickness_due_to_thermodynamics</oboInOwl:hasRelatedSynonym>
@@ -88652,6 +88652,23 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001450"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004854 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004854">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000055"/>
+        <obo:IAO_0000115>Rate of change over time of sea ice thickness.</obo:IAO_0000115>
+        <rdfs:comment>BERVO-coined intermediate parent grouping sea ice thickness tendency variables; no direct CF standard name equivalent.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Cryosphere variable hierarchy Slice 5</rdfs:comment>
+        <rdfs:label>Sea ice thickness tendency</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000095"/>
+        <bervo:BERVO_has_unit>m.s-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8001449"/>
     </Class>
     
 
