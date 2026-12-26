@@ -19117,7 +19117,7 @@
     <!-- https://w3id.org/bervo/BERVO_0001082 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0001082">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000016"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004865"/>
         <obo:IAO_0000115>Km for root NH4 uptake refers to the half-saturation constant for the uptake of ammonium (NH4) by plant roots. It is a parameter used in modeling to describe the nutrient uptake kinetics of plants. A lower Km value indicates a higher affinity of the plant for NH4, meaning that the plant can uptake NH4 efficiently even at low soil NH4 concentrations. Conversely, a higher Km value indicates a lower affinity of the plant for NH4, meaning that the plant needs higher soil NH4 concentrations to uptake NH4 efficiently. The Km for root NH4 uptake is an important factor that influences nutrient cycling, plant nutrition, and productivity.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>KmNH4Root_pft</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -88866,7 +88866,7 @@
             </Restriction>
         </rdfs:subClassOf>
         <obo:IAO_0000115>Michaelis-Menten half-saturation constant (Km) specifying the substrate concentration or content at which a specific enzymatic or microbial biochemical reaction proceeds at half its maximum rate.</obo:IAO_0000115>
-        <rdfs:comment>Abstract intermediate parent grouping reaction-specific Michaelis constants (Km); has_units is NA because child constants span molar concentrations (umol.L-1, mol.m-3), mass concentrations (g.m-3), mass ratios (g.g-1), and masses (g). Includes Km for urea hydrolysis (BERVO:0000138), moved from parent Constants for specific chemical reactions.</rdfs:comment>
+        <rdfs:comment>Abstract intermediate parent grouping reaction-specific Michaelis constants (Km); has_units is NA because child constants span molar concentrations (umol.L-1, mol.m-3), mass concentrations (g.m-3), mass ratios (g.g-1), and masses (g). Includes Km for urea hydrolysis (BERVO:0000138, moved from Constants for specific chemical reactions) and Km for root ammonium uptake (BERVO:0001082, moved from Root variable to sit alongside nitrate/phosphate uptake analogues BERVO:0001085 and 0001088).</rdfs:comment>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Constants hierarchy Slice 7</rdfs:comment>
         <rdfs:label>Biochemical reaction Michaelis constant</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000268"/>
