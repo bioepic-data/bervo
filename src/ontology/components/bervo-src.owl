@@ -88936,6 +88936,7 @@
         <bervo:BERVO_has_unit>g.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mg.g-1{dry_mass}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mg.kg-1</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
     
@@ -88957,6 +88958,7 @@
         <rdfs:label>Plant tissue organic compound content</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>mg.g-1{dry_mass}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
     
@@ -88983,6 +88985,7 @@
         <bervo:BERVO_has_unit>g{N}.g-1{K}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>g{N}.g-1{P}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>g{P}.g-1{K}</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000245"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
     
@@ -88992,6 +88995,12 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004871">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000058"/>
+        <rdfs:subClassOf>
+            <Restriction>
+                <onProperty rdf:resource="https://w3id.org/bervo/BERVO_involves_chemicals"/>
+                <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
+            </Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>Rate of respiratory carbon dioxide release by plant tissue normalized per unit dry mass, nitrogen mass, surface area, or volume.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 8</rdfs:comment>
         <rdfs:comment>Intermediate parent grouping plant tissue respiration rate traits across normalization bases (BERVO:0002519, 0002592, 0003554, 0003555).</rdfs:comment>
@@ -89003,6 +89012,7 @@
         <bervo:BERVO_has_unit>umol{CO2}.m-2.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>umol{CO2}.m-3.s-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000021"/>
     </Class>
     
 
