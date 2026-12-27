@@ -88823,7 +88823,7 @@
         </rdfs:subClassOf>
         <obo:IAO_0000115>Rate at which soil or litter microorganisms require a dissolved electron acceptor or mineral nutrient substrate (such as oxygen, ammonium, nitrate, phosphate, or nitrous oxide) to support respiration, oxidation, or growth.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Microbial variable hierarchy Slice 12</rdfs:comment>
-        <rdfs:comment>Intermediate parent grouping heterotrophic and autotrophic microbial substrate and nutrient demand rates across soil, band soil, and surface litter (BERVO:0000996, BERVO:0000999-0001004, BERVO:0001018-0001024, BERVO:0001029-0001035). Excludes realized uptake rates and immobilization-mineralization net fluxes.</rdfs:comment>
+        <rdfs:comment>Intermediate parent grouping heterotrophic and autotrophic microbial substrate and nutrient demand rates across soil, band soil, and surface litter (BERVO:0000996, BERVO:0000999-0001004, BERVO:0001018-0001024, BERVO:0001029-0001035). Excludes heterotrophic denitrification nitrogen oxide uptake rates (grouped under BERVO:0004876) and net immobilization-mineralization fluxes (grouped under BERVO:0004877).</rdfs:comment>
         <rdfs:label>Microbial substrate demand</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000770"/>
         <bervo:BERVO_has_unit>g.h-1/{grid}</bervo:BERVO_has_unit>
@@ -88845,10 +88845,10 @@
                 <someValuesFrom rdf:resource="https://w3id.org/bervo/BERVO_8000586"/>
             </Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>Rate at which soil microorganisms take up inorganic nitrogen species (such as nitrate, nitrite, or nitrous oxide) from the surrounding medium for metabolic reduction or assimilation.</obo:IAO_0000115>
+        <obo:IAO_0000115>Rate at which soil microorganisms take up inorganic nitrogen oxide electron acceptors (nitrate, nitrite, or nitrous oxide) from the surrounding medium for metabolic reduction during denitrification.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Microbial variable hierarchy Slice 12</rdfs:comment>
-        <rdfs:comment>Intermediate parent grouping microbial nitrogen oxide uptake rates in band and non-band soil (BERVO:0001005-0001009). Excludes combined plant-plus-microbial uptake variables and microbial nutrient demand.</rdfs:comment>
-        <rdfs:label>Microbial nitrogen uptake</rdfs:label>
+        <rdfs:comment>Intermediate parent grouping heterotrophic microbial nitrogen oxide (NO3-, NO2-, N2O) uptake rates in band and non-band soil, including unconstrained potential uptake rates (BERVO:0001005-0001009). Excludes combined plant-plus-microbial uptake variables and microbial substrate demand variables (grouped under BERVO:0004875).</rdfs:comment>
+        <rdfs:label>Microbial nitrogen oxide uptake</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000193"/>
         <bervo:BERVO_has_unit>g{N}.h-1/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
