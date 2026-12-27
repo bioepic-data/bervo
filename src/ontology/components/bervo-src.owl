@@ -39316,7 +39316,7 @@
     <!-- https://w3id.org/bervo/BERVO_0002266 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0002266">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000076"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000073"/>
         <obo:IAO_0000115>Height above the ground of the top of the planetary boundary layer, the lowest part of the atmosphere directly influenced by the surface through turbulent mixing.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/CFSN0004"/>
         <oboInOwl:hasRelatedSynonym>PBLH</oboInOwl:hasRelatedSynonym>
@@ -77974,7 +77974,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004317 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004317">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000076"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000073"/>
         <obo:IAO_0000115>Altitude above the geoid of the top of the atmospheric boundary layer as determined from ambient aerosol backwards scattering measured by a ranging instrument (lidar or ceilometer).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/6GN00U5J"/>
         <oboInOwl:hasExactSynonym>altitude_at_top_of_atmosphere_boundary_layer_defined_by_ambient_aerosol_particles_backwards_scattering_by_ranging_instrument</oboInOwl:hasExactSynonym>
@@ -77994,7 +77994,7 @@
     <!-- https://w3id.org/bervo/BERVO_0004318 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004318">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000076"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000073"/>
         <obo:IAO_0000115>Altitude above the geoid of the top of the atmospheric mixed layer as determined from ambient aerosol backwards scattering measured by a ranging instrument (lidar or ceilometer).</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/0FXZI8O8"/>
         <oboInOwl:hasExactSynonym>altitude_at_top_of_atmosphere_mixed_layer_defined_by_ambient_aerosol_particles_backwards_scattering_by_ranging_instrument</oboInOwl:hasExactSynonym>
@@ -114087,9 +114087,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000073">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Meteorological variable describing horizontal or vertical air velocity, wind speed, wind direction, gusts, wind tendencies, vorticity, divergence, shear, boundary-layer turbulence, surface drag, convective instability, or atmospheric kinetic and dry static energy.</obo:IAO_0000115>
+        <obo:IAO_0000115>Meteorological variable describing horizontal or vertical air velocity, wind speed, wind direction, gusts, wind tendencies, vorticity, divergence, shear, boundary-layer height or turbulence, surface drag, convective instability, or atmospheric kinetic and dry static energy.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Meteorological variable hierarchy Slice 11</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Meteorological variable covering wind vectors/speeds/directions/gusts, wind tendencies, vorticity, divergence, friction velocity, Monin-Obukhov stability, surface drag coefficients, CAPE/CIN, Brunt-Vaisala frequency, atmospheric kinetic/dry-static energy and transport, and Atmospheric boundary layer kinetic energy dissipation (BERVO:0004004). Excludes Lagrangian tendency of air pressure (0003241, under Atmospheric pressure and geopotential variable) and Flux footprint distance (0002259, remaining under Meteorological variable).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Meteorological variable covering wind vectors/speeds/directions/gusts, wind tendencies, vorticity, divergence, friction velocity, Monin-Obukhov stability, surface drag coefficients, planetary boundary-layer and mixed-layer heights (BERVO:0002266, 0004317, 0004318), CAPE/CIN, Brunt-Vaisala frequency, atmospheric kinetic/dry-static energy and transport, and Atmospheric boundary layer kinetic energy dissipation (0004004). Excludes Lagrangian tendency of air pressure (0003241, under Atmospheric pressure and geopotential variable) and Flux footprint distance (0002259, remaining under Meteorological variable).</rdfs:comment>
         <rdfs:label>Wind and atmospheric dynamics variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -114126,9 +114126,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000076">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
-        <obo:IAO_0000115>Meteorological variable describing atmospheric air pressure, pressure anomalies or tendencies, atmospheric geopotential, geopotential height or layer thickness, or planetary boundary-layer and mixed-layer heights.</obo:IAO_0000115>
+        <obo:IAO_0000115>Meteorological variable describing atmospheric air pressure, pressure anomalies or tendencies, atmospheric geopotential, or geopotential height and layer thickness.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Meteorological variable hierarchy Slice 11</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Meteorological variable covering air pressure (including Tropopause air pressure BERVO:0003248 and Air pressure at freezing level 0003730), pressure tendencies (including Lagrangian tendency of air pressure 0003241), geopotential, geopotential height/thickness, and boundary/mixed-layer height. Excludes cloud top/base air pressure and Cloud top geopotential height (under Cloud variable), Tropopause altitude (0003250, remaining under Meteorological variable), and Atmospheric boundary layer kinetic energy dissipation (0004004, under Wind and atmospheric dynamics variable).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Meteorological variable covering air pressure (including Atmospheric pressure BERVO:0001375 via Parents, and its children 0002946, 0002947, 0003248, 0003978, plus Air pressure at freezing level 0003730), pressure tendencies (including Lagrangian tendency of air pressure 0003241), geopotential, and geopotential height/thickness. Excludes cloud top/base air pressure and Cloud top geopotential height (under Cloud variable), Tropopause altitude (0003250, remaining under Meteorological variable), and turbulence-defined boundary-layer variables (0002266, 0004004, 0004317, 0004318, under Wind and atmospheric dynamics variable).</rdfs:comment>
         <rdfs:label>Atmospheric pressure and geopotential variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
