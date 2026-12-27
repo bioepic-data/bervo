@@ -114163,9 +114163,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000063">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
-        <obo:IAO_0000115>Plant trait variable describing the morphology, anatomy, chemical composition, water relations, stomatal behaviour, gas exchange, or optical properties of leaves, leaflets, or petioles.</obo:IAO_0000115>
+        <obo:IAO_0000115>Plant trait variable describing the morphology, anatomy, chemical composition, water relations, stomatal behavior, gas exchange, or optical properties of leaves, leaflets, or petioles.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 9</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Plant trait variable covering leaf, leaflet, petiole, and stomatal traits. Excludes canopy-level leaf area variables (BERVO:0000692, 0000693, 0000696, 0000698), spring leafout/autumn leafoff phenology parameters, cross-organ Plant organ to leaf nitrogen content ratio (0003561), Bryophyte leaf hyaline hairpoint presence (0002936), and Leaf-specific hydraulic conductivity (0002405, a stem/branch hydraulic conductivity placed under Stem and shoot trait variable).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Plant trait variable covering leaf, leaflet, petiole, and stomatal traits (grouped by measured organ, including branch/twig-level leaf area and foliage mass BERVO:0000719, 0003581, 0003599, and Leaf bud frost hardiness 0003577 while other bud traits remain under Plant trait variable). Excludes canopy-level leaf area variables (0000692, 0000693, 0000696, 0000698), spring leafout/autumn leafoff phenology parameters, shoot-leaf litter allocation (0000686), cross-organ Plant organ to leaf nitrogen content ratio (0003561), Bryophyte leaf hyaline hairpoint presence (0002936), and Leaf-specific hydraulic conductivity (0002405, under Stem and shoot trait variable).</rdfs:comment>
         <rdfs:label>Leaf trait variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -114178,7 +114178,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Plant trait variable describing the morphology, anatomy, mass, chemistry, dispersal, or reproductive biology of flowers, inflorescences, pollen, fruits, cones, diaspores, seeds, or spores.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 9</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Plant trait variable covering reproductive organ traits via Seed trait variable (BERVO:9000066), Flower and inflorescence trait variable (9000067), Fruit and diaspore trait variable (9000068), and direct spore traits. Excludes whole-plant seedling traits (Seedling *), agronomic seeding parameters (0000703, 0000757, 0000821), flowering phenology timing variables (0002585, 0002880, 0002897), and bryophyte fruiting variables (0002943, 0002944).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Plant trait variable covering reproductive organ traits (grouped by measured organ, including branch grain counts BERVO:0000722, 0000723 under Seed trait variable and Branch number per inflorescence 0002923 under Flower and inflorescence trait variable) via Seed trait variable (9000066), Flower and inflorescence trait variable (9000067), Fruit and diaspore trait variable (9000068), direct spore traits, and joint fruit-or-seed traits (0002776, 0002777). Excludes whole-plant seedling traits (Seedling *), agronomic seeding parameters (0000703, 0000757, 0000821), flowering phenology timing variables (0002585, 0002880, 0002897), and bryophyte fruiting variables (0002943, 0002944).</rdfs:comment>
         <rdfs:label>Reproductive plant trait variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
@@ -114191,7 +114191,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000010"/>
         <obo:IAO_0000115>Plant trait variable describing the architecture, dimensions, biomass, hydraulics, anatomy, or bark properties of plant stems, shoots, branches, twigs, crowns, nodes, or internodes.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 26 2026), Plant trait variable hierarchy Slice 9</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Plant trait variable covering stem, shoot, branch, twig, crown, node, internode, and bark (via Bark trait variable BERVO:9000069) traits, plus Leaf-specific hydraulic conductivity (0002405, stem/branch conductivity per leaf area). Excludes canopy-level stem areas (0000691, 0000693, 0000699), cross-organ Root to shoot ratio (0002414), Bryophyte stem growth direction (0002932), Stolon branch number (0003680), and Coarse woody debris bark mass fraction (0002759).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Plant trait variable covering stem, shoot, branch, twig, crown, node, internode, and bark (via Bark trait variable BERVO:9000069) traits, plus Leaf-specific hydraulic conductivity (0002405, stem/branch conductivity per leaf area). Grouped by measured organ (branch-level leaf/grain traits sit under Leaf/Seed). Wood trait variable (9000057) remains a sibling under Plant trait variable because wood/xylem traits also apply to roots. Excludes canopy-level stem areas (0000691, 0000693, 0000699), shoot-litter allocation fractions (0000686, 0000687), cross-organ Root to shoot ratio (0002414), Bryophyte stem growth direction (0002932), Stolon branch number (0003680), and Coarse woody debris bark mass fraction (0002759).</rdfs:comment>
         <rdfs:label>Stem and shoot trait variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
