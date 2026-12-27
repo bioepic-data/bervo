@@ -66302,7 +66302,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003719 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003719">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004874"/>
         <obo:IAO_0000115>Vertically integrated mass of precipitating snow per unit horizontal area through the entire atmospheric column, excluding cloud snow content.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/434N7IWH"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_snow</oboInOwl:hasRelatedSynonym>
@@ -69812,7 +69812,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003898 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003898">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004874"/>
         <obo:IAO_0000115>Vertically integrated mass of graupel per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/SNE4B1PP"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_graupel</oboInOwl:hasRelatedSynonym>
@@ -69831,7 +69831,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003899 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003899">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004874"/>
         <obo:IAO_0000115>Vertically integrated mass of hail per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/RK8QXV5P"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_hail</oboInOwl:hasRelatedSynonym>
@@ -69850,7 +69850,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003900 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003900">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004874"/>
         <obo:IAO_0000115>Combined vertically integrated mass of graupel and hail per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/3RSDQDI5"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_graupel_and_hail</oboInOwl:hasRelatedSynonym>
@@ -70595,7 +70595,7 @@
     <!-- https://w3id.org/bervo/BERVO_0003938 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0003938">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004874"/>
         <obo:IAO_0000115>Vertically integrated mass of falling liquid precipitation (rain and drizzle) per unit horizontal area in an atmospheric column.</obo:IAO_0000115>
         <oboInOwl:hasDbXref rdf:resource="http://vocab.nerc.ac.uk/collection/P07/current/YVWVY414"/>
         <oboInOwl:hasRelatedSynonym>atmosphere_mass_content_of_liquid_precipitation</oboInOwl:hasRelatedSynonym>
@@ -88950,6 +88950,23 @@
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000889"/>
+    </Class>
+    
+
+
+    <!-- https://w3id.org/bervo/BERVO_0004874 -->
+
+    <Class rdf:about="https://w3id.org/bervo/BERVO_0004874">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000071"/>
+        <obo:IAO_0000115>Vertically integrated mass of airborne liquid or solid precipitating hydrometeors per unit horizontal area through the atmospheric column.</obo:IAO_0000115>
+        <rdfs:comment>BERVO-coined intermediate parent grouping column airborne precipitation mass content variables (snow, graupel, hail, and liquid precipitation); no direct CF standard name equivalent.</rdfs:comment>
+        <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Meteorological variable hierarchy Slice 10</rdfs:comment>
+        <rdfs:label>Atmosphere precipitation mass content</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
+        <bervo:BERVO_has_unit>kg{H2O}.m-2</bervo:BERVO_has_unit>
+        <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
+        <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000131"/>
+        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000032"/>
     </Class>
     
 
@@ -114193,7 +114210,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000038"/>
         <obo:IAO_0000115>Meteorological variable describing the fractional coverage, vertical boundaries, water or ice content, microphysical particle properties, optical thickness, albedo, emissivity, or mass-fraction tendencies of atmospheric clouds.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 27 2026), Meteorological variable hierarchy Slice 10</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Meteorological variable covering atmospheric cloud state, geometry, microphysics, optical properties, and cloud water/ice mass-fraction tendencies. Excludes air temperature and specific humidity tendencies due to stratiform cloud (BERVO:0004032, 0004033, 0004041, 0004042, which remain under Meteorological variable for temperature/moisture grouping), Top of atmosphere cloud radiative effect variables (0004089-0004091, deferred to atmospheric radiation), Fog area fraction (0003267), Clear sky area fraction (0003305), and Cloud condensation nuclei number concentration variables (under Atmospheric composition variable).</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Meteorological variable covering atmospheric cloud state, geometry, microphysics, optical properties, and cloud water/ice mass-fraction tendencies. Excludes air temperature and specific humidity tendencies due to stratiform cloud (BERVO:0004032, 0004033, 0004041, 0004042, which remain under Meteorological variable for temperature/moisture grouping), Top of atmosphere cloud radiative effect variables (0004089-0004091, deferred to atmospheric radiation), Fog area fraction (0003267), Clear sky area fraction (0003305), and Cloud condensation nuclei number concentration variables (under Atmospheric composition variable). Cloud mixing ratios (0004105, 0004106, per dry air), Convective cloud base height (0004072), and Cloud top geopotential height (0003983) remain direct children because no generic CF parent exists for them.</rdfs:comment>
         <rdfs:label>Cloud variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
