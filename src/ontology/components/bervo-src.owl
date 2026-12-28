@@ -30796,6 +30796,7 @@
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Scalar for northern surface boundary water flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -30813,6 +30814,7 @@
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Scalar for eastern surface boundary water flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -30830,6 +30832,7 @@
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Scalar for southern surface boundary water flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -30847,6 +30850,7 @@
         <rdfs:comment>SoilWaterDataType.txt</rdfs:comment>
         <rdfs:label>Scalar for western surface boundary water flux</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
         <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000102"/>
@@ -89906,7 +89910,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000097"/>
         <obo:IAO_0000115>Dimensionless scaling factor controlling subsurface water flux across a specified lateral (northern, eastern, southern, western) or lower boundary of a soil domain.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 28 2026), Soil and water variable hierarchy Slice 16</rdfs:comment>
-        <rdfs:comment>Intermediate parent grouping directional and lower subsurface boundary water flux scaling factors. Excludes surface boundary scalars and subsurface boundary rate constants.</rdfs:comment>
+        <rdfs:comment>Intermediate parent grouping directional and lower subsurface boundary water flux scaling factors; value_types is Quantitative value rather than Fraction because boundary scalars are dimensionless multipliers rather than part-of-whole fractions. Excludes surface boundary scalars and subsurface boundary rate constants.</rdfs:comment>
         <rdfs:label>Subsurface boundary water flux scalar</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
         <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000053"/>
@@ -89924,9 +89928,10 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000097"/>
         <obo:IAO_0000115>Dimensionless scaling factor controlling surface water flux across a specified lateral (northern, eastern, southern, or western) boundary of a soil domain.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 28 2026), Soil and water variable hierarchy Slice 16</rdfs:comment>
-        <rdfs:comment>Intermediate parent grouping directional surface boundary water flux scaling factors. Excludes subsurface boundary scalars and rate constants.</rdfs:comment>
+        <rdfs:comment>Intermediate parent grouping directional surface boundary water flux scaling factors; value_types is Quantitative value rather than Fraction because boundary scalars are dimensionless multipliers rather than part-of-whole fractions. Excludes subsurface boundary scalars and rate constants.</rdfs:comment>
         <rdfs:label>Surface boundary water flux scalar</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000550"/>
+        <bervo:BERVO_Context rdf:resource="https://w3id.org/bervo/BERVO_8000025"/>
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
