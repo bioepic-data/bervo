@@ -16754,7 +16754,7 @@
     <!-- https://w3id.org/bervo/BERVO_0000949 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000949">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000086"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The flow of water through the micropores in the soil. This is one of the main processes through which water moves downwards from the surface to deeper levels in the soil, besides macropore flow. Micropores typically have a diameter less than 0.08 mm and are responsible for the soil&apos;s water holding capacity and the flow of water and nutrients towards plant roots. They can be found between clay particles and organic matter, and their presence improves soil structure and fertility.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>WaterFlowSoiMicP_3D</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -16772,7 +16772,7 @@
     <!-- https://w3id.org/bervo/BERVO_0000950 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000950">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000086"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000032"/>
         <obo:IAO_0000115>The flow of water through large soil pores, typically greater than 0.08 millimeters in diameter, that provide preferential pathways for rapid water movement. Macropore flow is important for understanding infiltration, drainage, and solute transport processes in soil systems, as it can bypass the soil matrix and significantly influence water and nutrient dynamics in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>WaterFlowSoiMacP_3D</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -16790,7 +16790,7 @@
     <!-- https://w3id.org/bervo/BERVO_0000951 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0000951">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000086"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000024"/>
         <obo:IAO_0000115>The transfer of thermal energy through micropores via convective processes, where heat is transported by moving fluids within small soil pores. This parameter quantifies heat transport associated with water movement through micropores, which affects soil temperature distribution, thermal conductivity, and energy balance in terrestrial ecosystems.</obo:IAO_0000115>
         <oboInOwl:hasRelatedSynonym>HeatFlow2Soil_3D</oboInOwl:hasRelatedSynonym>
         <rdfs:comment>Definition source - Claude Sonnet 4 through GitHub Copilot in VSCode (Sep 25 2025)</rdfs:comment>
@@ -114904,9 +114904,9 @@
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_9000086">
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000012"/>
-        <obo:IAO_0000115>Soil biogeochemistry variable describing physical transport or hydrological export of dissolved organic matter, inorganic carbon, nitrogen, phosphorus, ions, tracers, water, or convective heat through soil pores, lateral subsurface flow, drainage, or surface runoff.</obo:IAO_0000115>
+        <obo:IAO_0000115>Soil biogeochemistry variable describing physical transport or hydrological export of dissolved organic matter, inorganic carbon, nitrogen, phosphorus, ions, or solute tracers through soil pores, lateral subsurface flow, drainage, or surface runoff.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 28 2026), Soil biogeochemistry variable hierarchy Slice 14</rdfs:comment>
-        <rdfs:comment>Sub-grouping of Soil biogeochemistry variable covering surface and subsurface dissolved C/N/P fluxes, drainage and runoff solute/DOM/tracer losses, subsurface lateral and ion fluxes, and micropore/macropore transport fluxes. Excludes volatile tracer losses (under Soil gas and volatile tracer variable) and in situ biogeochemical transformation rates.</rdfs:comment>
+        <rdfs:comment>Sub-grouping of Soil biogeochemistry variable covering surface and subsurface dissolved C/N/P fluxes, drainage and runoff solute/DOM/tracer losses, subsurface lateral and ion fluxes, and micropore solute transport fluxes. Excludes volatile tracer losses (under Soil gas and volatile tracer variable), pure soil water/heat pore fluxes (under Soil and water variable / Soil heat variable), and in situ biogeochemical transformation rates.</rdfs:comment>
         <rdfs:label>Soil solute and nutrient transport flux variable</rdfs:label>
         <bervo:BERVO_has_unit>NA</bervo:BERVO_has_unit>
     </Class>
