@@ -89685,11 +89685,13 @@
     <!-- https://w3id.org/bervo/BERVO_0004927 -->
 
     <Class rdf:about="https://w3id.org/bervo/BERVO_0004927">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_0004900"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000094"/>
         <obo:IAO_0000115>Mass per unit dry soil mass of a specified mineral compound (such as aluminum or iron hydroxide, calcium carbonate, calcium sulfate, phosphate mineral, or apatite) or major/trace element (Al, Fe, Ca, Mg, Na, K, S, Cl, Mn, Zn) in soil.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 28 2026), Soil and water variable hierarchy Slice 16</rdfs:comment>
-        <rdfs:comment>Intermediate parent grouping gravimetric soil mineral and elemental mass concentration variables (mg{X}.kg-1). Excludes aqueous pore-water salt tracer pools (mol/{grid}) and soil water salinity.</rdfs:comment>
+        <rdfs:comment>Intermediate parent grouping gravimetric soil mineral-equilibrium and major/trace elemental mass concentration variables (mg{X}.kg-1) in the Soil mineral and salt variable branch; also linked under Soil chemical mass concentration (BERVO:0004900) via Parents. Excludes aqueous pore-water salt tracer pools (mol/{grid}) and soil water salinity.</rdfs:comment>
         <rdfs:label>Soil mineral and elemental mass concentration</rdfs:label>
+        <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000023"/>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000126"/>
         <bervo:BERVO_has_unit>mg{Al}.kg-1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_unit>mg{Ca}.kg-1</bervo:BERVO_has_unit>
