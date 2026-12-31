@@ -90464,8 +90464,6 @@
         <bervo:BERVO_has_unit>1</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000247"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000012"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000046"/>
     </Class>
     
 
@@ -90482,8 +90480,6 @@
         <bervo:BERVO_has_unit>m3/{grid}</bervo:BERVO_has_unit>
         <bervo:BERVO_has_value_type rdf:resource="https://w3id.org/bervo/BERVO_8000244"/>
         <bervo:BERVO_measured_in rdf:resource="https://w3id.org/bervo/BERVO_8000062"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000012"/>
-        <bervo:BERVO_measurement_of rdf:resource="https://w3id.org/bervo/BERVO_8000046"/>
     </Class>
     
 
@@ -90511,7 +90507,7 @@
         <rdfs:subClassOf rdf:resource="https://w3id.org/bervo/BERVO_9000116"/>
         <obo:IAO_0000115>Dry mass (or minimum/maximum mass bound) of soil solids within a soil layer in a model grid cell.</obo:IAO_0000115>
         <rdfs:comment>Definition source - Gemini 4 Neon through Antigravity (Dec 30 2026), Slice 21 Soil variable hierarchy</rdfs:comment>
-        <rdfs:comment>Intermediate parent for grid-cell soil layer solid mass variables under BERVO:9000116.</rdfs:comment>
+        <rdfs:comment>Intermediate parent for per-layer grid-cell soil solid mass variables under BERVO:9000116; distinct from domain-wide multi-layer BERVO:0000299 (Total soil sediment).</rdfs:comment>
         <rdfs:label>Soil layer solid mass</rdfs:label>
         <bervo:BERVO_Attribute rdf:resource="https://w3id.org/bervo/BERVO_8000137"/>
         <bervo:BERVO_has_unit>Mg/{grid}</bervo:BERVO_has_unit>
